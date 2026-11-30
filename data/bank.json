@@ -1,0 +1,8002 @@
+[
+ {
+  "id": 1,
+  "topic": "Number system and number theory",
+  "subtopic": "Divisibility and factors",
+  "question": "How many positive divisors does 360 have?",
+  "options": [
+   "24",
+   "36",
+   "20",
+   "30",
+   "18"
+  ],
+  "answer": "a",
+  "answer_text": "24",
+  "working": "360 = 2^3 x 3^2 x 5; (3+1)(2+1)(1+1)"
+ },
+ {
+  "id": 2,
+  "topic": "Number system and number theory",
+  "subtopic": "Divisibility and factors",
+  "question": "What is the smallest positive integer n for which 1260n is a perfect square?",
+  "options": [
+   "70",
+   "7",
+   "315",
+   "35",
+   "5"
+  ],
+  "answer": "d",
+  "answer_text": "35",
+  "working": "1260 = 2^2 x 3^2 x 5 x 7; 5 and 7 need pairing"
+ },
+ {
+  "id": 3,
+  "topic": "Number system and number theory",
+  "subtopic": "Divisibility and factors",
+  "question": "What is the highest power of 3 that divides 30! exactly?",
+  "options": [
+   "3^14",
+   "3^13",
+   "3^10",
+   "3^15",
+   "3^9"
+  ],
+  "answer": "a",
+  "answer_text": "3^14",
+  "working": "30/3 + 30/9 + 30/27 = 10 + 3 + 1"
+ },
+ {
+  "id": 4,
+  "topic": "Number system and number theory",
+  "subtopic": "Divisibility and factors",
+  "question": "Two positive integers have product 2160 and HCF 12. How many such pairs are there?",
+  "options": [
+   "4",
+   "6",
+   "3",
+   "2",
+   "1"
+  ],
+  "answer": "d",
+  "answer_text": "2",
+  "working": "Numbers 12a, 12b with ab = 15 and a, b coprime: (1, 15), (3, 5)"
+ },
+ {
+  "id": 5,
+  "topic": "Number system and number theory",
+  "subtopic": "HCF and LCM problems",
+  "question": "Three bells ring at intervals of 18, 24 and 32 minutes. They ring together at 9:00 am. When do they next ring together?",
+  "options": [
+   "12:12 pm",
+   "10:36 am",
+   "2:24 pm",
+   "1:48 pm",
+   "4:48 pm"
+  ],
+  "answer": "d",
+  "answer_text": "1:48 pm",
+  "working": "LCM = 288 min = 4 h 48 min"
+ },
+ {
+  "id": 6,
+  "topic": "Number system and number theory",
+  "subtopic": "HCF and LCM problems",
+  "question": "A floor 6.24 m by 4.20 m is to be covered exactly with identical square tiles of the largest possible size. How many tiles are needed?",
+  "options": [
+   "910",
+   "1560",
+   "1820",
+   "2184",
+   "3640"
+  ],
+  "answer": "c",
+  "answer_text": "1820",
+  "working": "HCF(624, 420) = 12 cm; 52 x 35 tiles"
+ },
+ {
+  "id": 7,
+  "topic": "Number system and number theory",
+  "subtopic": "HCF and LCM problems",
+  "question": "What is the largest number that divides 63, 99 and 135 leaving the same remainder each time?",
+  "options": [
+   "36",
+   "12",
+   "9",
+   "18",
+   "72"
+  ],
+  "answer": "a",
+  "answer_text": "36",
+  "working": "HCF of the differences 36, 36 and 72"
+ },
+ {
+  "id": 8,
+  "topic": "Number system and number theory",
+  "subtopic": "HCF and LCM problems",
+  "question": "The HCF of two numbers is 11 and their LCM is 693. One number is 77. What is the other?",
+  "options": [
+   "88",
+   "63",
+   "9",
+   "121",
+   "99"
+  ],
+  "answer": "e",
+  "answer_text": "99",
+  "working": "11 x 693 / 77"
+ },
+ {
+  "id": 9,
+  "topic": "Number system and number theory",
+  "subtopic": "Number and arithmetic",
+  "question": "Write 0.000405 in standard form.",
+  "options": [
+   "4.05 x 10^4",
+   "4.05 x 10^-4",
+   "40.5 x 10^-5",
+   "4.05 x 10^-3",
+   "0.405 x 10^-3"
+  ],
+  "answer": "b",
+  "answer_text": "4.05 x 10^-4",
+  "working": "Move the point 4 places right"
+ },
+ {
+  "id": 10,
+  "topic": "Number system and number theory",
+  "subtopic": "Number and arithmetic",
+  "question": "Round 3849 to 2 significant figures.",
+  "options": [
+   "3840",
+   "3800",
+   "38",
+   "3850",
+   "3900"
+  ],
+  "answer": "b",
+  "answer_text": "3800",
+  "working": "The third figure is 4, so round down"
+ },
+ {
+  "id": 11,
+  "topic": "Number system and number theory",
+  "subtopic": "Number and arithmetic",
+  "question": "A rectangle measures 12 cm by 5 cm, each to the nearest cm. What is the upper bound of its perimeter?",
+  "options": [
+   "37 cm",
+   "35 cm",
+   "36 cm",
+   "34 cm",
+   "36.5 cm"
+  ],
+  "answer": "c",
+  "answer_text": "36 cm",
+  "working": "2 x (12.5 + 5.5)"
+ },
+ {
+  "id": 12,
+  "topic": "Number system and number theory",
+  "subtopic": "Number and arithmetic",
+  "question": "Express 0.2343434... (34 recurring) as a fraction in lowest terms.",
+  "options": [
+   "117/500",
+   "116/495",
+   "234/999",
+   "232/999",
+   "29/125"
+  ],
+  "answer": "b",
+  "answer_text": "116/495",
+  "working": "1000x - 10x = 232, so x = 232/990"
+ },
+ {
+  "id": 13,
+  "topic": "Number system and number theory",
+  "subtopic": "Number and arithmetic",
+  "question": "Convert the binary number 101101 to base 10.",
+  "options": [
+   "45",
+   "47",
+   "43",
+   "90",
+   "41"
+  ],
+  "answer": "a",
+  "answer_text": "45",
+  "working": "32 + 8 + 4 + 1"
+ },
+ {
+  "id": 14,
+  "topic": "Number system and number theory",
+  "subtopic": "Number and arithmetic",
+  "question": "What is 213 (base 5) in base 10?",
+  "options": [
+   "213",
+   "63",
+   "48",
+   "53",
+   "58"
+  ],
+  "answer": "e",
+  "answer_text": "58",
+  "working": "2 x 25 + 1 x 5 + 3"
+ },
+ {
+  "id": 15,
+  "topic": "Number system and number theory",
+  "subtopic": "Number and arithmetic",
+  "question": "(2.5 x 10^6) x (4 x 10^-3) in standard form is:",
+  "options": [
+   "1 x 10^5",
+   "10 x 10^3",
+   "1 x 10^3",
+   "1 x 10^18",
+   "1 x 10^4"
+  ],
+  "answer": "e",
+  "answer_text": "1 x 10^4",
+  "working": "10 x 10^3"
+ },
+ {
+  "id": 16,
+  "topic": "Number system and number theory",
+  "subtopic": "Number and arithmetic",
+  "question": "By rounding each number sensibly, estimate √48.7 x 3.02 / 0.497.",
+  "options": [
+   "7",
+   "14",
+   "42",
+   "84",
+   "21"
+  ],
+  "answer": "c",
+  "answer_text": "42",
+  "working": "7 x 3 / 0.5"
+ },
+ {
+  "id": 17,
+  "topic": "Number system and number theory",
+  "subtopic": "Number and arithmetic",
+  "question": "Which of these is irrational?",
+  "options": [
+   "√(12/3)",
+   "0.121212...",
+   "π^2",
+   "√2.25",
+   "22/7"
+  ],
+  "answer": "c",
+  "answer_text": "π^2",
+  "working": "√2.25 = 1.5, √4 = 2, the recurring decimal and 22/7 are fractions"
+ },
+ {
+  "id": 18,
+  "topic": "Number system and number theory",
+  "subtopic": "Number and arithmetic",
+  "question": "How many zeros are there at the end of 100! ?",
+  "options": [
+   "21",
+   "24",
+   "25",
+   "20",
+   "11"
+  ],
+  "answer": "b",
+  "answer_text": "24",
+  "working": "Factors of 5: 20 + 4"
+ },
+ {
+  "id": 19,
+  "topic": "Number system and number theory",
+  "subtopic": "Number and arithmetic",
+  "question": "(1/2 + 1/3) ÷ (1/2 - 1/3) = ?",
+  "options": [
+   "1/5",
+   "1",
+   "25/36",
+   "5",
+   "6"
+  ],
+  "answer": "d",
+  "answer_text": "5",
+  "working": "(5/6) / (1/6)"
+ },
+ {
+  "id": 20,
+  "topic": "Number system and number theory",
+  "subtopic": "Number and arithmetic",
+  "question": "If 1/a + 1/b = 1/c, with a = 6 and c = 4, then b = ?",
+  "options": [
+   "2",
+   "24",
+   "1.5",
+   "12",
+   "10"
+  ],
+  "answer": "d",
+  "answer_text": "12",
+  "working": "1/b = 1/4 - 1/6 = 1/12"
+ },
+ {
+  "id": 21,
+  "topic": "Number system and number theory",
+  "subtopic": "Number and arithmetic",
+  "question": "2^10 + 2^10 + 2^10 + 2^10 = ?",
+  "options": [
+   "2^40",
+   "8^10",
+   "4^40",
+   "2^12",
+   "2^14"
+  ],
+  "answer": "d",
+  "answer_text": "2^12",
+  "working": "4 x 2^10 = 2^2 x 2^10"
+ },
+ {
+  "id": 22,
+  "topic": "Number system and number theory",
+  "subtopic": "Number and arithmetic",
+  "question": "Using each of the digits 0, 3, 5 and 8 exactly once, what is the difference between the largest and smallest 4-digit numbers?",
+  "options": [
+   "4472",
+   "8530",
+   "5500",
+   "5112",
+   "5472"
+  ],
+  "answer": "e",
+  "answer_text": "5472",
+  "working": "8530 - 3058"
+ },
+ {
+  "id": 23,
+  "topic": "Number system and number theory",
+  "subtopic": "Number and arithmetic",
+  "question": "A number increased by 3/7 of itself becomes 150. What is the number?",
+  "options": [
+   "107",
+   "98",
+   "64 2/7",
+   "90",
+   "105"
+  ],
+  "answer": "e",
+  "answer_text": "105",
+  "working": "10/7 of it is 150"
+ },
+ {
+  "id": 24,
+  "topic": "Number system and number theory",
+  "subtopic": "Number theory",
+  "question": "What is the sum of all the divisors of 36?",
+  "options": [
+   "90",
+   "91",
+   "36",
+   "9",
+   "55"
+  ],
+  "answer": "b",
+  "answer_text": "91",
+  "working": "1 + 2 + 3 + 4 + 6 + 9 + 12 + 18 + 36"
+ },
+ {
+  "id": 25,
+  "topic": "Number system and number theory",
+  "subtopic": "Number theory",
+  "question": "Which number is divisible by 11?",
+  "options": [
+   "918802",
+   "918092",
+   "918082",
+   "918028",
+   "981082"
+  ],
+  "answer": "c",
+  "answer_text": "918082",
+  "working": "Alternating digit sum 9 - 1 + 8 - 0 + 8 - 2 = 22"
+ },
+ {
+  "id": 26,
+  "topic": "Number system and number theory",
+  "subtopic": "Number theory",
+  "question": "The 4-digit number 43d2 is divisible by 9. What is the largest possible digit d?",
+  "options": [
+   "1",
+   "6",
+   "0",
+   "9",
+   "3"
+  ],
+  "answer": "d",
+  "answer_text": "9",
+  "working": "4 + 3 + d + 2 must be a multiple of 9: d = 0 or 9"
+ },
+ {
+  "id": 27,
+  "topic": "Number system and number theory",
+  "subtopic": "Number theory",
+  "question": "How many prime numbers are less than 50?",
+  "options": [
+   "14",
+   "25",
+   "15",
+   "13",
+   "16"
+  ],
+  "answer": "c",
+  "answer_text": "15",
+  "working": "2, 3, 5, 7, 11, 13, 17, 19, 23, 29, 31, 37, 41, 43, 47"
+ },
+ {
+  "id": 28,
+  "topic": "Number system and number theory",
+  "subtopic": "Number theory",
+  "question": "What are the last two digits of 7^100?",
+  "options": [
+   "07",
+   "01",
+   "00",
+   "49",
+   "43"
+  ],
+  "answer": "b",
+  "answer_text": "01",
+  "working": "7^4 = 2401 ends in 01"
+ },
+ {
+  "id": 29,
+  "topic": "Number system and number theory",
+  "subtopic": "Number theory",
+  "question": "What is the smallest positive integer with exactly 6 divisors?",
+  "options": [
+   "12",
+   "6",
+   "18",
+   "20",
+   "32"
+  ],
+  "answer": "a",
+  "answer_text": "12",
+  "working": "12 = 2^2 x 3 has (2 + 1)(1 + 1) divisors"
+ },
+ {
+  "id": 30,
+  "topic": "Number system and number theory",
+  "subtopic": "Number theory",
+  "question": "What is the HCF of 1071 and 462?",
+  "options": [
+   "21",
+   "3",
+   "7",
+   "147",
+   "42"
+  ],
+  "answer": "a",
+  "answer_text": "21",
+  "working": "Euclid: 1071 = 2 x 462 + 147, 462 = 3 x 147 + 21, 147 = 7 x 21"
+ },
+ {
+  "id": 31,
+  "topic": "Number system and number theory",
+  "subtopic": "Number theory",
+  "question": "How many integers from 1 to 36 have no common factor with 36 other than 1?",
+  "options": [
+   "11",
+   "6",
+   "24",
+   "18",
+   "12"
+  ],
+  "answer": "e",
+  "answer_text": "12",
+  "working": "36 x (1 - 1/2)(1 - 1/3)"
+ },
+ {
+  "id": 32,
+  "topic": "Number system and number theory",
+  "subtopic": "Number theory",
+  "question": "A perfect number equals the sum of its divisors other than itself. Which of these is perfect?",
+  "options": [
+   "30",
+   "36",
+   "24",
+   "12",
+   "28"
+  ],
+  "answer": "e",
+  "answer_text": "28",
+  "working": "1 + 2 + 4 + 7 + 14 = 28"
+ },
+ {
+  "id": 33,
+  "topic": "Number system and number theory",
+  "subtopic": "Number theory",
+  "question": "What is the sum of the digits of 10^25 - 25?",
+  "options": [
+   "225",
+   "207",
+   "219",
+   "228",
+   "216"
+  ],
+  "answer": "c",
+  "answer_text": "219",
+  "working": "23 nines followed by 75: 23 x 9 + 7 + 5"
+ },
+ {
+  "id": 34,
+  "topic": "Number system and number theory",
+  "subtopic": "Number theory",
+  "question": "If n is an odd integer, n^2 - 1 is always divisible by which of these?",
+  "options": [
+   "3",
+   "8",
+   "12",
+   "16",
+   "6"
+  ],
+  "answer": "b",
+  "answer_text": "8",
+  "working": "(n - 1)(n + 1) is a product of consecutive even numbers"
+ },
+ {
+  "id": 35,
+  "topic": "Number system and number theory",
+  "subtopic": "Number theory",
+  "question": "What is the smallest number that must be added to 1000 to make it divisible by 23?",
+  "options": [
+   "1",
+   "12",
+   "23",
+   "9",
+   "11"
+  ],
+  "answer": "b",
+  "answer_text": "12",
+  "working": "1000 = 23 x 43 + 11"
+ },
+ {
+  "id": 36,
+  "topic": "Number system and number theory",
+  "subtopic": "Remainders and unit digits",
+  "question": "What is the remainder when 1! + 2! + 3! + ... + 100! is divided by 12?",
+  "options": [
+   "3",
+   "9",
+   "6",
+   "0",
+   "1"
+  ],
+  "answer": "b",
+  "answer_text": "9",
+  "working": "From 4! on every term is a multiple of 12; 1 + 2 + 6 = 9"
+ },
+ {
+  "id": 37,
+  "topic": "Number system and number theory",
+  "subtopic": "Remainders and unit digits",
+  "question": "What is the unit digit of 2^2026 + 3^2026?",
+  "options": [
+   "7",
+   "3",
+   "1",
+   "5",
+   "9"
+  ],
+  "answer": "b",
+  "answer_text": "3",
+  "working": "2026 leaves remainder 2 on division by 4: unit digits 4 and 9; 4 + 9 = 13"
+ },
+ {
+  "id": 38,
+  "topic": "Number system and number theory",
+  "subtopic": "Remainders and unit digits",
+  "question": "What is the remainder when 3^100 is divided by 7?",
+  "options": [
+   "1",
+   "4",
+   "6",
+   "3",
+   "2"
+  ],
+  "answer": "b",
+  "answer_text": "4",
+  "working": "3^6 leaves 1; 100 = 6 x 16 + 4, and 3^4 = 81 leaves 4"
+ },
+ {
+  "id": 39,
+  "topic": "Number system and number theory",
+  "subtopic": "Remainders and unit digits",
+  "question": "What is the unit digit of 7^95 - 3^58?",
+  "options": [
+   "0",
+   "2",
+   "6",
+   "8",
+   "4"
+  ],
+  "answer": "e",
+  "answer_text": "4",
+  "working": "7^95 ends in 3, 3^58 ends in 9; ...3 - ...9 ends in 4"
+ },
+ {
+  "id": 40,
+  "topic": "Number system and number theory",
+  "subtopic": "Remainders and unit digits",
+  "question": "What is the remainder when 2^2026 is divided by 9?",
+  "options": [
+   "7",
+   "4",
+   "1",
+   "2",
+   "8"
+  ],
+  "answer": "a",
+  "answer_text": "7",
+  "working": "2^6 = 64 leaves 1; 2026 = 6 x 337 + 4, and 16 leaves 7"
+ },
+ {
+  "id": 41,
+  "topic": "Number system and number theory",
+  "subtopic": "Remainders and unit digits",
+  "question": "What is the smallest positive number that leaves a remainder of 3 when divided by 5 and 4 when divided by 7?",
+  "options": [
+   "33",
+   "23",
+   "18",
+   "11",
+   "53"
+  ],
+  "answer": "c",
+  "answer_text": "18",
+  "working": "Numbers 3, 8, 13, 18 ...: 18 = 2 x 7 + 4"
+ },
+ {
+  "id": 42,
+  "topic": "Number system and number theory",
+  "subtopic": "Remainders and unit digits",
+  "question": "What is the remainder when 17 x 23 x 31 is divided by 10?",
+  "options": [
+   "0",
+   "9",
+   "3",
+   "7",
+   "1"
+  ],
+  "answer": "e",
+  "answer_text": "1",
+  "working": "Unit digits 7 x 3 x 1 = 21"
+ },
+ {
+  "id": 43,
+  "topic": "Number system and number theory",
+  "subtopic": "Remainders and unit digits",
+  "question": "What is the smallest number that leaves remainders 1, 2 and 3 when divided by 2, 3 and 4?",
+  "options": [
+   "23",
+   "7",
+   "13",
+   "12",
+   "11"
+  ],
+  "answer": "e",
+  "answer_text": "11",
+  "working": "n + 1 is divisible by 2, 3 and 4, so n + 1 = 12"
+ },
+ {
+  "id": 44,
+  "topic": "Percentages, profit and interest",
+  "subtopic": "Interest",
+  "question": "A sum grows to Tk 6,050 in 2 years and Tk 6,655 in 3 years at compound interest. What is the principal?",
+  "options": [
+   "Tk 5,500",
+   "Tk 4,800",
+   "Tk 5,445",
+   "Tk 5,000",
+   "Tk 4,500"
+  ],
+  "answer": "d",
+  "answer_text": "Tk 5,000",
+  "working": "Rate 6655/6050 = 1.1; 6050 / 1.21"
+ },
+ {
+  "id": 45,
+  "topic": "Percentages, profit and interest",
+  "subtopic": "Interest",
+  "question": "The simple interest on a sum for 3 years at 8% is Tk 1,200. What is the compound interest on it for 2 years at the same rate?",
+  "options": [
+   "Tk 864",
+   "Tk 816",
+   "Tk 832",
+   "Tk 840",
+   "Tk 800"
+  ],
+  "answer": "c",
+  "answer_text": "Tk 832",
+  "working": "P = 5000; 5000 x (1.08^2 - 1)"
+ },
+ {
+  "id": 46,
+  "topic": "Percentages, profit and interest",
+  "subtopic": "Interest",
+  "question": "At what compound interest rate does a sum become 4 times itself in 2 years?",
+  "options": [
+   "150%",
+   "200%",
+   "100%",
+   "50%",
+   "75%"
+  ],
+  "answer": "c",
+  "answer_text": "100%",
+  "working": "(1 + r)^2 = 4"
+ },
+ {
+  "id": 47,
+  "topic": "Percentages, profit and interest",
+  "subtopic": "Percentages",
+  "question": "A price rises 20%, then falls 20%, then rises 25%. What is the net change?",
+  "options": [
+   "4% decrease",
+   "No change",
+   "25% increase",
+   "20% increase",
+   "15% increase"
+  ],
+  "answer": "d",
+  "answer_text": "20% increase",
+  "working": "1.2 x 0.8 x 1.25 = 1.2"
+ },
+ {
+  "id": 48,
+  "topic": "Percentages, profit and interest",
+  "subtopic": "Percentages",
+  "question": "In a two-candidate election, 10% of voters did not vote and 60 votes were invalid. The winner got votes equal to 47% of all voters and won by 308 votes. How many voters were there?",
+  "options": [
+   "6000",
+   "5800",
+   "6200",
+   "7700",
+   "6500"
+  ],
+  "answer": "c",
+  "answer_text": "6200",
+  "working": "Loser = 0.9N - 60 - 0.47N; 0.47N - (0.43N - 60) = 308, so 0.04N = 248"
+ },
+ {
+  "id": 49,
+  "topic": "Percentages, profit and interest",
+  "subtopic": "Percentages",
+  "question": "If a fraction's numerator is increased by 25% and its denominator decreased by 10%, the result is 5/6. What was the original fraction?",
+  "options": [
+   "3/5",
+   "2/3",
+   "1/2",
+   "4/5",
+   "5/9"
+  ],
+  "answer": "a",
+  "answer_text": "3/5",
+  "working": "(1.25/0.9) f = 5/6"
+ },
+ {
+  "id": 50,
+  "topic": "Percentages, profit and interest",
+  "subtopic": "Percentages",
+  "question": "Fresh grapes are 90% water and dried grapes are 20% water. How much dried grape do 20 kg of fresh grapes give?",
+  "options": [
+   "2 kg",
+   "4 kg",
+   "2.5 kg",
+   "16 kg",
+   "3 kg"
+  ],
+  "answer": "c",
+  "answer_text": "2.5 kg",
+  "working": "Solids stay at 2 kg, which is 80% of the dried weight"
+ },
+ {
+  "id": 51,
+  "topic": "Percentages, profit and interest",
+  "subtopic": "Percentages and finance",
+  "question": "A car worth Tk 20 lakh loses 15% of its value each year. What is it worth after 2 years?",
+  "options": [
+   "Tk 14.45 lakh",
+   "Tk 17 lakh",
+   "Tk 14.75 lakh",
+   "Tk 14 lakh",
+   "Tk 13.9 lakh"
+  ],
+  "answer": "a",
+  "answer_text": "Tk 14.45 lakh",
+  "working": "20 x 0.85^2"
+ },
+ {
+  "id": 52,
+  "topic": "Percentages, profit and interest",
+  "subtopic": "Percentages and finance",
+  "question": "A price including 15% VAT is Tk 3,450. What is the price before VAT?",
+  "options": [
+   "Tk 2,932.50",
+   "Tk 3,035",
+   "Tk 3,105",
+   "Tk 3,000",
+   "Tk 2,950"
+  ],
+  "answer": "d",
+  "answer_text": "Tk 3,000",
+  "working": "3450 / 1.15 (not 3450 x 0.85)"
+ },
+ {
+  "id": 53,
+  "topic": "Percentages, profit and interest",
+  "subtopic": "Percentages and finance",
+  "question": "If $1 = Tk 120 and €1 = $1.10, how many euros do you get for Tk 26,400?",
+  "options": [
+   "€210",
+   "€180",
+   "€220",
+   "€200",
+   "€242"
+  ],
+  "answer": "d",
+  "answer_text": "€200",
+  "working": "26400/120 = $220; 220/1.1"
+ },
+ {
+  "id": 54,
+  "topic": "Percentages, profit and interest",
+  "subtopic": "Percentages and finance",
+  "question": "The first Tk 3 lakh of income is tax-free, the next Tk 1 lakh is taxed at 5%, and the rest at 10%. What is the tax on an income of Tk 6 lakh?",
+  "options": [
+   "Tk 30,000",
+   "Tk 60,000",
+   "Tk 35,000",
+   "Tk 25,000",
+   "Tk 20,000"
+  ],
+  "answer": "d",
+  "answer_text": "Tk 25,000",
+  "working": "5,000 + 10% of 2 lakh"
+ },
+ {
+  "id": 55,
+  "topic": "Percentages, profit and interest",
+  "subtopic": "Percentages and finance",
+  "question": "A TV costs Tk 40,000 cash. On hire purchase it costs a 25% deposit plus 12 monthly payments of Tk 2,750. How much more does hire purchase cost?",
+  "options": [
+   "Tk 33,000",
+   "Tk 7,000",
+   "Tk 2,750",
+   "Tk 3,000",
+   "Tk 13,000"
+  ],
+  "answer": "d",
+  "answer_text": "Tk 3,000",
+  "working": "10,000 + 33,000 - 40,000"
+ },
+ {
+  "id": 56,
+  "topic": "Percentages, profit and interest",
+  "subtopic": "Percentages and finance",
+  "question": "After a 12% rise, a salary is Tk 44,800. What was it before?",
+  "options": [
+   "Tk 40,000",
+   "Tk 39,600",
+   "Tk 39,424",
+   "Tk 50,176",
+   "Tk 41,000"
+  ],
+  "answer": "a",
+  "answer_text": "Tk 40,000",
+  "working": "44800 / 1.12"
+ },
+ {
+  "id": 57,
+  "topic": "Percentages, profit and interest",
+  "subtopic": "Percentages and finance",
+  "question": "A quantity is estimated as 50 but is actually 40. What is the percentage error, relative to the actual value?",
+  "options": [
+   "20%",
+   "125%",
+   "10%",
+   "80%",
+   "25%"
+  ],
+  "answer": "e",
+  "answer_text": "25%",
+  "working": "10/40"
+ },
+ {
+  "id": 58,
+  "topic": "Percentages, profit and interest",
+  "subtopic": "Percentages and finance",
+  "question": "x is 20% of y and y is 30% of z. x is what percent of z?",
+  "options": [
+   "0.6%",
+   "6%",
+   "50%",
+   "60%",
+   "10%"
+  ],
+  "answer": "b",
+  "answer_text": "6%",
+  "working": "0.2 x 0.3"
+ },
+ {
+  "id": 59,
+  "topic": "Percentages, profit and interest",
+  "subtopic": "Percentages and finance",
+  "question": "A town's population fell 10% and then rose 10%, and is now 49,500. What was it originally?",
+  "options": [
+   "51,000",
+   "49,500",
+   "50,000",
+   "49,005",
+   "45,000"
+  ],
+  "answer": "c",
+  "answer_text": "50,000",
+  "working": "49500 / (0.9 x 1.1)"
+ },
+ {
+  "id": 60,
+  "topic": "Percentages, profit and interest",
+  "subtopic": "Percentages and finance",
+  "question": "Goods are marked 40% above cost, then sold with successive discounts of 10% and 5%. What is the profit percent?",
+  "options": [
+   "19.7%",
+   "25%",
+   "33%",
+   "21%",
+   "26%"
+  ],
+  "answer": "a",
+  "answer_text": "19.7%",
+  "working": "1.4 x 0.9 x 0.95 = 1.197"
+ },
+ {
+  "id": 61,
+  "topic": "Percentages, profit and interest",
+  "subtopic": "Percentages and finance",
+  "question": "A salesman earns 5% commission on the first Tk 10,000 of sales and 4% on sales above that. He earned Tk 1,000. What were his sales?",
+  "options": [
+   "Tk 21,000",
+   "Tk 22,500",
+   "Tk 25,000",
+   "Tk 12,500",
+   "Tk 20,000"
+  ],
+  "answer": "b",
+  "answer_text": "Tk 22,500",
+  "working": "500 + 0.04(S - 10000) = 1000"
+ },
+ {
+  "id": 62,
+  "topic": "Percentages, profit and interest",
+  "subtopic": "Percentages and finance",
+  "question": "What is the compound interest on Tk 10,000 at 10% per annum for 1 year, compounded half-yearly?",
+  "options": [
+   "Tk 1,210",
+   "Tk 1,000",
+   "Tk 1,100",
+   "Tk 1,025",
+   "Tk 1,050"
+  ],
+  "answer": "d",
+  "answer_text": "Tk 1,025",
+  "working": "10000 x 1.05^2 - 10000"
+ },
+ {
+  "id": 63,
+  "topic": "Percentages, profit and interest",
+  "subtopic": "Percentages and finance",
+  "question": "In how many years does Tk 8,000 grow to Tk 9,261 at 5% compound interest?",
+  "options": [
+   "2.5",
+   "4",
+   "2",
+   "3.5",
+   "3"
+  ],
+  "answer": "e",
+  "answer_text": "3",
+  "working": "9261/8000 = 1.157625 = 1.05^3"
+ },
+ {
+  "id": 64,
+  "topic": "Percentages, profit and interest",
+  "subtopic": "Percentages and finance",
+  "question": "What is the difference between compound and simple interest on Tk 10,000 for 3 years at 10%?",
+  "options": [
+   "Tk 310",
+   "Tk 100",
+   "Tk 210",
+   "Tk 331",
+   "Tk 300"
+  ],
+  "answer": "a",
+  "answer_text": "Tk 310",
+  "working": "CI 3310, SI 3000"
+ },
+ {
+  "id": 65,
+  "topic": "Percentages, profit and interest",
+  "subtopic": "Percentages and finance",
+  "question": "A man spends 75% of his income. His income rises 20% and his spending rises 10%. By what percent do his savings rise?",
+  "options": [
+   "20%",
+   "10%",
+   "45%",
+   "30%",
+   "50%"
+  ],
+  "answer": "e",
+  "answer_text": "50%",
+  "working": "Savings go from 25 to 120 - 82.5 = 37.5"
+ },
+ {
+  "id": 66,
+  "topic": "Percentages, profit and interest",
+  "subtopic": "Profit, loss and discount",
+  "question": "A shopkeeper sells at cost price but uses a 900 g weight in place of 1 kg. What is his profit percent?",
+  "options": [
+   "12.5%",
+   "11 1/9%",
+   "10%",
+   "9%",
+   "1%"
+  ],
+  "answer": "b",
+  "answer_text": "11 1/9%",
+  "working": "Gives 900 g, charges for 1000 g: 100/900"
+ },
+ {
+  "id": 67,
+  "topic": "Percentages, profit and interest",
+  "subtopic": "Profit, loss and discount",
+  "question": "Two items are each sold for Tk 990, one at a 10% profit and the other at a 10% loss. What is the overall result?",
+  "options": [
+   "1% loss",
+   "No profit or loss",
+   "1% gain",
+   "2% loss",
+   "10% loss"
+  ],
+  "answer": "a",
+  "answer_text": "1% loss",
+  "working": "Costs 900 + 1100 = 2000, sales 1980"
+ },
+ {
+  "id": 68,
+  "topic": "Percentages, profit and interest",
+  "subtopic": "Profit, loss and discount",
+  "question": "A shopkeeper gives a 10% discount and still makes a 26% profit. If the cost is Tk 500, what is the marked price?",
+  "options": [
+   "Tk 700",
+   "Tk 630",
+   "Tk 650",
+   "Tk 693",
+   "Tk 750"
+  ],
+  "answer": "a",
+  "answer_text": "Tk 700",
+  "working": "Selling price 630 = 0.9 x marked price"
+ },
+ {
+  "id": 69,
+  "topic": "Percentages, profit and interest",
+  "subtopic": "Profit, loss and discount",
+  "question": "On selling 33 m of cloth, a shopkeeper gains the selling price of 11 m. What is the gain percent?",
+  "options": [
+   "33 1/3%",
+   "100%",
+   "66 2/3%",
+   "50%",
+   "25%"
+  ],
+  "answer": "d",
+  "answer_text": "50%",
+  "working": "Cost of 33 m = selling price of 22 m; SP/CP = 33/22"
+ },
+ {
+  "id": 70,
+  "topic": "Ratio, proportion and mixtures",
+  "subtopic": "Mixtures",
+  "question": "A container holds 60 litres of milk. 6 litres are removed and replaced with water, and this is done 3 times in all. How much milk is left?",
+  "options": [
+   "44.1 litres",
+   "43.74 litres",
+   "42 litres",
+   "48.6 litres",
+   "40.5 litres"
+  ],
+  "answer": "b",
+  "answer_text": "43.74 litres",
+  "working": "60 x 0.9^3"
+ },
+ {
+  "id": 71,
+  "topic": "Ratio, proportion and mixtures",
+  "subtopic": "Mixtures",
+  "question": "Two alloys have gold and copper in the ratios 3 : 2 and 1 : 4. In what ratio must they be mixed to give gold and copper in the ratio 1 : 1?",
+  "options": [
+   "1 : 3",
+   "5 : 2",
+   "2 : 1",
+   "1 : 1",
+   "3 : 1"
+  ],
+  "answer": "e",
+  "answer_text": "3 : 1",
+  "working": "Gold fractions 3/5 and 1/5, target 1/2: (1/2 - 1/5) : (3/5 - 1/2)"
+ },
+ {
+  "id": 72,
+  "topic": "Ratio, proportion and mixtures",
+  "subtopic": "Mixtures",
+  "question": "A trader mixes water with wine that costs Tk 60 per litre and sells the mixture at Tk 60 per litre, making a 25% profit. What is the ratio of water to wine?",
+  "options": [
+   "1 : 5",
+   "1 : 3",
+   "1 : 4",
+   "4 : 1",
+   "1 : 2"
+  ],
+  "answer": "c",
+  "answer_text": "1 : 4",
+  "working": "Cost of the mixture 60/1.25 = 48 per litre, so wine is 48/60 = 4/5"
+ },
+ {
+  "id": 73,
+  "topic": "Ratio, proportion and mixtures",
+  "subtopic": "Ratio and partnership",
+  "question": "A and B start a business with Tk 40,000 and Tk 60,000. After 4 months A adds Tk 20,000. Out of a year's profit of Tk 34,000, what is A's share?",
+  "options": [
+   "Tk 16,000",
+   "Tk 13,600",
+   "Tk 17,000",
+   "Tk 18,000",
+   "Tk 15,000"
+  ],
+  "answer": "a",
+  "answer_text": "Tk 16,000",
+  "working": "A: 40k x 4 + 60k x 8 = 640k; B: 60k x 12 = 720k; ratio 8 : 9"
+ },
+ {
+  "id": 74,
+  "topic": "Ratio, proportion and mixtures",
+  "subtopic": "Ratio and partnership",
+  "question": "A bag has Tk 1, Tk 2 and Tk 5 coins in the ratio 5 : 3 : 2 by number. The total value is Tk 210. How many Tk 2 coins are there?",
+  "options": [
+   "60",
+   "30",
+   "50",
+   "15",
+   "20"
+  ],
+  "answer": "b",
+  "answer_text": "30",
+  "working": "Value per set 5 + 6 + 10 = 21; 10 sets"
+ },
+ {
+  "id": 75,
+  "topic": "Ratio, proportion and mixtures",
+  "subtopic": "Ratio and partnership",
+  "question": "Tk 2,000 is divided among A, B and C so that A gets 2/3 of what B and C get together, and B gets 1/4 of what A and C get together. What does B get?",
+  "options": [
+   "Tk 300",
+   "Tk 800",
+   "Tk 500",
+   "Tk 600",
+   "Tk 400"
+  ],
+  "answer": "e",
+  "answer_text": "Tk 400",
+  "working": "A = 2/5 of the total, B = 1/5 of the total"
+ },
+ {
+  "id": 76,
+  "topic": "Ratio, proportion and mixtures",
+  "subtopic": "Ratio and variation",
+  "question": "y varies as x^2, and y = 12 when x = 2. What is y when x = 5?",
+  "options": [
+   "75",
+   "150",
+   "25",
+   "60",
+   "30"
+  ],
+  "answer": "a",
+  "answer_text": "75",
+  "working": "y = 3x^2"
+ },
+ {
+  "id": 77,
+  "topic": "Ratio, proportion and mixtures",
+  "subtopic": "Ratio and variation",
+  "question": "y varies inversely as √x, and y = 6 when x = 4. What is y when x = 9?",
+  "options": [
+   "9",
+   "4",
+   "8/3",
+   "3",
+   "6"
+  ],
+  "answer": "b",
+  "answer_text": "4",
+  "working": "y√x = 12"
+ },
+ {
+  "id": 78,
+  "topic": "Ratio, proportion and mixtures",
+  "subtopic": "Ratio and variation",
+  "question": "z varies jointly as x and y, and z = 24 when x = 2 and y = 3. What is z when x = 5 and y = 4?",
+  "options": [
+   "120",
+   "100",
+   "60",
+   "40",
+   "80"
+  ],
+  "answer": "e",
+  "answer_text": "80",
+  "working": "z = 4xy"
+ },
+ {
+  "id": 79,
+  "topic": "Ratio, proportion and mixtures",
+  "subtopic": "Ratio and variation",
+  "question": "On a map with scale 1 : 50,000, two towns are 6 cm apart. What is the real distance?",
+  "options": [
+   "0.3 km",
+   "6 km",
+   "300 m",
+   "3 km",
+   "30 km"
+  ],
+  "answer": "d",
+  "answer_text": "3 km",
+  "working": "300,000 cm"
+ },
+ {
+  "id": 80,
+  "topic": "Ratio, proportion and mixtures",
+  "subtopic": "Ratio and variation",
+  "question": "On a map with scale 1 : 20,000, a field measures 2 cm by 3 cm. What is its real area?",
+  "options": [
+   "6 hectares",
+   "0.24 hectares",
+   "2.4 hectares",
+   "240 hectares",
+   "24 hectares"
+  ],
+  "answer": "e",
+  "answer_text": "24 hectares",
+  "working": "400 m x 600 m = 240,000 m²"
+ },
+ {
+  "id": 81,
+  "topic": "Ratio, proportion and mixtures",
+  "subtopic": "Ratio and variation",
+  "question": "If x : y = 3 : 4, then (x^2 + y^2) : (x^2 - y^2) = ?",
+  "options": [
+   "7 : 25",
+   "-7 : 25",
+   "5 : 1",
+   "25 : -7",
+   "25 : 7"
+  ],
+  "answer": "d",
+  "answer_text": "25 : -7",
+  "working": "(9 + 16) : (9 - 16)"
+ },
+ {
+  "id": 82,
+  "topic": "Ratio, proportion and mixtures",
+  "subtopic": "Ratio and variation",
+  "question": "If a : b = 2 : 3, b : c = 5 : 7 and c : d = 2 : 1, then a : d = ?",
+  "options": [
+   "4 : 7",
+   "10 : 21",
+   "2 : 1",
+   "20 : 21",
+   "20 : 7"
+  ],
+  "answer": "d",
+  "answer_text": "20 : 21",
+  "working": "2/3 x 5/7 x 2"
+ },
+ {
+  "id": 83,
+  "topic": "Ratio, proportion and mixtures",
+  "subtopic": "Ratio and variation",
+  "question": "What is the fourth proportional to 4, 9 and 12?",
+  "options": [
+   "18",
+   "36",
+   "16",
+   "27",
+   "21"
+  ],
+  "answer": "d",
+  "answer_text": "27",
+  "working": "4 : 9 = 12 : x"
+ },
+ {
+  "id": 84,
+  "topic": "Ratio, proportion and mixtures",
+  "subtopic": "Ratio and variation",
+  "question": "What is the mean proportional between 9 and 16?",
+  "options": [
+   "144",
+   "12",
+   "7",
+   "25",
+   "12.5"
+  ],
+  "answer": "b",
+  "answer_text": "12",
+  "working": "√(9 x 16)"
+ },
+ {
+  "id": 85,
+  "topic": "Ratio, proportion and mixtures",
+  "subtopic": "Ratio and variation",
+  "question": "Tk 7,800 is divided among A, B and C in the ratio 1/2 : 1/3 : 1/4. What is A's share?",
+  "options": [
+   "Tk 2,400",
+   "Tk 2,600",
+   "Tk 3,600",
+   "Tk 1,800",
+   "Tk 3,900"
+  ],
+  "answer": "c",
+  "answer_text": "Tk 3,600",
+  "working": "Ratio 6 : 4 : 3; 6/13 x 7800"
+ },
+ {
+  "id": 86,
+  "topic": "Ratio, proportion and mixtures",
+  "subtopic": "Ratio and variation",
+  "question": "Two numbers are in the ratio 3 : 5 and their LCM is 120. What is their sum?",
+  "options": [
+   "48",
+   "80",
+   "40",
+   "96",
+   "64"
+  ],
+  "answer": "e",
+  "answer_text": "64",
+  "working": "LCM of 3k and 5k is 15k, so k = 8"
+ },
+ {
+  "id": 87,
+  "topic": "Ratio, proportion and mixtures",
+  "subtopic": "Ratio and variation",
+  "question": "A car uses 8 litres of fuel per 100 km. How far can it go on 30 litres?",
+  "options": [
+   "240 km",
+   "375 km",
+   "400 km",
+   "266 km",
+   "300 km"
+  ],
+  "answer": "b",
+  "answer_text": "375 km",
+  "working": "30/8 x 100"
+ },
+ {
+  "id": 88,
+  "topic": "Ratio, proportion and mixtures",
+  "subtopic": "Ratio and variation",
+  "question": "Boys and girls in a club are in the ratio 7 : 5. When 6 boys leave and 6 girls join, the numbers are equal. How many members are there?",
+  "options": [
+   "60",
+   "72",
+   "48",
+   "84",
+   "96"
+  ],
+  "answer": "b",
+  "answer_text": "72",
+  "working": "7k - 6 = 5k + 6, so k = 6"
+ },
+ {
+  "id": 89,
+  "topic": "Ratio, proportion and mixtures",
+  "subtopic": "Ratio and variation",
+  "question": "The areas of two circles are in the ratio 9 : 16. What is the ratio of their circumferences?",
+  "options": [
+   "3 : 4",
+   "81 : 256",
+   "16 : 9",
+   "9 : 16",
+   "4 : 3"
+  ],
+  "answer": "a",
+  "answer_text": "3 : 4",
+  "working": "Square root of the area ratio"
+ },
+ {
+  "id": 90,
+  "topic": "Ratio, proportion and mixtures",
+  "subtopic": "Ratio and variation",
+  "question": "Two similar cylinders have volumes in the ratio 8 : 27. What is the ratio of their surface areas?",
+  "options": [
+   "16 : 81",
+   "64 : 729",
+   "8 : 27",
+   "2 : 3",
+   "4 : 9"
+  ],
+  "answer": "e",
+  "answer_text": "4 : 9",
+  "working": "Length ratio 2 : 3, then square it"
+ },
+ {
+  "id": 91,
+  "topic": "Averages and ages",
+  "subtopic": "Ages",
+  "question": "A father and son's ages add up to 56. In 4 years the father will be 3 times as old as the son. How old is the son now?",
+  "options": [
+   "12",
+   "14",
+   "8",
+   "10",
+   "16"
+  ],
+  "answer": "a",
+  "answer_text": "12",
+  "working": "60 - s = 3(s + 4)"
+ },
+ {
+  "id": 92,
+  "topic": "Averages and ages",
+  "subtopic": "Ages",
+  "question": "Ten years ago, A was half B's age. Their present ages are in the ratio 3 : 4. What is the total of their present ages?",
+  "options": [
+   "49",
+   "42",
+   "28",
+   "30",
+   "35"
+  ],
+  "answer": "e",
+  "answer_text": "35",
+  "working": "2(3k - 10) = 4k - 10 gives k = 5"
+ },
+ {
+  "id": 93,
+  "topic": "Averages and ages",
+  "subtopic": "Ages",
+  "question": "A family of 5 now has an average age of 30. Five years ago the family had only 4 members, and their average age was 32. How old is the youngest member now?",
+  "options": [
+   "5",
+   "1",
+   "4",
+   "3",
+   "2"
+  ],
+  "answer": "e",
+  "answer_text": "2",
+  "working": "Total now 150; the 4 older members now total 128 + 20 = 148"
+ },
+ {
+  "id": 94,
+  "topic": "Averages and ages",
+  "subtopic": "Ages",
+  "question": "In 10 years a man will be twice as old as he was 15 years ago. How old is he now?",
+  "options": [
+   "35",
+   "45",
+   "30",
+   "40",
+   "25"
+  ],
+  "answer": "d",
+  "answer_text": "40",
+  "working": "x + 10 = 2(x - 15)"
+ },
+ {
+  "id": 95,
+  "topic": "Averages and ages",
+  "subtopic": "Ages",
+  "question": "When A was born, B was 8 years old. Their ages now add up to 36. How old is A?",
+  "options": [
+   "20",
+   "14",
+   "18",
+   "22",
+   "12"
+  ],
+  "answer": "b",
+  "answer_text": "14",
+  "working": "A + (A + 8) = 36"
+ },
+ {
+  "id": 96,
+  "topic": "Averages and ages",
+  "subtopic": "Averages",
+  "question": "The average of 11 results is 50. The average of the first 6 is 49 and of the last 6 is 52. What is the 6th result?",
+  "options": [
+   "56",
+   "48",
+   "50",
+   "54",
+   "52"
+  ],
+  "answer": "a",
+  "answer_text": "56",
+  "working": "294 + 312 - 550; the 6th is counted twice"
+ },
+ {
+  "id": 97,
+  "topic": "Averages and ages",
+  "subtopic": "Averages",
+  "question": "A class of 40 has an average mark of 64. Boys average 70 and girls average 60. How many girls are there?",
+  "options": [
+   "30",
+   "25",
+   "20",
+   "24",
+   "16"
+  ],
+  "answer": "d",
+  "answer_text": "24",
+  "working": "70(40 - g) + 60g = 2560"
+ },
+ {
+  "id": 98,
+  "topic": "Averages and ages",
+  "subtopic": "Averages",
+  "question": "The average of 10 numbers was found to be 40, but one number, 70, had been read as 40. What is the correct average?",
+  "options": [
+   "44",
+   "46",
+   "43",
+   "40",
+   "37"
+  ],
+  "answer": "c",
+  "answer_text": "43",
+  "working": "Total rises by 30"
+ },
+ {
+  "id": 99,
+  "topic": "Averages and ages",
+  "subtopic": "Averages",
+  "question": "The average of 7 consecutive integers is 20. What is the product of the smallest and the largest?",
+  "options": [
+   "340",
+   "391",
+   "399",
+   "357",
+   "400"
+  ],
+  "answer": "b",
+  "answer_text": "391",
+  "working": "17 to 23"
+ },
+ {
+  "id": 100,
+  "topic": "Averages and ages",
+  "subtopic": "Averages",
+  "question": "What is the average of the first 10 multiples of 7?",
+  "options": [
+   "70",
+   "38.5",
+   "35",
+   "77",
+   "38"
+  ],
+  "answer": "b",
+  "answer_text": "38.5",
+  "working": "7 x (1 + 10)/2"
+ },
+ {
+  "id": 101,
+  "topic": "Averages and ages",
+  "subtopic": "Averages",
+  "question": "A cricketer's average after 20 innings is 40. How many runs must he score in his 21st innings to raise his average to 42?",
+  "options": [
+   "62",
+   "80",
+   "42",
+   "82",
+   "84"
+  ],
+  "answer": "d",
+  "answer_text": "82",
+  "working": "21 x 42 - 20 x 40"
+ },
+ {
+  "id": 102,
+  "topic": "Time and work",
+  "subtopic": "Work and pipes",
+  "question": "A can do a job in 20 days. After A has worked alone for 5 days, B joins and they finish the rest in 6 days. How long would B take alone?",
+  "options": [
+   "10 days",
+   "15 days",
+   "13 1/3 days",
+   "12 days",
+   "20 days"
+  ],
+  "answer": "c",
+  "answer_text": "13 1/3 days",
+  "working": "A does 11/20, so B does 9/20 in 6 days"
+ },
+ {
+  "id": 103,
+  "topic": "Time and work",
+  "subtopic": "Work and pipes",
+  "question": "A and B together finish a job in 12 days, B and C in 15 days, and C and A in 20 days. How long would A take alone?",
+  "options": [
+   "40 days",
+   "24 days",
+   "30 days",
+   "60 days",
+   "20 days"
+  ],
+  "answer": "c",
+  "answer_text": "30 days",
+  "working": "A + B + C = (1/12 + 1/15 + 1/20)/2 = 1/10; A = 1/10 - 1/15"
+ },
+ {
+  "id": 104,
+  "topic": "Time and work",
+  "subtopic": "Work and pipes",
+  "question": "Two inlets fill a tank in 12 and 15 hours and an outlet empties it in 10 hours. All three are opened when the tank is half full. How long until it is full?",
+  "options": [
+   "20 hours",
+   "12 hours",
+   "5 hours",
+   "15 hours",
+   "10 hours"
+  ],
+  "answer": "e",
+  "answer_text": "10 hours",
+  "working": "Net 1/12 + 1/15 - 1/10 = 1/20 per hour; half tank"
+ },
+ {
+  "id": 105,
+  "topic": "Time and work",
+  "subtopic": "Work and pipes",
+  "question": "A is 50% more efficient than B, and B alone takes 30 days for a job. They work on alternate days, starting with A. How many days does the job take?",
+  "options": [
+   "12",
+   "24",
+   "18",
+   "23",
+   "25"
+  ],
+  "answer": "b",
+  "answer_text": "24",
+  "working": "A = 1/20, B = 1/30; each 2-day pair does 1/12"
+ },
+ {
+  "id": 106,
+  "topic": "Time and work",
+  "subtopic": "Work and pipes",
+  "question": "A, B and C can do a job in 10, 12 and 15 days. They start together; A leaves after 2 days, and B leaves 3 days before the job is finished. How long does the job take?",
+  "options": [
+   "8 days",
+   "6 days",
+   "7.5 days",
+   "7 days",
+   "9 days"
+  ],
+  "answer": "d",
+  "answer_text": "7 days",
+  "working": "2/10 + (t - 3)/12 + t/15 = 1"
+ },
+ {
+  "id": 107,
+  "topic": "Time and work",
+  "subtopic": "Work and pipes",
+  "question": "6 men and 8 boys can do a job in 10 days; 26 men and 48 boys can do it in 2 days. How long will 15 men and 20 boys take?",
+  "options": [
+   "8 days",
+   "3 days",
+   "5 days",
+   "4 days",
+   "6 days"
+  ],
+  "answer": "d",
+  "answer_text": "4 days",
+  "working": "Man = 1/100, boy = 1/200 per day"
+ },
+ {
+  "id": 108,
+  "topic": "Time and work",
+  "subtopic": "Work and pipes",
+  "question": "A leak empties a full cistern in 8 hours. With a tap filling 6 litres per minute also open, the full cistern empties in 12 hours. What is its capacity?",
+  "options": [
+   "5760 litres",
+   "8640 litres",
+   "2880 litres",
+   "7200 litres",
+   "4320 litres"
+  ],
+  "answer": "b",
+  "answer_text": "8640 litres",
+  "working": "L/480 - 6 = L/720"
+ },
+ {
+  "id": 109,
+  "topic": "Time and work",
+  "subtopic": "Work and pipes",
+  "question": "A and B together do a job in 8 days and are paid Tk 4,000. A alone would take 12 days. What is B's fair share of the pay?",
+  "options": [
+   "Tk 1,500",
+   "Tk 1,333 1/3",
+   "Tk 2,666 2/3",
+   "Tk 1,000",
+   "Tk 2,000"
+  ],
+  "answer": "b",
+  "answer_text": "Tk 1,333 1/3",
+  "working": "Rates 1/12 and 1/24, ratio 2 : 1"
+ },
+ {
+  "id": 110,
+  "topic": "Time and work",
+  "subtopic": "Work and pipes",
+  "question": "A takes 10 days less than B to do a job, and together they take 12 days. How long does A take alone?",
+  "options": [
+   "30 days",
+   "20 days",
+   "24 days",
+   "15 days",
+   "10 days"
+  ],
+  "answer": "b",
+  "answer_text": "20 days",
+  "working": "1/a + 1/(a + 10) = 1/12"
+ },
+ {
+  "id": 111,
+  "topic": "Time and work",
+  "subtopic": "Work and pipes",
+  "question": "3 printers print 1800 pages in 20 minutes. How many printers are needed to print 4500 pages in 15 minutes?",
+  "options": [
+   "6",
+   "10",
+   "12",
+   "8",
+   "9"
+  ],
+  "answer": "b",
+  "answer_text": "10",
+  "working": "Each prints 30 pages a minute; 300 a minute needed"
+ },
+ {
+  "id": 112,
+  "topic": "Time and work",
+  "subtopic": "Work and pipes",
+  "question": "A pipe fills a tank in 3 hours, but because of a leak it takes 3.5 hours. How long would the leak take to empty the full tank?",
+  "options": [
+   "6.5 hours",
+   "10.5 hours",
+   "7 hours",
+   "0.5 hours",
+   "21 hours"
+  ],
+  "answer": "e",
+  "answer_text": "21 hours",
+  "working": "1/3 - 2/7 = 1/21"
+ },
+ {
+  "id": 113,
+  "topic": "Time and work",
+  "subtopic": "Work and pipes",
+  "question": "A fort has food for 300 soldiers for 90 days. After 20 days, 50 soldiers leave. How many more days will the food last?",
+  "options": [
+   "70",
+   "90",
+   "75",
+   "84",
+   "80"
+  ],
+  "answer": "d",
+  "answer_text": "84",
+  "working": "300 x 70 soldier-days shared by 250"
+ },
+ {
+  "id": 114,
+  "topic": "Time and work",
+  "subtopic": "Work and pipes",
+  "question": "Two taps fill a tank in 10 and 15 minutes. Both are opened, and after 3 minutes the first is turned off. How much longer does the second take to fill it?",
+  "options": [
+   "7.5 minutes",
+   "6 minutes",
+   "4.5 minutes",
+   "5 minutes",
+   "9 minutes"
+  ],
+  "answer": "a",
+  "answer_text": "7.5 minutes",
+  "working": "After 3 minutes the tank is half full; 1/2 ÷ 1/15"
+ },
+ {
+  "id": 115,
+  "topic": "Time and work",
+  "subtopic": "Work and pipes",
+  "question": "4 men or 6 women can do a job in 18 days. How long will 6 men and 3 women take?",
+  "options": [
+   "6 days",
+   "8 days",
+   "10 days",
+   "9 days",
+   "12 days"
+  ],
+  "answer": "d",
+  "answer_text": "9 days",
+  "working": "1 man = 1.5 women, so 12 women"
+ },
+ {
+  "id": 116,
+  "topic": "Speed, distance and motion",
+  "subtopic": "Speed and kinematics",
+  "question": "A car travels 120 km in 1.5 hours, rests for 30 minutes, then travels 80 km in 1 hour. What is its average speed for the whole trip?",
+  "options": [
+   "100 km/h",
+   "66 km/h",
+   "75 km/h",
+   "80 km/h",
+   "66 2/3 km/h"
+  ],
+  "answer": "e",
+  "answer_text": "66 2/3 km/h",
+  "working": "200 km in 3 hours, including the rest"
+ },
+ {
+  "id": 117,
+  "topic": "Speed, distance and motion",
+  "subtopic": "Speed and kinematics",
+  "question": "A car accelerates uniformly from 10 m/s to 30 m/s in 5 seconds. How far does it travel in that time?",
+  "options": [
+   "50 m",
+   "150 m",
+   "80 m",
+   "100 m",
+   "200 m"
+  ],
+  "answer": "d",
+  "answer_text": "100 m",
+  "working": "Average speed 20 m/s x 5 s"
+ },
+ {
+  "id": 118,
+  "topic": "Speed, distance and motion",
+  "subtopic": "Speed and kinematics",
+  "question": "A body starts from rest with acceleration 2 m/s². How far does it travel in 6 seconds?",
+  "options": [
+   "72 m",
+   "24 m",
+   "36 m",
+   "12 m",
+   "18 m"
+  ],
+  "answer": "c",
+  "answer_text": "36 m",
+  "working": "s = ½at²"
+ },
+ {
+  "id": 119,
+  "topic": "Speed, distance and motion",
+  "subtopic": "Speed and kinematics",
+  "question": "A ball is thrown straight up at 20 m/s (take g = 10 m/s²). What is its maximum height?",
+  "options": [
+   "10 m",
+   "200 m",
+   "20 m",
+   "2 m",
+   "40 m"
+  ],
+  "answer": "c",
+  "answer_text": "20 m",
+  "working": "v² = u² - 2gh: h = 400/20"
+ },
+ {
+  "id": 120,
+  "topic": "Speed, distance and motion",
+  "subtopic": "Speed and kinematics",
+  "question": "A train slows uniformly from 72 km/h to rest in 40 seconds. What is its deceleration?",
+  "options": [
+   "1 m/s²",
+   "2 m/s²",
+   "0.5 m/s²",
+   "1.8 m/s²",
+   "0.05 m/s²"
+  ],
+  "answer": "c",
+  "answer_text": "0.5 m/s²",
+  "working": "72 km/h = 20 m/s; 20/40"
+ },
+ {
+  "id": 121,
+  "topic": "Speed, distance and motion",
+  "subtopic": "Speed and kinematics",
+  "question": "Two trains of equal length, moving in opposite directions at 50 km/h and 40 km/h, pass each other completely in 10 seconds. How long is each train?",
+  "options": [
+   "100 m",
+   "125 m",
+   "50 m",
+   "150 m",
+   "250 m"
+  ],
+  "answer": "b",
+  "answer_text": "125 m",
+  "working": "90 km/h = 25 m/s; 2L = 250 m"
+ },
+ {
+  "id": 122,
+  "topic": "Speed, distance and motion",
+  "subtopic": "Speed and kinematics",
+  "question": "A thief runs off at 8 km/h. A policeman starts after him 10 minutes later at 10 km/h. How far does the policeman run before catching him?",
+  "options": [
+   "5 1/3 km",
+   "10 km",
+   "4 km",
+   "8 km",
+   "6 2/3 km"
+  ],
+  "answer": "e",
+  "answer_text": "6 2/3 km",
+  "working": "Head start 4/3 km closed at 2 km/h takes 2/3 h; 10 x 2/3"
+ },
+ {
+  "id": 123,
+  "topic": "Speed, distance and motion",
+  "subtopic": "Speed and kinematics",
+  "question": "Walking up a moving escalator takes 30 seconds; standing still on it takes 60 seconds. How long does walking up it take when it is switched off?",
+  "options": [
+   "20 s",
+   "90 s",
+   "60 s",
+   "40 s",
+   "45 s"
+  ],
+  "answer": "c",
+  "answer_text": "60 s",
+  "working": "Walking rate 1/30 - 1/60 = 1/60"
+ },
+ {
+  "id": 124,
+  "topic": "Speed, distance and motion",
+  "subtopic": "Speed and kinematics",
+  "question": "A and B start from the same point on a 600 m circular track and run in opposite directions at 5 m/s and 7 m/s. When do they first meet?",
+  "options": [
+   "After 120 s",
+   "After 100 s",
+   "After 50 s",
+   "After 300 s",
+   "After 25 s"
+  ],
+  "answer": "c",
+  "answer_text": "After 50 s",
+  "working": "Closing speed 12 m/s over 600 m"
+ },
+ {
+  "id": 125,
+  "topic": "Speed, distance and motion",
+  "subtopic": "Speed and kinematics",
+  "question": "A 150 m train at 54 km/h crosses a bridge in 30 seconds. How long is the bridge?",
+  "options": [
+   "1620 m",
+   "300 m",
+   "450 m",
+   "270 m",
+   "150 m"
+  ],
+  "answer": "b",
+  "answer_text": "300 m",
+  "working": "15 m/s x 30 s = 450 m, minus the train"
+ },
+ {
+  "id": 126,
+  "topic": "Speed, distance and motion",
+  "subtopic": "Speed and kinematics",
+  "question": "A man rows at 6 km/h in still water, and the river flows at 2 km/h. Rowing to a place and back takes him 3 hours. How far away is the place?",
+  "options": [
+   "8 km",
+   "6 km",
+   "16 km",
+   "9 km",
+   "12 km"
+  ],
+  "answer": "a",
+  "answer_text": "8 km",
+  "working": "d/8 + d/4 = 3"
+ },
+ {
+  "id": 127,
+  "topic": "Speed, distance and motion",
+  "subtopic": "Speed and kinematics",
+  "question": "A bus travels for 2 hours at 60 km/h and then 3 hours at 40 km/h. What is its average speed?",
+  "options": [
+   "45 km/h",
+   "50 km/h",
+   "48 km/h",
+   "52 km/h",
+   "100 km/h"
+  ],
+  "answer": "c",
+  "answer_text": "48 km/h",
+  "working": "240 km in 5 h"
+ },
+ {
+  "id": 128,
+  "topic": "Speed, distance and motion",
+  "subtopic": "Speed and kinematics",
+  "question": "In a 100 m race, A gives B a 10 m start and still wins by 2 m. What is the ratio of A's speed to B's?",
+  "options": [
+   "10 : 9",
+   "50 : 49",
+   "5 : 4",
+   "11 : 10",
+   "25 : 22"
+  ],
+  "answer": "e",
+  "answer_text": "25 : 22",
+  "working": "A runs 100 m while B runs 88 m"
+ },
+ {
+  "id": 129,
+  "topic": "Speed, distance and motion",
+  "subtopic": "Speed and kinematics",
+  "question": "Taking 1 mile = 1.6 km, what is 50 miles per hour in m/s (to 1 decimal place)?",
+  "options": [
+   "13.9 m/s",
+   "80 m/s",
+   "50 m/s",
+   "18 m/s",
+   "22.2 m/s"
+  ],
+  "answer": "e",
+  "answer_text": "22.2 m/s",
+  "working": "80 km/h x 5/18"
+ },
+ {
+  "id": 130,
+  "topic": "Speed, distance and motion",
+  "subtopic": "Speed and kinematics",
+  "question": "If a car went 10 km/h faster, a 200 km journey would take 1 hour less. What is its speed?",
+  "options": [
+   "40 km/h",
+   "45 km/h",
+   "30 km/h",
+   "50 km/h",
+   "25 km/h"
+  ],
+  "answer": "a",
+  "answer_text": "40 km/h",
+  "working": "200/v - 200/(v + 10) = 1"
+ },
+ {
+  "id": 131,
+  "topic": "Speed, distance and motion",
+  "subtopic": "Speed, races and boats",
+  "question": "In a 1 km race, A beats B by 40 m and B beats C by 50 m. By how much does A beat C?",
+  "options": [
+   "88 m",
+   "92 m",
+   "85 m",
+   "90 m",
+   "10 m"
+  ],
+  "answer": "a",
+  "answer_text": "88 m",
+  "working": "When A runs 1000, B runs 960 and C runs 960 x 0.95 = 912"
+ },
+ {
+  "id": 132,
+  "topic": "Speed, distance and motion",
+  "subtopic": "Speed, races and boats",
+  "question": "A train leaves a station at 8:00 am at 60 km/h. A second train leaves the same station at 9:30 am in the same direction at 90 km/h. When does it catch the first?",
+  "options": [
+   "11:00 am",
+   "1:00 pm",
+   "12:30 pm",
+   "12:00 pm",
+   "11:30 am"
+  ],
+  "answer": "c",
+  "answer_text": "12:30 pm",
+  "working": "90 km head start closed at 30 km/h"
+ },
+ {
+  "id": 133,
+  "topic": "Speed, distance and motion",
+  "subtopic": "Speed, races and boats",
+  "question": "A man rows 30 km downstream and 18 km upstream, taking 3 hours each way. What is his speed in still water?",
+  "options": [
+   "8 km/h",
+   "16 km/h",
+   "10 km/h",
+   "2 km/h",
+   "6 km/h"
+  ],
+  "answer": "a",
+  "answer_text": "8 km/h",
+  "working": "Down 10, up 6; average them"
+ },
+ {
+  "id": 134,
+  "topic": "Speed, distance and motion",
+  "subtopic": "Speed, races and boats",
+  "question": "A car covers the three equal thirds of a journey at 20, 30 and 60 km/h. What is its average speed?",
+  "options": [
+   "36 2/3 km/h",
+   "40 km/h",
+   "33 km/h",
+   "30 km/h",
+   "35 km/h"
+  ],
+  "answer": "d",
+  "answer_text": "30 km/h",
+  "working": "3 / (1/20 + 1/30 + 1/60) = 3 / (1/10)"
+ },
+ {
+  "id": 135,
+  "topic": "Clocks and calendar",
+  "subtopic": "Clocks and calendar",
+  "question": "A clock gains 5 minutes every hour. It is set right at 6:00 am. What is the true time when it shows 6:00 pm the same day?",
+  "options": [
+   "6:55 pm",
+   "5:05 pm",
+   "5:04 8/13 pm",
+   "5:00 pm",
+   "7:00 pm"
+  ],
+  "answer": "c",
+  "answer_text": "5:04 8/13 pm",
+  "working": "65 clock minutes per 60 real; 720 x 60/65 = 664 8/13 min"
+ },
+ {
+  "id": 136,
+  "topic": "Clocks and calendar",
+  "subtopic": "Clocks and calendar",
+  "question": "What is the angle between the hands of a clock at 2:15?",
+  "options": [
+   "7.5°",
+   "15°",
+   "22.5°",
+   "30°",
+   "45°"
+  ],
+  "answer": "c",
+  "answer_text": "22.5°",
+  "working": "|30 x 2 - 5.5 x 15| = |60 - 82.5|"
+ },
+ {
+  "id": 137,
+  "topic": "Clocks and calendar",
+  "subtopic": "Clocks and calendar",
+  "question": "When, between 5 and 6 o'clock, are the hands of a clock first at right angles?",
+  "options": [
+   "5:10",
+   "5:15",
+   "5:16 4/11",
+   "5:43 7/11",
+   "5:10 10/11"
+  ],
+  "answer": "e",
+  "answer_text": "5:10 10/11",
+  "working": "(150 - 90)/5.5 = 120/11 minutes"
+ },
+ {
+  "id": 138,
+  "topic": "Clocks and calendar",
+  "subtopic": "Clocks and calendar",
+  "question": "A clock shows 3:40. What time does its mirror image appear to show?",
+  "options": [
+   "9:20",
+   "8:40",
+   "3:20",
+   "4:20",
+   "8:20"
+  ],
+  "answer": "e",
+  "answer_text": "8:20",
+  "working": "Subtract from 11:60"
+ },
+ {
+  "id": 139,
+  "topic": "Clocks and calendar",
+  "subtopic": "Clocks and calendar",
+  "question": "15 August 1947 was a Friday. What day of the week was 15 August 1948?",
+  "options": [
+   "Monday",
+   "Friday",
+   "Thursday",
+   "Saturday",
+   "Sunday"
+  ],
+  "answer": "e",
+  "answer_text": "Sunday",
+  "working": "366 days in between (29 Feb 1948), which is 2 odd days"
+ },
+ {
+  "id": 140,
+  "topic": "Clocks and calendar",
+  "subtopic": "Clocks and calendar",
+  "question": "Today is Tuesday. What day will it be 100 days from today?",
+  "options": [
+   "Thursday",
+   "Friday",
+   "Tuesday",
+   "Wednesday",
+   "Monday"
+  ],
+  "answer": "a",
+  "answer_text": "Thursday",
+  "working": "100 = 14 x 7 + 2"
+ },
+ {
+  "id": 141,
+  "topic": "Indices, surds and identities",
+  "subtopic": "Algebraic identities and surds",
+  "question": "13^3 - 5^3 - 8^3 = ?",
+  "options": [
+   "0",
+   "1560",
+   "2197",
+   "1040",
+   "780"
+  ],
+  "answer": "b",
+  "answer_text": "1560",
+  "working": "13 + (-5) + (-8) = 0, so the sum of cubes = 3 x 13 x (-5) x (-8)"
+ },
+ {
+  "id": 142,
+  "topic": "Indices, surds and identities",
+  "subtopic": "Algebraic identities and surds",
+  "question": "√(7 + 4√3) = ?",
+  "options": [
+   "2 + √3",
+   "1 + 2√3",
+   "3 + √2",
+   "√7 + 2",
+   "4 + √3"
+  ],
+  "answer": "a",
+  "answer_text": "2 + √3",
+  "working": "(2 + √3)^2 = 4 + 4√3 + 3"
+ },
+ {
+  "id": 143,
+  "topic": "Indices, surds and identities",
+  "subtopic": "Algebraic identities and surds",
+  "question": "If x = 2 + √3, then x^3 + 1/x^3 = ?",
+  "options": [
+   "64",
+   "52",
+   "48",
+   "76",
+   "40"
+  ],
+  "answer": "b",
+  "answer_text": "52",
+  "working": "1/x = 2 - √3, so x + 1/x = 4; x^3 + 1/x^3 = 4^3 - 3 x 4"
+ },
+ {
+  "id": 144,
+  "topic": "Indices, surds and identities",
+  "subtopic": "Algebraic identities and surds",
+  "question": "If x = 3 + 2√2, then √x + 1/√x = ?",
+  "options": [
+   "2",
+   "2√2",
+   "4√2",
+   "6",
+   "√2"
+  ],
+  "answer": "b",
+  "answer_text": "2√2",
+  "working": "√x = 1 + √2 and 1/√x = √2 - 1"
+ },
+ {
+  "id": 145,
+  "topic": "Indices, surds and identities",
+  "subtopic": "Algebraic identities and surds",
+  "question": "If a + 1/a = √3, then a^3 + 1/a^3 = ?",
+  "options": [
+   "0",
+   "3√3",
+   "-3√3",
+   "6√3",
+   "1"
+  ],
+  "answer": "a",
+  "answer_text": "0",
+  "working": "(√3)^3 - 3√3 = 3√3 - 3√3"
+ },
+ {
+  "id": 146,
+  "topic": "Indices, surds and identities",
+  "subtopic": "Algebraic identities and surds",
+  "question": "If a = (√3 + √2)/(√3 - √2) and b = (√3 - √2)/(√3 + √2), then a^2 + b^2 = ?",
+  "options": [
+   "100",
+   "102",
+   "10",
+   "98",
+   "96"
+  ],
+  "answer": "d",
+  "answer_text": "98",
+  "working": "a = 5 + 2√6, b = 5 - 2√6: a + b = 10, ab = 1; 100 - 2"
+ },
+ {
+  "id": 147,
+  "topic": "Indices, surds and identities",
+  "subtopic": "Algebraic identities and surds",
+  "question": "If a + b + c = 6 and ab + bc + ca = 11, what is a^2 + b^2 + c^2?",
+  "options": [
+   "47",
+   "11",
+   "25",
+   "14",
+   "36"
+  ],
+  "answer": "d",
+  "answer_text": "14",
+  "working": "(a + b + c)^2 - 2(ab + bc + ca)"
+ },
+ {
+  "id": 148,
+  "topic": "Indices, surds and identities",
+  "subtopic": "Algebraic identities and surds",
+  "question": "If a + b + c = 0 (and ab + bc + ca ≠ 0), what is (a^2 + b^2 + c^2)/(ab + bc + ca)?",
+  "options": [
+   "1",
+   "-2",
+   "-1",
+   "0",
+   "2"
+  ],
+  "answer": "b",
+  "answer_text": "-2",
+  "working": "a^2 + b^2 + c^2 = 0^2 - 2(ab + bc + ca)"
+ },
+ {
+  "id": 149,
+  "topic": "Indices, surds and identities",
+  "subtopic": "Algebraic identities and surds",
+  "question": "If x - 1/x = 3 and x > 0, what is x^2 - 1/x^2?",
+  "options": [
+   "13",
+   "11",
+   "9",
+   "√13",
+   "3√13"
+  ],
+  "answer": "e",
+  "answer_text": "3√13",
+  "working": "x + 1/x = √(9 + 4); multiply by x - 1/x"
+ },
+ {
+  "id": 150,
+  "topic": "Indices, surds and identities",
+  "subtopic": "Algebraic identities and surds",
+  "question": "1/(1 + √2) + 1/(√2 + √3) + 1/(√3 + √4) = ?",
+  "options": [
+   "√2",
+   "1",
+   "3",
+   "0",
+   "√4 + 1"
+  ],
+  "answer": "b",
+  "answer_text": "1",
+  "working": "Each term rationalises to √(k+1) - √k; the sum telescopes to √4 - 1"
+ },
+ {
+  "id": 151,
+  "topic": "Indices, surds and identities",
+  "subtopic": "Algebraic identities and surds",
+  "question": "√(5 + 2√6) - √(5 - 2√6) = ?",
+  "options": [
+   "2√3",
+   "2√2",
+   "0",
+   "4",
+   "√6"
+  ],
+  "answer": "b",
+  "answer_text": "2√2",
+  "working": "(√3 + √2) - (√3 - √2)"
+ },
+ {
+  "id": 152,
+  "topic": "Indices, surds and identities",
+  "subtopic": "Algebraic identities and surds",
+  "question": "(a + b)^3 - (a - b)^3 = ?",
+  "options": [
+   "2b^3",
+   "2a^3 + 6ab^2",
+   "6ab^2",
+   "6a^2 b",
+   "6a^2 b + 2b^3"
+  ],
+  "answer": "e",
+  "answer_text": "6a^2 b + 2b^3",
+  "working": "The a^3 and ab^2 terms cancel"
+ },
+ {
+  "id": 153,
+  "topic": "Indices, surds and identities",
+  "subtopic": "Algebraic identities and surds",
+  "question": "If a^2 + b^2 = 34 and ab = 15, with a and b positive, what is a + b?",
+  "options": [
+   "7",
+   "64",
+   "4",
+   "8",
+   "2"
+  ],
+  "answer": "d",
+  "answer_text": "8",
+  "working": "(a + b)^2 = 34 + 30"
+ },
+ {
+  "id": 154,
+  "topic": "Indices, surds and identities",
+  "subtopic": "Algebraic identities and surds",
+  "question": "(√7 + √3)^2 + (√7 - √3)^2 = ?",
+  "options": [
+   "10",
+   "20",
+   "14",
+   "40",
+   "4√21"
+  ],
+  "answer": "b",
+  "answer_text": "20",
+  "working": "2(7 + 3); the cross terms cancel"
+ },
+ {
+  "id": 155,
+  "topic": "Indices, surds and identities",
+  "subtopic": "Indices and surds",
+  "question": "27^(2/3) x 16^(-3/4) = ?",
+  "options": [
+   "8/9",
+   "18",
+   "3/2",
+   "72",
+   "9/8"
+  ],
+  "answer": "e",
+  "answer_text": "9/8",
+  "working": "9 x 1/8"
+ },
+ {
+  "id": 156,
+  "topic": "Indices, surds and identities",
+  "subtopic": "Indices and surds",
+  "question": "Simplify (x^3 y^-2)^2 ÷ (x^4 y^-3).",
+  "options": [
+   "x^2/y",
+   "x^2/y^7",
+   "xy",
+   "x^10/y^7",
+   "x^2 y"
+  ],
+  "answer": "a",
+  "answer_text": "x^2/y",
+  "working": "x^6 y^-4 ÷ x^4 y^-3"
+ },
+ {
+  "id": 157,
+  "topic": "Indices, surds and identities",
+  "subtopic": "Indices and surds",
+  "question": "Rationalise 6/(3 - √3).",
+  "options": [
+   "6 + 2√3",
+   "2 + √3",
+   "3 - √3",
+   "3 + √3",
+   "(3 + √3)/2"
+  ],
+  "answer": "d",
+  "answer_text": "3 + √3",
+  "working": "6(3 + √3)/(9 - 3)"
+ },
+ {
+  "id": 158,
+  "topic": "Indices, surds and identities",
+  "subtopic": "Indices and surds",
+  "question": "√12 + √27 - √75 = ?",
+  "options": [
+   "√(-36)",
+   "0",
+   "√3",
+   "2√3",
+   "-√3"
+  ],
+  "answer": "b",
+  "answer_text": "0",
+  "working": "2√3 + 3√3 - 5√3"
+ },
+ {
+  "id": 159,
+  "topic": "Indices, surds and identities",
+  "subtopic": "Indices and surds",
+  "question": "If 2^a = 3 and 3^b = 4, then ab = ?",
+  "options": [
+   "12",
+   "4",
+   "1",
+   "7",
+   "2"
+  ],
+  "answer": "e",
+  "answer_text": "2",
+  "working": "2^(ab) = (2^a)^b = 3^b = 4"
+ },
+ {
+  "id": 160,
+  "topic": "Indices, surds and identities",
+  "subtopic": "Indices and surds",
+  "question": "Which of these sums of surds is the largest?",
+  "options": [
+   "√10",
+   "√7 + 1",
+   "2√2 + 1",
+   "√6 + √2",
+   "√5 + √3"
+  ],
+  "answer": "e",
+  "answer_text": "√5 + √3",
+  "working": "Compare squares: 8 + 2√15 is the biggest"
+ },
+ {
+  "id": 161,
+  "topic": "Indices, surds and identities",
+  "subtopic": "Indices and surds",
+  "question": "(√2 + 1)^-1 = ?",
+  "options": [
+   "√2 + 1",
+   "1 - √2",
+   "√2 - 1",
+   "1/√2 + 1",
+   "(√2 - 1)/3"
+  ],
+  "answer": "c",
+  "answer_text": "√2 - 1",
+  "working": "(√2 + 1)(√2 - 1) = 1"
+ },
+ {
+  "id": 162,
+  "topic": "Indices, surds and identities",
+  "subtopic": "Indices and surds",
+  "question": "5^0 + 5^-1 + 5^-2 = ?",
+  "options": [
+   "3",
+   "1/125",
+   "26/25",
+   "6/25",
+   "31/25"
+  ],
+  "answer": "e",
+  "answer_text": "31/25",
+  "working": "1 + 1/5 + 1/25"
+ },
+ {
+  "id": 163,
+  "topic": "Indices, surds and identities",
+  "subtopic": "Indices and surds",
+  "question": "(0.008)^(-1/3) = ?",
+  "options": [
+   "25",
+   "5",
+   "0.2",
+   "50",
+   "2"
+  ],
+  "answer": "b",
+  "answer_text": "5",
+  "working": "0.008 = (0.2)^3, so the answer is 1/0.2"
+ },
+ {
+  "id": 164,
+  "topic": "Indices, surds and identities",
+  "subtopic": "Indices and surds",
+  "question": "Simplify (2^(n+2) - 2^n) / 2^(n+1).",
+  "options": [
+   "2",
+   "2^n",
+   "3/2",
+   "3",
+   "1/2"
+  ],
+  "answer": "c",
+  "answer_text": "3/2",
+  "working": "2^n(4 - 1) / (2 x 2^n)"
+ },
+ {
+  "id": 165,
+  "topic": "Indices, surds and identities",
+  "subtopic": "Indices and surds",
+  "question": "For positive x and y, the fourth root of 81x^8 y^4 is:",
+  "options": [
+   "9x^4 y^2",
+   "3x^4 y",
+   "3x^2 y",
+   "81x^2 y",
+   "3x^2 y^4"
+  ],
+  "answer": "c",
+  "answer_text": "3x^2 y",
+  "working": "81 = 3^4, x^8 = (x^2)^4"
+ },
+ {
+  "id": 166,
+  "topic": "Indices, surds and identities",
+  "subtopic": "Indices and surds",
+  "question": "√0.0049 x √1.44 = ?",
+  "options": [
+   "8.4",
+   "0.84",
+   "0.084",
+   "0.0168",
+   "0.0084"
+  ],
+  "answer": "c",
+  "answer_text": "0.084",
+  "working": "0.07 x 1.2"
+ },
+ {
+  "id": 167,
+  "topic": "Indices, surds and identities",
+  "subtopic": "Surds and fractions",
+  "question": "1/(√5 + 2) + 1/(√5 - 2) = ?",
+  "options": [
+   "4",
+   "2√5",
+   "√5",
+   "0",
+   "4√5"
+  ],
+  "answer": "b",
+  "answer_text": "2√5",
+  "working": "Common denominator 5 - 4 = 1; numerator 2√5"
+ },
+ {
+  "id": 168,
+  "topic": "Indices, surds and identities",
+  "subtopic": "Surds and fractions",
+  "question": "If √(x + 7) - √x = 1, then x = ?",
+  "options": [
+   "9",
+   "7",
+   "3",
+   "16",
+   "4"
+  ],
+  "answer": "a",
+  "answer_text": "9",
+  "working": "Square √(x+7) = 1 + √x: 7 = 1 + 2√x, √x = 3"
+ },
+ {
+  "id": 169,
+  "topic": "Indices, surds and identities",
+  "subtopic": "Surds and fractions",
+  "question": "0.333... + 0.4545... = ?",
+  "options": [
+   "8/11",
+   "79/99",
+   "26/33",
+   "13/18",
+   "7/9"
+  ],
+  "answer": "c",
+  "answer_text": "26/33",
+  "working": "1/3 + 5/11"
+ },
+ {
+  "id": 170,
+  "topic": "Indices, surds and identities",
+  "subtopic": "Surds and fractions",
+  "question": "(1 - 1/2)(1 - 1/3)(1 - 1/4) ... (1 - 1/50) = ?",
+  "options": [
+   "1/100",
+   "1/49",
+   "1/25",
+   "1/50",
+   "49/50"
+  ],
+  "answer": "d",
+  "answer_text": "1/50",
+  "working": "1/2 x 2/3 x 3/4 x ... x 49/50 telescopes"
+ },
+ {
+  "id": 171,
+  "topic": "Algebraic manipulation and polynomials",
+  "subtopic": "Algebraic manipulation",
+  "question": "Expand (2x - 3)^2.",
+  "options": [
+   "4x^2 + 12x + 9",
+   "4x^2 - 6x + 9",
+   "4x^2 - 12x + 9",
+   "2x^2 - 12x + 9",
+   "4x^2 - 9"
+  ],
+  "answer": "c",
+  "answer_text": "4x^2 - 12x + 9",
+  "working": "(2x)^2 - 2(2x)(3) + 9"
+ },
+ {
+  "id": 172,
+  "topic": "Algebraic manipulation and polynomials",
+  "subtopic": "Algebraic manipulation",
+  "question": "Factorise 6x^2 - x - 2.",
+  "options": [
+   "(2x + 1)(3x - 2)",
+   "(2x - 1)(3x + 2)",
+   "(2x + 2)(3x - 1)",
+   "(6x + 1)(x - 2)",
+   "(3x + 1)(2x - 2)"
+  ],
+  "answer": "a",
+  "answer_text": "(2x + 1)(3x - 2)",
+  "working": "Split -x as -4x + 3x"
+ },
+ {
+  "id": 173,
+  "topic": "Algebraic manipulation and polynomials",
+  "subtopic": "Algebraic manipulation",
+  "question": "Factorise x^3 - 8.",
+  "options": [
+   "(x - 2)^3",
+   "(x - 2)(x^2 + 4)",
+   "(x - 2)(x^2 - 2x + 4)",
+   "(x - 2)(x^2 + 2x + 4)",
+   "(x + 2)(x^2 - 2x + 4)"
+  ],
+  "answer": "d",
+  "answer_text": "(x - 2)(x^2 + 2x + 4)",
+  "working": "Difference of cubes"
+ },
+ {
+  "id": 174,
+  "topic": "Algebraic manipulation and polynomials",
+  "subtopic": "Algebraic manipulation",
+  "question": "Simplify (x^2 - 9)/(x^2 + x - 6).",
+  "options": [
+   "(x - 3)/(x - 2)",
+   "(x - 3)/(x + 2)",
+   "(x - 9)/(x - 6)",
+   "(x + 3)/(x - 2)",
+   "3/2"
+  ],
+  "answer": "a",
+  "answer_text": "(x - 3)/(x - 2)",
+  "working": "(x - 3)(x + 3) / ((x + 3)(x - 2))"
+ },
+ {
+  "id": 175,
+  "topic": "Algebraic manipulation and polynomials",
+  "subtopic": "Algebraic manipulation",
+  "question": "Make r the subject of V = (1/3)πr^2 h.",
+  "options": [
+   "r = √(V/(3πh))",
+   "r = 3V/(πh)",
+   "r = √(3Vπh)",
+   "r = (3V/(πh))^2",
+   "r = √(3V/(πh))"
+  ],
+  "answer": "e",
+  "answer_text": "r = √(3V/(πh))",
+  "working": "r^2 = 3V/(πh)"
+ },
+ {
+  "id": 176,
+  "topic": "Algebraic manipulation and polynomials",
+  "subtopic": "Algebraic manipulation",
+  "question": "1/(x - 1) - 1/(x + 1) = ?",
+  "options": [
+   "0",
+   "2x/(x^2 - 1)",
+   "2/(x - 1)",
+   "-2/(x^2 - 1)",
+   "2/(x^2 - 1)"
+  ],
+  "answer": "e",
+  "answer_text": "2/(x^2 - 1)",
+  "working": "((x + 1) - (x - 1)) / (x^2 - 1)"
+ },
+ {
+  "id": 177,
+  "topic": "Algebraic manipulation and polynomials",
+  "subtopic": "Algebraic manipulation",
+  "question": "Factorise a^2 - b^2 - 2b - 1.",
+  "options": [
+   "(a - b + 1)(a + b - 1)",
+   "(a - b - 1)^2",
+   "(a - b)(a + b) - 1",
+   "(a - b - 1)(a + b + 1)",
+   "(a + b + 1)^2"
+  ],
+  "answer": "d",
+  "answer_text": "(a - b - 1)(a + b + 1)",
+  "working": "a^2 - (b + 1)^2"
+ },
+ {
+  "id": 178,
+  "topic": "Algebraic manipulation and polynomials",
+  "subtopic": "Algebraic manipulation",
+  "question": "If (x + 2)(x + a) = x^2 + 7x + b for all x, what is b?",
+  "options": [
+   "10",
+   "12",
+   "7",
+   "14",
+   "5"
+  ],
+  "answer": "a",
+  "answer_text": "10",
+  "working": "2 + a = 7, so a = 5 and b = 2a"
+ },
+ {
+  "id": 179,
+  "topic": "Algebraic manipulation and polynomials",
+  "subtopic": "Algebraic manipulation",
+  "question": "What is the coefficient of x in (2x + 3)(x - 4)(x + 1)?",
+  "options": [
+   "1",
+   "-9",
+   "17",
+   "-8",
+   "-17"
+  ],
+  "answer": "e",
+  "answer_text": "-17",
+  "working": "(2x + 3)(x^2 - 3x - 4) = 2x^3 - 3x^2 - 17x - 12"
+ },
+ {
+  "id": 180,
+  "topic": "Algebraic manipulation and polynomials",
+  "subtopic": "Algebraic manipulation",
+  "question": "Factorise x^4 + 4.",
+  "options": [
+   "(x + 2)^2 (x - 2)^2",
+   "(x^2 + 2)^2",
+   "(x^2 + 2)(x^2 - 2)",
+   "(x^2 + 2x + 2)(x^2 - 2x + 2)",
+   "It cannot be factorised"
+  ],
+  "answer": "d",
+  "answer_text": "(x^2 + 2x + 2)(x^2 - 2x + 2)",
+  "working": "x^4 + 4x^2 + 4 - 4x^2 = (x^2 + 2)^2 - (2x)^2"
+ },
+ {
+  "id": 181,
+  "topic": "Algebraic manipulation and polynomials",
+  "subtopic": "Algebraic manipulation",
+  "question": "(x^3 - y^3)/(x - y) - (x^2 + y^2) = ?",
+  "options": [
+   "xy",
+   "x^2 + y^2",
+   "-xy",
+   "0",
+   "2xy"
+  ],
+  "answer": "a",
+  "answer_text": "xy",
+  "working": "x^2 + xy + y^2 - x^2 - y^2"
+ },
+ {
+  "id": 182,
+  "topic": "Algebraic manipulation and polynomials",
+  "subtopic": "Algebraic manipulation",
+  "question": "If x + y = 6 and x^3 + y^3 = 72, what is xy?",
+  "options": [
+   "4",
+   "6",
+   "12",
+   "9",
+   "8"
+  ],
+  "answer": "e",
+  "answer_text": "8",
+  "working": "x^3 + y^3 = (x + y)^3 - 3xy(x + y): 216 - 18xy = 72"
+ },
+ {
+  "id": 183,
+  "topic": "Algebraic manipulation and polynomials",
+  "subtopic": "Algebraic manipulation",
+  "question": "(x + 1/x)^2 - (x - 1/x)^2 = ?",
+  "options": [
+   "0",
+   "4",
+   "2/x^2",
+   "4x^2",
+   "2"
+  ],
+  "answer": "b",
+  "answer_text": "4",
+  "working": "The difference of squares is 4 x (x)(1/x)"
+ },
+ {
+  "id": 184,
+  "topic": "Algebraic manipulation and polynomials",
+  "subtopic": "Algebraic manipulation",
+  "question": "Using a factorisation, 999^2 - 1 = ?",
+  "options": [
+   "1,000,000",
+   "998,001",
+   "999,000",
+   "998,000",
+   "997,999"
+  ],
+  "answer": "d",
+  "answer_text": "998,000",
+  "working": "(999 - 1)(999 + 1)"
+ },
+ {
+  "id": 185,
+  "topic": "Algebraic manipulation and polynomials",
+  "subtopic": "Algebraic manipulation",
+  "question": "If p = 2q - 3 and q = 3r + 1, express p in terms of r.",
+  "options": [
+   "6r + 2",
+   "6r - 3",
+   "5r - 2",
+   "6r + 5",
+   "6r - 1"
+  ],
+  "answer": "e",
+  "answer_text": "6r - 1",
+  "working": "2(3r + 1) - 3"
+ },
+ {
+  "id": 186,
+  "topic": "Algebraic manipulation and polynomials",
+  "subtopic": "Polynomials",
+  "question": "What is the remainder when x^3 - 2x^2 + 4 is divided by x - 3?",
+  "options": [
+   "4",
+   "-13",
+   "7",
+   "13",
+   "31"
+  ],
+  "answer": "d",
+  "answer_text": "13",
+  "working": "Remainder theorem: p(3) = 27 - 18 + 4"
+ },
+ {
+  "id": 187,
+  "topic": "Algebraic manipulation and polynomials",
+  "subtopic": "Polynomials",
+  "question": "x + 2 is a factor of x^3 + kx^2 - x - 2. What is k?",
+  "options": [
+   "4",
+   "2",
+   "-2",
+   "1",
+   "-4"
+  ],
+  "answer": "b",
+  "answer_text": "2",
+  "working": "p(-2) = -8 + 4k + 2 - 2 = 0"
+ },
+ {
+  "id": 188,
+  "topic": "Algebraic manipulation and polynomials",
+  "subtopic": "Polynomials",
+  "question": "What is the sum of the squares of the roots of x^3 - 6x^2 + 11x - 6 = 0?",
+  "options": [
+   "36",
+   "25",
+   "14",
+   "11",
+   "6"
+  ],
+  "answer": "c",
+  "answer_text": "14",
+  "working": "Roots 1, 2, 3; or 6^2 - 2 x 11"
+ },
+ {
+  "id": 189,
+  "topic": "Algebraic manipulation and polynomials",
+  "subtopic": "Polynomials",
+  "question": "α, β and γ are the roots of x^3 - 4x^2 + x + 6 = 0. What is αβγ?",
+  "options": [
+   "-4",
+   "1",
+   "4",
+   "-6",
+   "6"
+  ],
+  "answer": "d",
+  "answer_text": "-6",
+  "working": "Product of roots = -d/a"
+ },
+ {
+  "id": 190,
+  "topic": "Algebraic manipulation and polynomials",
+  "subtopic": "Polynomials",
+  "question": "Express 5/((x - 2)(x + 3)) in partial fractions.",
+  "options": [
+   "2/(x - 2) - 3/(x + 3)",
+   "5/(x - 2) - 5/(x + 3)",
+   "1/(x - 2) + 1/(x + 3)",
+   "-1/(x - 2) + 1/(x + 3)",
+   "1/(x - 2) - 1/(x + 3)"
+  ],
+  "answer": "e",
+  "answer_text": "1/(x - 2) - 1/(x + 3)",
+  "working": "A = 5/5 at x = 2, B = 5/(-5) at x = -3"
+ },
+ {
+  "id": 191,
+  "topic": "Algebraic manipulation and polynomials",
+  "subtopic": "Polynomials",
+  "question": "What is the quotient when x^3 + 2x^2 - 5x + 1 is divided by x - 1?",
+  "options": [
+   "x^2 + 3x + 2",
+   "x^2 + 2x - 5",
+   "x^2 + 3x - 2",
+   "x^2 + x - 6",
+   "x^2 - 3x - 2"
+  ],
+  "answer": "c",
+  "answer_text": "x^2 + 3x - 2",
+  "working": "Synthetic division: 1, 3, -2, remainder -1"
+ },
+ {
+  "id": 192,
+  "topic": "Algebraic manipulation and polynomials",
+  "subtopic": "Polynomials",
+  "question": "p(x) leaves remainder 3 when divided by x - 1 and remainder 5 when divided by x - 2. What is the remainder when p(x) is divided by (x - 1)(x - 2)?",
+  "options": [
+   "8",
+   "x + 2",
+   "2x - 1",
+   "2x + 1",
+   "3x + 5"
+  ],
+  "answer": "d",
+  "answer_text": "2x + 1",
+  "working": "Remainder ax + b: a + b = 3, 2a + b = 5"
+ },
+ {
+  "id": 193,
+  "topic": "Algebraic manipulation and polynomials",
+  "subtopic": "Polynomials",
+  "question": "A cubic with leading coefficient 1 has roots 1, -2 and 3. What is its constant term?",
+  "options": [
+   "-6",
+   "2",
+   "0",
+   "-2",
+   "6"
+  ],
+  "answer": "e",
+  "answer_text": "6",
+  "working": "(x - 1)(x + 2)(x - 3): (-1)(2)(-3)"
+ },
+ {
+  "id": 194,
+  "topic": "Algebraic manipulation and polynomials",
+  "subtopic": "Polynomials",
+  "question": "What is the degree of (x^2 + 1)^3 (x - 4)^2?",
+  "options": [
+   "6",
+   "5",
+   "7",
+   "12",
+   "8"
+  ],
+  "answer": "e",
+  "answer_text": "8",
+  "working": "6 + 2"
+ },
+ {
+  "id": 195,
+  "topic": "Algebraic manipulation and polynomials",
+  "subtopic": "Polynomials",
+  "question": "One root of x^3 - 7x + 6 = 0 is 1. What is the product of the other two roots?",
+  "options": [
+   "-6",
+   "7",
+   "-1",
+   "1",
+   "6"
+  ],
+  "answer": "a",
+  "answer_text": "-6",
+  "working": "x^3 - 7x + 6 = (x - 1)(x^2 + x - 6)"
+ },
+ {
+  "id": 196,
+  "topic": "Equations and word problems",
+  "subtopic": "Equations",
+  "question": "Solve 3/(x - 2) = 5/(x + 2).",
+  "options": [
+   "x = 8",
+   "x = 4",
+   "x = -8",
+   "x = 2",
+   "x = 16"
+  ],
+  "answer": "a",
+  "answer_text": "x = 8",
+  "working": "3x + 6 = 5x - 10"
+ },
+ {
+  "id": 197,
+  "topic": "Equations and word problems",
+  "subtopic": "Equations",
+  "question": "Solve y = x + 1 and x^2 + y^2 = 25 with x > 0. What is y?",
+  "options": [
+   "-4",
+   "5",
+   "3",
+   "4",
+   "-3"
+  ],
+  "answer": "d",
+  "answer_text": "4",
+  "working": "2x^2 + 2x - 24 = 0 gives x = 3"
+ },
+ {
+  "id": 198,
+  "topic": "Equations and word problems",
+  "subtopic": "Equations",
+  "question": "What are the roots of 2x^2 - 5x - 3 = 0?",
+  "options": [
+   "-3 and 1/2",
+   "5 and -3",
+   "3 and 1/2",
+   "1.5 and -1",
+   "3 and -1/2"
+  ],
+  "answer": "e",
+  "answer_text": "3 and -1/2",
+  "working": "(2x + 1)(x - 3) = 0"
+ },
+ {
+  "id": 199,
+  "topic": "Equations and word problems",
+  "subtopic": "Equations",
+  "question": "What is the minimum value of x^2 - 6x + 11?",
+  "options": [
+   "3",
+   "-3",
+   "9",
+   "11",
+   "2"
+  ],
+  "answer": "e",
+  "answer_text": "2",
+  "working": "(x - 3)^2 + 2"
+ },
+ {
+  "id": 200,
+  "topic": "Equations and word problems",
+  "subtopic": "Equations",
+  "question": "Solve √(2x + 3) = x.",
+  "options": [
+   "x = 1",
+   "x = 9",
+   "x = 3",
+   "x = -1",
+   "x = 3 or x = -1"
+  ],
+  "answer": "c",
+  "answer_text": "x = 3",
+  "working": "x^2 - 2x - 3 = 0; x = -1 fails, since a square root is not negative"
+ },
+ {
+  "id": 201,
+  "topic": "Equations and word problems",
+  "subtopic": "Equations",
+  "question": "What is the sum of the positive roots of x^4 - 13x^2 + 36 = 0?",
+  "options": [
+   "13",
+   "0",
+   "6",
+   "36",
+   "5"
+  ],
+  "answer": "e",
+  "answer_text": "5",
+  "working": "x^2 = 4 or 9, so x = 2 or 3"
+ },
+ {
+  "id": 202,
+  "topic": "Equations and word problems",
+  "subtopic": "Equations",
+  "question": "What is the sum of the solutions of 2^(2x) - 6 x 2^x + 8 = 0?",
+  "options": [
+   "6",
+   "3",
+   "1",
+   "2",
+   "8"
+  ],
+  "answer": "b",
+  "answer_text": "3",
+  "working": "Let t = 2^x: t = 2 or 4, so x = 1 or 2"
+ },
+ {
+  "id": 203,
+  "topic": "Equations and word problems",
+  "subtopic": "Equations",
+  "question": "Solve x/(x - 1) + 2/(x + 1) = 1.",
+  "options": [
+   "x = -1",
+   "x = 3",
+   "x = 1",
+   "x = 1/3",
+   "x = -1/3"
+  ],
+  "answer": "d",
+  "answer_text": "x = 1/3",
+  "working": "x(x + 1) + 2(x - 1) = x^2 - 1, so 3x = 1"
+ },
+ {
+  "id": 204,
+  "topic": "Equations and word problems",
+  "subtopic": "Equations",
+  "question": "The squares of three consecutive integers add up to 110. What is the largest of them, if all are positive?",
+  "options": [
+   "7",
+   "6",
+   "8",
+   "10",
+   "11"
+  ],
+  "answer": "a",
+  "answer_text": "7",
+  "working": "3n^2 + 2 = 110 gives n = 6"
+ },
+ {
+  "id": 205,
+  "topic": "Equations and word problems",
+  "subtopic": "Equations",
+  "question": "A rectangle's length is 3 more than its width, and its area is 54. What is its perimeter?",
+  "options": [
+   "15",
+   "30",
+   "27",
+   "36",
+   "54"
+  ],
+  "answer": "b",
+  "answer_text": "30",
+  "working": "w(w + 3) = 54 gives w = 6"
+ },
+ {
+  "id": 206,
+  "topic": "Equations and word problems",
+  "subtopic": "Equations",
+  "question": "One root of x^2 + px + 12 = 0 is 3. What is the other root?",
+  "options": [
+   "-4",
+   "4",
+   "-7",
+   "9",
+   "7"
+  ],
+  "answer": "b",
+  "answer_text": "4",
+  "working": "Product of roots = 12"
+ },
+ {
+  "id": 207,
+  "topic": "Equations and word problems",
+  "subtopic": "Equations",
+  "question": "If x + y = 10, y + z = 15 and z + x = 13, what is y?",
+  "options": [
+   "5",
+   "7",
+   "9",
+   "4",
+   "6"
+  ],
+  "answer": "e",
+  "answer_text": "6",
+  "working": "x + y + z = 19, so y = 19 - 13"
+ },
+ {
+  "id": 208,
+  "topic": "Equations and word problems",
+  "subtopic": "Equations",
+  "question": "A number exceeds its square root by 12. What is the number?",
+  "options": [
+   "144",
+   "9",
+   "16",
+   "25",
+   "4"
+  ],
+  "answer": "c",
+  "answer_text": "16",
+  "working": "Let √x = t: t^2 - t - 12 = 0, t = 4"
+ },
+ {
+  "id": 209,
+  "topic": "Equations and word problems",
+  "subtopic": "Equations",
+  "question": "For what value of k is the line y = 2x + k tangent to the curve y = x^2 + 3?",
+  "options": [
+   "2",
+   "4",
+   "-2",
+   "3",
+   "1"
+  ],
+  "answer": "a",
+  "answer_text": "2",
+  "working": "x^2 - 2x + 3 - k = 0 needs discriminant 0: 4 - 4(3 - k) = 0"
+ },
+ {
+  "id": 210,
+  "topic": "Equations and word problems",
+  "subtopic": "Equations",
+  "question": "The roots of x^2 - 8x + c = 0 differ by 2. What is c?",
+  "options": [
+   "16",
+   "15",
+   "12",
+   "7",
+   "20"
+  ],
+  "answer": "b",
+  "answer_text": "15",
+  "working": "Roots 5 and 3"
+ },
+ {
+  "id": 211,
+  "topic": "Equations and word problems",
+  "subtopic": "Equations and word problems",
+  "question": "A two-digit number is 4 times the sum of its digits. Adding 18 reverses its digits. What is the number?",
+  "options": [
+   "48",
+   "24",
+   "42",
+   "36",
+   "12"
+  ],
+  "answer": "b",
+  "answer_text": "24",
+  "working": "b = 2a and b - a = 2"
+ },
+ {
+  "id": 212,
+  "topic": "Equations and word problems",
+  "subtopic": "Equations and word problems",
+  "question": "A test gives +4 for a correct answer and -1 for a wrong one. A student answers all 60 questions and scores 130. How many were correct?",
+  "options": [
+   "38",
+   "32",
+   "35",
+   "40",
+   "42"
+  ],
+  "answer": "a",
+  "answer_text": "38",
+  "working": "4c - (60 - c) = 130"
+ },
+ {
+  "id": 213,
+  "topic": "Equations and word problems",
+  "subtopic": "Equations and word problems",
+  "question": "A positive number exceeds its reciprocal by 15/4. What is the number?",
+  "options": [
+   "4",
+   "15/4",
+   "3",
+   "5",
+   "1/4"
+  ],
+  "answer": "a",
+  "answer_text": "4",
+  "working": "4x^2 - 15x - 4 = 0, (4x + 1)(x - 4) = 0"
+ },
+ {
+  "id": 214,
+  "topic": "Quadratics",
+  "subtopic": "Quadratics",
+  "question": "If α and β are the roots of x^2 - 6x + 4 = 0, then α^2 + β^2 = ?",
+  "options": [
+   "20",
+   "36",
+   "44",
+   "32",
+   "28"
+  ],
+  "answer": "e",
+  "answer_text": "28",
+  "working": "(α + β)^2 - 2αβ = 36 - 8"
+ },
+ {
+  "id": 215,
+  "topic": "Quadratics",
+  "subtopic": "Quadratics",
+  "question": "One root of x^2 - kx + 27 = 0 is the square of the other. What is k?",
+  "options": [
+   "9",
+   "15",
+   "6",
+   "18",
+   "12"
+  ],
+  "answer": "e",
+  "answer_text": "12",
+  "working": "Roots r and r^2 with r^3 = 27: 3 and 9"
+ },
+ {
+  "id": 216,
+  "topic": "Quadratics",
+  "subtopic": "Quadratics",
+  "question": "If x^2 - 4x + 1 = 0, then x^4 + 1/x^4 = ?",
+  "options": [
+   "194",
+   "14",
+   "16",
+   "196",
+   "198"
+  ],
+  "answer": "a",
+  "answer_text": "194",
+  "working": "x + 1/x = 4, x^2 + 1/x^2 = 14, x^4 + 1/x^4 = 14^2 - 2"
+ },
+ {
+  "id": 217,
+  "topic": "Quadratics",
+  "subtopic": "Quadratics",
+  "question": "For which values of k does x^2 - 4x + k = 0 have no real roots?",
+  "options": [
+   "k > 16",
+   "k = 4",
+   "k < -4",
+   "k > 4",
+   "k < 4"
+  ],
+  "answer": "d",
+  "answer_text": "k > 4",
+  "working": "Discriminant 16 - 4k < 0"
+ },
+ {
+  "id": 218,
+  "topic": "Quadratics",
+  "subtopic": "Quadratics",
+  "question": "For what values of k does x^2 + kx + 9 = 0 have equal roots?",
+  "options": [
+   "k = ±3",
+   "k = ±9",
+   "k = ±6",
+   "k = ±18",
+   "k = 6 only"
+  ],
+  "answer": "c",
+  "answer_text": "k = ±6",
+  "working": "k^2 - 36 = 0"
+ },
+ {
+  "id": 219,
+  "topic": "Quadratics",
+  "subtopic": "Quadratics",
+  "question": "For which values of k does kx^2 + 4x + 1 = 0 have two distinct real roots?",
+  "options": [
+   "0 < k < 4",
+   "k > 4",
+   "k ≤ 4",
+   "k < 4",
+   "k < 4 and k ≠ 0"
+  ],
+  "answer": "e",
+  "answer_text": "k < 4 and k ≠ 0",
+  "working": "16 - 4k > 0, and k ≠ 0 or it is not a quadratic"
+ },
+ {
+  "id": 220,
+  "topic": "Quadratics",
+  "subtopic": "Quadratics",
+  "question": "What can be said about the roots of x^2 + kx - 1 = 0?",
+  "options": [
+   "Two distinct real roots for every k",
+   "Real roots only when |k| ≥ 2",
+   "Real roots only when k > 0",
+   "Equal roots for some k",
+   "No real roots for some k"
+  ],
+  "answer": "a",
+  "answer_text": "Two distinct real roots for every k",
+  "working": "Discriminant k^2 + 4 > 0 always"
+ },
+ {
+  "id": 221,
+  "topic": "Quadratics",
+  "subtopic": "Quadratics",
+  "question": "For what value of k does (k - 1)x^2 + 2kx + (k + 2) = 0 have equal roots?",
+  "options": [
+   "1/2",
+   "-2",
+   "1",
+   "0",
+   "2"
+  ],
+  "answer": "e",
+  "answer_text": "2",
+  "working": "4k^2 - 4(k - 1)(k + 2) = 0 gives -k + 2 = 0"
+ },
+ {
+  "id": 222,
+  "topic": "Quadratics",
+  "subtopic": "Quadratics",
+  "question": "For what values of c does the line y = x + c touch the circle x^2 + y^2 = 8?",
+  "options": [
+   "c = ±2√2",
+   "c = ±4",
+   "c = ±2",
+   "c = 4 only",
+   "c = ±8"
+  ],
+  "answer": "b",
+  "answer_text": "c = ±4",
+  "working": "2x^2 + 2cx + c^2 - 8 = 0 needs discriminant 0: 64 - 4c^2 = 0"
+ },
+ {
+  "id": 223,
+  "topic": "Quadratics",
+  "subtopic": "Quadratics",
+  "question": "What is the range of y = x/(x^2 + 1)?",
+  "options": [
+   "y ≥ 0",
+   "-1 ≤ y ≤ 1",
+   "0 ≤ y ≤ 1/2",
+   "-1/2 ≤ y ≤ 1/2",
+   "All real y"
+  ],
+  "answer": "d",
+  "answer_text": "-1/2 ≤ y ≤ 1/2",
+  "working": "yx^2 - x + y = 0 has real x only if 1 - 4y^2 ≥ 0"
+ },
+ {
+  "id": 224,
+  "topic": "Quadratics",
+  "subtopic": "Quadratics",
+  "question": "For which values of k does x^2 - (k + 1)x + 4 = 0 have two distinct positive roots?",
+  "options": [
+   "k > -1",
+   "-5 < k < 3",
+   "k > 3 or k < -5",
+   "k < -5",
+   "k > 3"
+  ],
+  "answer": "e",
+  "answer_text": "k > 3",
+  "working": "Discriminant (k + 1)^2 - 16 > 0 and sum k + 1 > 0 (product 4 > 0 already)"
+ },
+ {
+  "id": 225,
+  "topic": "Quadratics",
+  "subtopic": "Quadratics",
+  "question": "For which values of k does x^2 + 3x + (k - 2) = 0 have roots of opposite signs?",
+  "options": [
+   "k > 0",
+   "k < 2",
+   "k = 2",
+   "k < 17/4",
+   "k > 2"
+  ],
+  "answer": "b",
+  "answer_text": "k < 2",
+  "working": "Product of roots k - 2 < 0 (then the discriminant is automatically positive)"
+ },
+ {
+  "id": 226,
+  "topic": "Quadratics",
+  "subtopic": "Quadratics",
+  "question": "The roots of 3x^2 - 10x + (k + 1) = 0 are reciprocals of each other. What is k?",
+  "options": [
+   "2",
+   "1/3",
+   "4",
+   "3",
+   "-1"
+  ],
+  "answer": "a",
+  "answer_text": "2",
+  "working": "Product of roots (k + 1)/3 = 1; the roots are then 3 and 1/3"
+ },
+ {
+  "id": 227,
+  "topic": "Quadratics",
+  "subtopic": "Quadratics",
+  "question": "One root of x^2 - 9x + c = 0 is twice the other. What is c?",
+  "options": [
+   "18",
+   "3",
+   "9",
+   "20",
+   "27"
+  ],
+  "answer": "a",
+  "answer_text": "18",
+  "working": "r + 2r = 9, so the roots are 3 and 6"
+ },
+ {
+  "id": 228,
+  "topic": "Quadratics",
+  "subtopic": "Quadratics",
+  "question": "For what value of k are the roots of x^2 + (k - 3)x - 5 = 0 equal in size but opposite in sign?",
+  "options": [
+   "-5",
+   "5",
+   "0",
+   "-3",
+   "3"
+  ],
+  "answer": "e",
+  "answer_text": "3",
+  "working": "Sum of roots 3 - k = 0"
+ },
+ {
+  "id": 229,
+  "topic": "Quadratics",
+  "subtopic": "Quadratics",
+  "question": "x^2 - 5x + 6 = 0 and x^2 - 7x + k = 0 have a common root. What is the sum of the possible values of k?",
+  "options": [
+   "2",
+   "22",
+   "24",
+   "10",
+   "12"
+  ],
+  "answer": "b",
+  "answer_text": "22",
+  "working": "The common root is 2 or 3, giving k = 10 or k = 12"
+ },
+ {
+  "id": 230,
+  "topic": "Quadratics",
+  "subtopic": "Quadratics",
+  "question": "Which equation has roots that are each 2 more than the roots of x^2 - 3x + 1 = 0?",
+  "options": [
+   "x^2 - 7x + 11 = 0",
+   "x^2 - 7x + 3 = 0",
+   "x^2 - 3x + 3 = 0",
+   "x^2 + x - 1 = 0",
+   "x^2 - 5x + 5 = 0"
+  ],
+  "answer": "a",
+  "answer_text": "x^2 - 7x + 11 = 0",
+  "working": "Replace x with x - 2"
+ },
+ {
+  "id": 231,
+  "topic": "Quadratics",
+  "subtopic": "Quadratics",
+  "question": "Which equation has roots that are the squares of the roots of x^2 - 3x + 1 = 0?",
+  "options": [
+   "x^2 - 3x + 1 = 0",
+   "x^2 + 7x + 1 = 0",
+   "x^2 - 7x - 1 = 0",
+   "x^2 - 9x + 1 = 0",
+   "x^2 - 7x + 1 = 0"
+  ],
+  "answer": "e",
+  "answer_text": "x^2 - 7x + 1 = 0",
+  "working": "Sum 9 - 2 = 7, product 1"
+ },
+ {
+  "id": 232,
+  "topic": "Quadratics",
+  "subtopic": "Quadratics",
+  "question": "Which equation has roots that are the reciprocals of the roots of 2x^2 - 5x + 3 = 0?",
+  "options": [
+   "3x^2 - 5x + 2 = 0",
+   "2x^2 + 5x + 3 = 0",
+   "5x^2 - 2x + 3 = 0",
+   "3x^2 + 5x + 2 = 0",
+   "2x^2 - 3x + 5 = 0"
+  ],
+  "answer": "a",
+  "answer_text": "3x^2 - 5x + 2 = 0",
+  "working": "Reverse the coefficients"
+ },
+ {
+  "id": 233,
+  "topic": "Quadratics",
+  "subtopic": "Quadratics",
+  "question": "If α and β are the roots of x^2 - 7x + 10 = 0, what is (α - β)^2?",
+  "options": [
+   "3",
+   "49",
+   "9",
+   "29",
+   "89"
+  ],
+  "answer": "c",
+  "answer_text": "9",
+  "working": "(α + β)^2 - 4αβ = 49 - 40"
+ },
+ {
+  "id": 234,
+  "topic": "Quadratics",
+  "subtopic": "Quadratics",
+  "question": "If α and β are the roots of 2x^2 - 6x + 3 = 0, what is α/β + β/α?",
+  "options": [
+   "4",
+   "6",
+   "2",
+   "3",
+   "12"
+  ],
+  "answer": "a",
+  "answer_text": "4",
+  "working": "(α^2 + β^2)/αβ = (9 - 3)/(3/2)"
+ },
+ {
+  "id": 235,
+  "topic": "Quadratics",
+  "subtopic": "Quadratics",
+  "question": "For what value of k is the minimum value of x^2 - 6x + k equal to 5?",
+  "options": [
+   "9",
+   "4",
+   "5",
+   "14",
+   "-4"
+  ],
+  "answer": "d",
+  "answer_text": "14",
+  "working": "(x - 3)^2 + k - 9"
+ },
+ {
+  "id": 236,
+  "topic": "Quadratics",
+  "subtopic": "Quadratics",
+  "question": "For which values of k is kx^2 + 8x + k > 0 for every real x?",
+  "options": [
+   "k > 4",
+   "k > 0",
+   "k < -4 or k > 4",
+   "-4 < k < 4",
+   "k ≥ 4"
+  ],
+  "answer": "a",
+  "answer_text": "k > 4",
+  "working": "Need k > 0 and 64 - 4k^2 < 0"
+ },
+ {
+  "id": 237,
+  "topic": "Quadratics",
+  "subtopic": "Quadratics",
+  "question": "How many integer values of k make x^2 + kx + 4 = 0 have no real roots?",
+  "options": [
+   "8",
+   "6",
+   "7",
+   "9",
+   "3"
+  ],
+  "answer": "c",
+  "answer_text": "7",
+  "working": "k^2 < 16: -3 to 3"
+ },
+ {
+  "id": 238,
+  "topic": "Quadratics",
+  "subtopic": "Quadratics",
+  "question": "Which equation has rational roots?",
+  "options": [
+   "x^2 + 4x + 2 = 0",
+   "2x^2 + x + 3 = 0",
+   "3x^2 - 5x + 1 = 0",
+   "6x^2 - x - 2 = 0",
+   "x^2 - 3x + 1 = 0"
+  ],
+  "answer": "d",
+  "answer_text": "6x^2 - x - 2 = 0",
+  "working": "Its discriminant 1 + 48 = 49 is a perfect square"
+ },
+ {
+  "id": 239,
+  "topic": "Quadratics",
+  "subtopic": "Quadratics",
+  "question": "The roots of x^2 - px + q = 0 differ by 1. What is p^2 - 4q?",
+  "options": [
+   "q",
+   "0",
+   "4",
+   "1",
+   "p"
+  ],
+  "answer": "d",
+  "answer_text": "1",
+  "working": "p^2 - 4q = (α - β)^2"
+ },
+ {
+  "id": 240,
+  "topic": "Quadratics",
+  "subtopic": "Quadratics",
+  "question": "p and q (q ≠ 0) are themselves the roots of x^2 + px + q = 0. What is q?",
+  "options": [
+   "1",
+   "-2",
+   "0",
+   "2",
+   "-1"
+  ],
+  "answer": "b",
+  "answer_text": "-2",
+  "working": "p + q = -p and pq = q, so p = 1 and q = -2"
+ },
+ {
+  "id": 241,
+  "topic": "Quadratics",
+  "subtopic": "Quadratics",
+  "question": "The graph of y = x^2 + bx + 9 touches the x-axis at a positive value of x. What is b?",
+  "options": [
+   "9",
+   "±6",
+   "6",
+   "-6",
+   "-3"
+  ],
+  "answer": "d",
+  "answer_text": "-6",
+  "working": "b^2 = 36, and the touching point -b/2 must be positive"
+ },
+ {
+  "id": 242,
+  "topic": "Quadratics",
+  "subtopic": "Quadratics",
+  "question": "The roots of x^2 + bx + c = 0 are 3 and -5. What are the roots of cx^2 + bx + 1 = 0?",
+  "options": [
+   "3 and -5",
+   "-1/3 and 1/5",
+   "15 and -2",
+   "1/3 and -1/5",
+   "-3 and 5"
+  ],
+  "answer": "d",
+  "answer_text": "1/3 and -1/5",
+  "working": "b = 2, c = -15; reversing the coefficients gives reciprocal roots"
+ },
+ {
+  "id": 243,
+  "topic": "Inequalities and absolute value",
+  "subtopic": "Inequalities and absolute value",
+  "question": "Solve x^2 - 5x + 6 < 0.",
+  "options": [
+   "x < 2 or x > 3",
+   "2 < x < 3",
+   "x > 3",
+   "-3 < x < -2",
+   "1 < x < 6"
+  ],
+  "answer": "b",
+  "answer_text": "2 < x < 3",
+  "working": "(x - 2)(x - 3) < 0"
+ },
+ {
+  "id": 244,
+  "topic": "Inequalities and absolute value",
+  "subtopic": "Inequalities and absolute value",
+  "question": "If -3 ≤ x ≤ 2 and -1 ≤ y ≤ 4, what is the greatest possible value of x - y?",
+  "options": [
+   "1",
+   "4",
+   "3",
+   "-2",
+   "6"
+  ],
+  "answer": "c",
+  "answer_text": "3",
+  "working": "Largest x, smallest y: 2 - (-1)"
+ },
+ {
+  "id": 245,
+  "topic": "Inequalities and absolute value",
+  "subtopic": "Inequalities and absolute value",
+  "question": "What is the sum of all solutions of |2x + 1| = |x - 4|?",
+  "options": [
+   "1",
+   "-5",
+   "-4",
+   "4",
+   "6"
+  ],
+  "answer": "c",
+  "answer_text": "-4",
+  "working": "2x + 1 = x - 4 gives -5; 2x + 1 = 4 - x gives 1"
+ },
+ {
+  "id": 246,
+  "topic": "Inequalities and absolute value",
+  "subtopic": "Inequalities and absolute value",
+  "question": "Solve 3 - 2x > 11.",
+  "options": [
+   "x > -4",
+   "x < 4",
+   "x < -7",
+   "x < -4",
+   "x > 4"
+  ],
+  "answer": "d",
+  "answer_text": "x < -4",
+  "working": "-2x > 8; dividing by a negative flips the sign"
+ },
+ {
+  "id": 247,
+  "topic": "Inequalities and absolute value",
+  "subtopic": "Inequalities and absolute value",
+  "question": "What is the largest integer n with 5n - 7 < 3n + 9?",
+  "options": [
+   "16",
+   "9",
+   "8",
+   "6",
+   "7"
+  ],
+  "answer": "e",
+  "answer_text": "7",
+  "working": "2n < 16, so n < 8"
+ },
+ {
+  "id": 248,
+  "topic": "Inequalities and absolute value",
+  "subtopic": "Inequalities and absolute value",
+  "question": "Solve (x - 1)/(x + 2) > 0.",
+  "options": [
+   "x > 1",
+   "x > -2",
+   "x < -2 or x > 1",
+   "x < -2",
+   "-2 < x < 1"
+  ],
+  "answer": "c",
+  "answer_text": "x < -2 or x > 1",
+  "working": "Numerator and denominator have the same sign"
+ },
+ {
+  "id": 249,
+  "topic": "Inequalities and absolute value",
+  "subtopic": "Inequalities and absolute value",
+  "question": "How many integers x satisfy x^2 < 20?",
+  "options": [
+   "9",
+   "4",
+   "8",
+   "19",
+   "10"
+  ],
+  "answer": "a",
+  "answer_text": "9",
+  "working": "-4 to 4"
+ },
+ {
+  "id": 250,
+  "topic": "Inequalities and absolute value",
+  "subtopic": "Inequalities and absolute value",
+  "question": "Solve |3x - 2| > 7.",
+  "options": [
+   "x < -5/3 or x > 3",
+   "-5/3 < x < 3",
+   "-3 < x < 5/3",
+   "x < -3 or x > 5/3",
+   "x > 3"
+  ],
+  "answer": "a",
+  "answer_text": "x < -5/3 or x > 3",
+  "working": "3x - 2 > 7 or 3x - 2 < -7"
+ },
+ {
+  "id": 251,
+  "topic": "Inequalities and absolute value",
+  "subtopic": "Inequalities and absolute value",
+  "question": "What is the maximum of 3x + 2y subject to x + y ≤ 4, x ≤ 3, x ≥ 0 and y ≥ 0?",
+  "options": [
+   "14",
+   "11",
+   "9",
+   "12",
+   "8"
+  ],
+  "answer": "b",
+  "answer_text": "11",
+  "working": "Check the corners (0, 0), (3, 0), (3, 1), (0, 4)"
+ },
+ {
+  "id": 252,
+  "topic": "Inequalities and absolute value",
+  "subtopic": "Inequalities and absolute value",
+  "question": "If a < b < 0, which statement is always true?",
+  "options": [
+   "1/a > 1/b",
+   "a^2 < b^2",
+   "a/b < 1",
+   "a + b > 0",
+   "ab < 0"
+  ],
+  "answer": "a",
+  "answer_text": "1/a > 1/b",
+  "working": "Try a = -3, b = -2: -1/3 > -1/2"
+ },
+ {
+  "id": 253,
+  "topic": "Inequalities and absolute value",
+  "subtopic": "Inequalities and absolute value",
+  "question": "For x > 0, what is the minimum value of x + 9/x?",
+  "options": [
+   "3",
+   "6",
+   "9",
+   "10",
+   "18"
+  ],
+  "answer": "b",
+  "answer_text": "6",
+  "working": "AM ≥ GM: x + 9/x ≥ 2√9, equality at x = 3"
+ },
+ {
+  "id": 254,
+  "topic": "Inequalities and absolute value",
+  "subtopic": "Inequalities and absolute value",
+  "question": "How many integers satisfy 1 < 2x - 3 ≤ 7?",
+  "options": [
+   "2",
+   "5",
+   "4",
+   "3",
+   "6"
+  ],
+  "answer": "d",
+  "answer_text": "3",
+  "working": "2 < x ≤ 5: 3, 4, 5"
+ },
+ {
+  "id": 255,
+  "topic": "Inequalities and absolute value",
+  "subtopic": "Inequalities and absolute value",
+  "question": "Solve x^3 > 4x.",
+  "options": [
+   "x > 0",
+   "x > 2",
+   "-2 < x < 2",
+   "-2 < x < 0 or x > 2",
+   "x < -2 or 0 < x < 2"
+  ],
+  "answer": "d",
+  "answer_text": "-2 < x < 0 or x > 2",
+  "working": "x(x - 2)(x + 2) > 0"
+ },
+ {
+  "id": 256,
+  "topic": "Inequalities and absolute value",
+  "subtopic": "Inequalities and absolute value",
+  "question": "What is the smallest positive integer n with 2^n > 1000?",
+  "options": [
+   "500",
+   "100",
+   "11",
+   "10",
+   "9"
+  ],
+  "answer": "d",
+  "answer_text": "10",
+  "working": "2^9 = 512, 2^10 = 1024"
+ },
+ {
+  "id": 257,
+  "topic": "Inequalities and absolute value",
+  "subtopic": "Inequalities and absolute value",
+  "question": "Solve 1/x < 2.",
+  "options": [
+   "x < 1/2",
+   "x < 0",
+   "x > 1/2",
+   "x < 0 or x > 1/2",
+   "0 < x < 1/2"
+  ],
+  "answer": "d",
+  "answer_text": "x < 0 or x > 1/2",
+  "working": "Negative x always works; for positive x, 1 < 2x"
+ },
+ {
+  "id": 258,
+  "topic": "Functions and graphs",
+  "subtopic": "Functions",
+  "question": "If f(x) = 3x - 2 and g(x) = x^2 + 1, then f(g(2)) - g(f(2)) = ?",
+  "options": [
+   "4",
+   "-2",
+   "30",
+   "-4",
+   "0"
+  ],
+  "answer": "d",
+  "answer_text": "-4",
+  "working": "f(5) = 13, g(4) = 17"
+ },
+ {
+  "id": 259,
+  "topic": "Functions and graphs",
+  "subtopic": "Functions",
+  "question": "If f(x + 1) = x^2 + 3x, then f(x) = ?",
+  "options": [
+   "x^2 + 5x + 4",
+   "x^2 + 3x + 1",
+   "x^2 + x - 2",
+   "x^2 - x - 2",
+   "x^2 + x"
+  ],
+  "answer": "c",
+  "answer_text": "x^2 + x - 2",
+  "working": "Put x = t - 1: (t - 1)^2 + 3(t - 1)"
+ },
+ {
+  "id": 260,
+  "topic": "Functions and graphs",
+  "subtopic": "Functions",
+  "question": "If f(x) = 2x + 3, what is f^-1(x)?",
+  "options": [
+   "1/(2x + 3)",
+   "(x + 3)/2",
+   "2x - 3",
+   "(3 - x)/2",
+   "(x - 3)/2"
+  ],
+  "answer": "e",
+  "answer_text": "(x - 3)/2",
+  "working": "Swap and solve: x = 2y + 3"
+ },
+ {
+  "id": 261,
+  "topic": "Functions and graphs",
+  "subtopic": "Functions",
+  "question": "What is the range of f(x) = x^2 + 2 for real x?",
+  "options": [
+   "f(x) > 2",
+   "f(x) ≥ 2",
+   "All real numbers",
+   "f(x) ≥ 0",
+   "f(x) ≤ 2"
+  ],
+  "answer": "b",
+  "answer_text": "f(x) ≥ 2",
+  "working": "x^2 ≥ 0"
+ },
+ {
+  "id": 262,
+  "topic": "Functions and graphs",
+  "subtopic": "Functions",
+  "question": "What is the domain of f(x) = 1/(x^2 - 9)?",
+  "options": [
+   "x > 3",
+   "x ≠ 9",
+   "All real x except ±3",
+   "-3 < x < 3",
+   "x ≠ 3"
+  ],
+  "answer": "c",
+  "answer_text": "All real x except ±3",
+  "working": "The denominator is zero at x = ±3"
+ },
+ {
+  "id": 263,
+  "topic": "Functions and graphs",
+  "subtopic": "Functions",
+  "question": "If f(x) = (x + 1)/(x - 1), what is f(f(x))?",
+  "options": [
+   "x",
+   "(x + 1)/(x - 1)",
+   "1/x",
+   "-x",
+   "1"
+  ],
+  "answer": "a",
+  "answer_text": "x",
+  "working": "((x+1)/(x-1) + 1) / ((x+1)/(x-1) - 1) = 2x/2"
+ },
+ {
+  "id": 264,
+  "topic": "Functions and graphs",
+  "subtopic": "Functions",
+  "question": "f(x) = 3x - 1 and f(g(x)) = 6x + 5. What is g(x)?",
+  "options": [
+   "2x + 6",
+   "18x + 14",
+   "2x + 5/3",
+   "3x + 6",
+   "2x + 2"
+  ],
+  "answer": "e",
+  "answer_text": "2x + 2",
+  "working": "3g - 1 = 6x + 5"
+ },
+ {
+  "id": 265,
+  "topic": "Functions and graphs",
+  "subtopic": "Functions",
+  "question": "Which function is odd?",
+  "options": [
+   "x^2 + 1",
+   "|x|",
+   "x^3 - x",
+   "cos x",
+   "x^2 - x"
+  ],
+  "answer": "c",
+  "answer_text": "x^3 - x",
+  "working": "f(-x) = -f(x)"
+ },
+ {
+  "id": 266,
+  "topic": "Functions and graphs",
+  "subtopic": "Functions",
+  "question": "The graph of y = f(x) is moved 3 units right and 2 units up. What is the new equation?",
+  "options": [
+   "y = f(x + 2) - 3",
+   "y = f(x + 3) + 2",
+   "y = f(x - 3) + 2",
+   "y = f(x - 3) - 2",
+   "y = f(x - 2) + 3"
+  ],
+  "answer": "c",
+  "answer_text": "y = f(x - 3) + 2",
+  "working": "Right shift replaces x with x - 3"
+ },
+ {
+  "id": 267,
+  "topic": "Functions and graphs",
+  "subtopic": "Functions",
+  "question": "What is the reflection of y = f(x) in the x-axis?",
+  "options": [
+   "y = -f(-x)",
+   "y = -f(x)",
+   "y = f(x) - 1",
+   "y = 1/f(x)",
+   "y = f(-x)"
+  ],
+  "answer": "b",
+  "answer_text": "y = -f(x)",
+  "working": "Each y-value changes sign"
+ },
+ {
+  "id": 268,
+  "topic": "Functions and graphs",
+  "subtopic": "Functions",
+  "question": "f(x) = x^2 - 4x with domain x ≥ 2. What is f^-1(x)?",
+  "options": [
+   "2 + √(x - 4)",
+   "2 - √(x + 4)",
+   "2 + √(x + 4)",
+   "√x + 4",
+   "√(x + 4) - 2"
+  ],
+  "answer": "c",
+  "answer_text": "2 + √(x + 4)",
+  "working": "x^2 - 4x = (x - 2)^2 - 4; take the positive root"
+ },
+ {
+  "id": 269,
+  "topic": "Functions and graphs",
+  "subtopic": "Functions",
+  "question": "f(x) = ax + b with f(1) = 5 and f(3) = 11. What is f(10)?",
+  "options": [
+   "35",
+   "32",
+   "50",
+   "28",
+   "30"
+  ],
+  "answer": "b",
+  "answer_text": "32",
+  "working": "a = 3, b = 2"
+ },
+ {
+  "id": 270,
+  "topic": "Functions and graphs",
+  "subtopic": "Functions",
+  "question": "What is the minimum value of |x - 2| + |x + 3|?",
+  "options": [
+   "2",
+   "1",
+   "5",
+   "3",
+   "0"
+  ],
+  "answer": "c",
+  "answer_text": "5",
+  "working": "The distance from -3 to 2"
+ },
+ {
+  "id": 271,
+  "topic": "Functions and graphs",
+  "subtopic": "Functions",
+  "question": "f(x) = x^2 for x < 1 and f(x) = 2x + 1 for x ≥ 1. What is f(-2) + f(2)?",
+  "options": [
+   "8",
+   "10",
+   "9",
+   "5",
+   "1"
+  ],
+  "answer": "c",
+  "answer_text": "9",
+  "working": "4 + 5"
+ },
+ {
+  "id": 272,
+  "topic": "Functions and graphs",
+  "subtopic": "Functions",
+  "question": "If f(x) = 2^x, then f(x + 3)/f(x - 1) = ?",
+  "options": [
+   "4",
+   "32",
+   "16",
+   "2^(2x + 2)",
+   "8"
+  ],
+  "answer": "c",
+  "answer_text": "16",
+  "working": "2^((x + 3) - (x - 1))"
+ },
+ {
+  "id": 273,
+  "topic": "Functions and graphs",
+  "subtopic": "Functions",
+  "question": "How many different functions are there from a 3-element set to a 2-element set?",
+  "options": [
+   "3",
+   "9",
+   "6",
+   "5",
+   "8"
+  ],
+  "answer": "e",
+  "answer_text": "8",
+  "working": "Each of the 3 inputs has 2 choices"
+ },
+ {
+  "id": 274,
+  "topic": "Functions and graphs",
+  "subtopic": "Graphs",
+  "question": "What is the vertex of the parabola y = 2x^2 - 8x + 3?",
+  "options": [
+   "(2, 3)",
+   "(-2, -5)",
+   "(4, 3)",
+   "(-2, 27)",
+   "(2, -5)"
+  ],
+  "answer": "e",
+  "answer_text": "(2, -5)",
+  "working": "x = 8/4 = 2, y = 8 - 16 + 3"
+ },
+ {
+  "id": 275,
+  "topic": "Functions and graphs",
+  "subtopic": "Graphs",
+  "question": "The curve y = x^2 - 4x + 3 meets the line y = x - 1 at two points. What is the sum of their x-coordinates?",
+  "options": [
+   "3",
+   "-5",
+   "5",
+   "1",
+   "4"
+  ],
+  "answer": "c",
+  "answer_text": "5",
+  "working": "x^2 - 5x + 4 = 0"
+ },
+ {
+  "id": 276,
+  "topic": "Functions and graphs",
+  "subtopic": "Graphs",
+  "question": "What is the gradient of the line 4x - 2y + 7 = 0?",
+  "options": [
+   "7/2",
+   "2",
+   "1/2",
+   "-2",
+   "4"
+  ],
+  "answer": "b",
+  "answer_text": "2",
+  "working": "y = 2x + 7/2"
+ },
+ {
+  "id": 277,
+  "topic": "Functions and graphs",
+  "subtopic": "Graphs",
+  "question": "Which line passes through (2, 3) and is parallel to y = -3x + 1?",
+  "options": [
+   "y = 3x - 3",
+   "y = -3x + 3",
+   "y = -3x + 9",
+   "y = (1/3)x + 7/3",
+   "y = -3x - 3"
+  ],
+  "answer": "c",
+  "answer_text": "y = -3x + 9",
+  "working": "3 = -6 + c"
+ },
+ {
+  "id": 278,
+  "topic": "Functions and graphs",
+  "subtopic": "Graphs",
+  "question": "The x-intercepts of y = (x - 1)(x + 3) and its y-intercept form a triangle. What is its area?",
+  "options": [
+   "3",
+   "12",
+   "9",
+   "4",
+   "6"
+  ],
+  "answer": "e",
+  "answer_text": "6",
+  "working": "Base from -3 to 1 is 4; y-intercept -3"
+ },
+ {
+  "id": 279,
+  "topic": "Functions and graphs",
+  "subtopic": "Graphs",
+  "question": "What are the asymptotes of y = 2 + 3/(x - 1)?",
+  "options": [
+   "x = 2 and y = 1",
+   "x = 3 and y = 2",
+   "x = 1 and y = 3",
+   "x = -1 and y = 2",
+   "x = 1 and y = 2"
+  ],
+  "answer": "e",
+  "answer_text": "x = 1 and y = 2",
+  "working": "Undefined at x = 1; 3/(x - 1) tends to 0"
+ },
+ {
+  "id": 280,
+  "topic": "Functions and graphs",
+  "subtopic": "Graphs",
+  "question": "Which graph passes through the origin?",
+  "options": [
+   "y = x^2 - 3x",
+   "y = 1/x",
+   "y = 2^x",
+   "y = x - 3",
+   "y = x^2 + 1"
+  ],
+  "answer": "a",
+  "answer_text": "y = x^2 - 3x",
+  "working": "Substitute x = 0"
+ },
+ {
+  "id": 281,
+  "topic": "Functions and graphs",
+  "subtopic": "Graphs",
+  "question": "The line 2x + 3y = 12 meets the axes at P and Q. What is the length of PQ?",
+  "options": [
+   "4√3",
+   "2√13",
+   "13",
+   "10",
+   "√10"
+  ],
+  "answer": "b",
+  "answer_text": "2√13",
+  "working": "P(6, 0), Q(0, 4): √(36 + 16)"
+ },
+ {
+  "id": 282,
+  "topic": "Functions and graphs",
+  "subtopic": "Graphs",
+  "question": "The curve y = a x b^x (b > 0) passes through (0, 3) and (2, 12). What is y when x = 3?",
+  "options": [
+   "24",
+   "48",
+   "27",
+   "18",
+   "36"
+  ],
+  "answer": "a",
+  "answer_text": "24",
+  "working": "a = 3, b^2 = 4 so b = 2"
+ },
+ {
+  "id": 283,
+  "topic": "Functions and graphs",
+  "subtopic": "Graphs",
+  "question": "What is the gradient of the line joining the origin to the turning point of y = x^2 - 6x + 5?",
+  "options": [
+   "-3/4",
+   "4/3",
+   "3/4",
+   "-4/3",
+   "-2"
+  ],
+  "answer": "d",
+  "answer_text": "-4/3",
+  "working": "Turning point (3, -4)"
+ },
+ {
+  "id": 284,
+  "topic": "Functions and graphs",
+  "subtopic": "Graphs",
+  "question": "Where do the lines y = 2x + 1 and y = -x + 7 intersect?",
+  "options": [
+   "(2, 3)",
+   "(5, 2)",
+   "(3, 7)",
+   "(2, 5)",
+   "(1, 3)"
+  ],
+  "answer": "d",
+  "answer_text": "(2, 5)",
+  "working": "2x + 1 = -x + 7"
+ },
+ {
+  "id": 285,
+  "topic": "Functions and graphs",
+  "subtopic": "Graphs",
+  "question": "Which equation has a circle as its graph?",
+  "options": [
+   "x^2 + 2y^2 = 8",
+   "x^2 - y^2 = 4",
+   "y = x^2",
+   "xy = 4",
+   "x^2 + y^2 + 4x = 5"
+  ],
+  "answer": "e",
+  "answer_text": "x^2 + y^2 + 4x = 5",
+  "working": "(x + 2)^2 + y^2 = 9"
+ },
+ {
+  "id": 286,
+  "topic": "Exponents and logarithms",
+  "subtopic": "Exponents and logarithms",
+  "question": "Given log 2 = 0.301 and log 3 = 0.477, log 72 = ?",
+  "options": [
+   "1.778",
+   "0.857",
+   "1.857",
+   "2.158",
+   "1.556"
+  ],
+  "answer": "c",
+  "answer_text": "1.857",
+  "working": "72 = 2^3 x 3^2: 0.903 + 0.954"
+ },
+ {
+  "id": 287,
+  "topic": "Exponents and logarithms",
+  "subtopic": "Exponents and logarithms",
+  "question": "If 2^x x 4^(x+1) = 128, then x = ?",
+  "options": [
+   "7/3",
+   "2",
+   "3",
+   "5/3",
+   "5/2"
+  ],
+  "answer": "d",
+  "answer_text": "5/3",
+  "working": "2^(3x + 2) = 2^7"
+ },
+ {
+  "id": 288,
+  "topic": "Exponents and logarithms",
+  "subtopic": "Exponents and logarithms",
+  "question": "If log₃(x - 1) + log₃(x + 1) = 1, then x = ?",
+  "options": [
+   "4",
+   "±2",
+   "2",
+   "√3",
+   "-2"
+  ],
+  "answer": "c",
+  "answer_text": "2",
+  "working": "x^2 - 1 = 3, and x > 1"
+ },
+ {
+  "id": 289,
+  "topic": "Exponents and logarithms",
+  "subtopic": "Exponents and logarithms",
+  "question": "If 5^x = 3, then 25^(x+1) = ?",
+  "options": [
+   "9",
+   "625",
+   "225",
+   "75",
+   "125"
+  ],
+  "answer": "c",
+  "answer_text": "225",
+  "working": "(5^x)^2 x 25"
+ },
+ {
+  "id": 290,
+  "topic": "Exponents and logarithms",
+  "subtopic": "Exponents and logarithms",
+  "question": "ln(e^3) + log₁₀1000 = ?",
+  "options": [
+   "e^3 + 3",
+   "9",
+   "6",
+   "3",
+   "0"
+  ],
+  "answer": "c",
+  "answer_text": "6",
+  "working": "3 + 3"
+ },
+ {
+  "id": 291,
+  "topic": "Exponents and logarithms",
+  "subtopic": "Exponents and logarithms",
+  "question": "Solve e^(2x) = 7.",
+  "options": [
+   "x = 2 ln 7",
+   "x = ln 7 - 2",
+   "x = (ln 7)/2",
+   "x = √(ln 7)",
+   "x = ln 3.5"
+  ],
+  "answer": "c",
+  "answer_text": "x = (ln 7)/2",
+  "working": "2x = ln 7"
+ },
+ {
+  "id": 292,
+  "topic": "Exponents and logarithms",
+  "subtopic": "Exponents and logarithms",
+  "question": "If log_b 8 = 3/2, what is b?",
+  "options": [
+   "16",
+   "4",
+   "64",
+   "12",
+   "2"
+  ],
+  "answer": "b",
+  "answer_text": "4",
+  "working": "b^(3/2) = 8, so b = 8^(2/3)"
+ },
+ {
+  "id": 293,
+  "topic": "Exponents and logarithms",
+  "subtopic": "Exponents and logarithms",
+  "question": "log₄32 = ?",
+  "options": [
+   "8",
+   "5",
+   "2",
+   "3/2",
+   "5/2"
+  ],
+  "answer": "e",
+  "answer_text": "5/2",
+  "working": "2^5 = (2^2)^(5/2)"
+ },
+ {
+  "id": 294,
+  "topic": "Exponents and logarithms",
+  "subtopic": "Exponents and logarithms",
+  "question": "2 log 5 + log 4 (base 10) = ?",
+  "options": [
+   "log 14",
+   "1",
+   "log 29",
+   "20",
+   "2"
+  ],
+  "answer": "e",
+  "answer_text": "2",
+  "working": "log 25 + log 4 = log 100"
+ },
+ {
+  "id": 295,
+  "topic": "Exponents and logarithms",
+  "subtopic": "Exponents and logarithms",
+  "question": "Solve log₂(x + 3) - log₂(x - 1) = 2.",
+  "options": [
+   "x = 5/3",
+   "x = 7/3",
+   "x = 1/3",
+   "x = 7",
+   "x = 3"
+  ],
+  "answer": "b",
+  "answer_text": "x = 7/3",
+  "working": "(x + 3)/(x - 1) = 4"
+ },
+ {
+  "id": 296,
+  "topic": "Exponents and logarithms",
+  "subtopic": "Exponents and logarithms",
+  "question": "A substance has a half-life of 5 years. What fraction remains after 20 years?",
+  "options": [
+   "1/20",
+   "1/4",
+   "1/8",
+   "1/32",
+   "1/16"
+  ],
+  "answer": "e",
+  "answer_text": "1/16",
+  "working": "4 half-lives: (1/2)^4"
+ },
+ {
+  "id": 297,
+  "topic": "Exponents and logarithms",
+  "subtopic": "Exponents and logarithms",
+  "question": "A population grows as P = 1000e^(0.02t), with t in years. How long does it take to double, to 1 decimal place?",
+  "options": [
+   "50 years",
+   "34.7 years",
+   "14.4 years",
+   "20 years",
+   "69.3 years"
+  ],
+  "answer": "b",
+  "answer_text": "34.7 years",
+  "working": "t = ln 2 / 0.02"
+ },
+ {
+  "id": 298,
+  "topic": "Exponents and logarithms",
+  "subtopic": "Exponents and logarithms",
+  "question": "Given log 2 = 0.3010, how many digits does 2^100 have?",
+  "options": [
+   "31",
+   "100",
+   "32",
+   "29",
+   "30"
+  ],
+  "answer": "a",
+  "answer_text": "31",
+  "working": "log(2^100) = 30.10, so 31 digits"
+ },
+ {
+  "id": 299,
+  "topic": "Exponents and logarithms",
+  "subtopic": "Exponents and logarithms",
+  "question": "If log x = a and log y = b, then log(x^2/√y) = ?",
+  "options": [
+   "2a + b/2",
+   "(2a - b)/2",
+   "a^2/√b",
+   "2a - b/2",
+   "2a - 2b"
+  ],
+  "answer": "d",
+  "answer_text": "2a - b/2",
+  "working": "2 log x - ½ log y"
+ },
+ {
+  "id": 300,
+  "topic": "Exponents and logarithms",
+  "subtopic": "Exponents and logarithms",
+  "question": "Solve 3^x = 5, correct to 2 decimal places.",
+  "options": [
+   "1.67",
+   "0.60",
+   "1.46",
+   "0.68",
+   "2.24"
+  ],
+  "answer": "c",
+  "answer_text": "1.46",
+  "working": "x = ln 5 / ln 3 = 1.4649..."
+ },
+ {
+  "id": 301,
+  "topic": "Exponents and logarithms",
+  "subtopic": "Exponents and logarithms",
+  "question": "Which of these logarithms is the largest?",
+  "options": [
+   "log₂10",
+   "log₁₀2000",
+   "log₅100",
+   "ln 20",
+   "log₃30"
+  ],
+  "answer": "a",
+  "answer_text": "log₂10",
+  "working": "3.32, 3.10, 2.86, 3.00 and 3.30"
+ },
+ {
+  "id": 302,
+  "topic": "Sequences and series",
+  "subtopic": "Sequences and series",
+  "question": "What is the smallest number of terms of 24, 20, 16, ... whose sum is 72?",
+  "options": [
+   "4",
+   "6",
+   "3",
+   "8",
+   "9"
+  ],
+  "answer": "a",
+  "answer_text": "4",
+  "working": "n(52 - 4n)/2 = 72 gives n = 4 or 9"
+ },
+ {
+  "id": 303,
+  "topic": "Sequences and series",
+  "subtopic": "Sequences and series",
+  "question": "In a geometric progression the 2nd term is 6 and the 5th term is 162. What is the 1st term?",
+  "options": [
+   "18",
+   "2",
+   "1",
+   "6",
+   "3"
+  ],
+  "answer": "b",
+  "answer_text": "2",
+  "working": "r^3 = 27"
+ },
+ {
+  "id": 304,
+  "topic": "Sequences and series",
+  "subtopic": "Sequences and series",
+  "question": "What is the sum of all two-digit multiples of 7?",
+  "options": [
+   "735",
+   "784",
+   "728",
+   "700",
+   "672"
+  ],
+  "answer": "c",
+  "answer_text": "728",
+  "working": "14 to 98: 13 terms averaging 56"
+ },
+ {
+  "id": 305,
+  "topic": "Sequences and series",
+  "subtopic": "Sequences and series",
+  "question": "What is the nth term of 5, 8, 11, 14, ...?",
+  "options": [
+   "5n + 3",
+   "3n + 2",
+   "3n - 1",
+   "n + 3",
+   "3n + 5"
+  ],
+  "answer": "b",
+  "answer_text": "3n + 2",
+  "working": "Difference 3; first term 3 x 1 + 2"
+ },
+ {
+  "id": 306,
+  "topic": "Sequences and series",
+  "subtopic": "Sequences and series",
+  "question": "What is the 10th term of 3, 8, 15, 24, 35, ...?",
+  "options": [
+   "120",
+   "143",
+   "100",
+   "110",
+   "99"
+  ],
+  "answer": "a",
+  "answer_text": "120",
+  "working": "n^2 + 2n"
+ },
+ {
+  "id": 307,
+  "topic": "Sequences and series",
+  "subtopic": "Sequences and series",
+  "question": "Which term of 7, 12, 17, ... equals 152?",
+  "options": [
+   "28th",
+   "145th",
+   "30th",
+   "29th",
+   "31st"
+  ],
+  "answer": "c",
+  "answer_text": "30th",
+  "working": "7 + 5(n - 1) = 152"
+ },
+ {
+  "id": 308,
+  "topic": "Sequences and series",
+  "subtopic": "Sequences and series",
+  "question": "What is the sum to infinity of 1 - 1/2 + 1/4 - 1/8 + ...?",
+  "options": [
+   "1",
+   "2",
+   "3/2",
+   "1/2",
+   "2/3"
+  ],
+  "answer": "e",
+  "answer_text": "2/3",
+  "working": "1/(1 + 1/2)"
+ },
+ {
+  "id": 309,
+  "topic": "Sequences and series",
+  "subtopic": "Sequences and series",
+  "question": "A geometric progression has 3rd term 12 and 6th term -96. What is the sum of its first 5 terms?",
+  "options": [
+   "-33",
+   "33",
+   "-93",
+   "11",
+   "93"
+  ],
+  "answer": "b",
+  "answer_text": "33",
+  "working": "r^3 = -8 so r = -2 and a = 3"
+ },
+ {
+  "id": 310,
+  "topic": "Sequences and series",
+  "subtopic": "Sequences and series",
+  "question": "What is the sum of (2k - 1) for k = 1 to 10?",
+  "options": [
+   "110",
+   "100",
+   "99",
+   "55",
+   "121"
+  ],
+  "answer": "b",
+  "answer_text": "100",
+  "working": "Sum of the first n odd numbers is n^2"
+ },
+ {
+  "id": 311,
+  "topic": "Sequences and series",
+  "subtopic": "Sequences and series",
+  "question": "What is 1^2 + 2^2 + ... + 20^2?",
+  "options": [
+   "2100",
+   "2870",
+   "420",
+   "2780",
+   "8000"
+  ],
+  "answer": "b",
+  "answer_text": "2870",
+  "working": "n(n + 1)(2n + 1)/6"
+ },
+ {
+  "id": 312,
+  "topic": "Sequences and series",
+  "subtopic": "Sequences and series",
+  "question": "Three numbers in arithmetic progression add up to 27 and multiply to 504. What is the largest?",
+  "options": [
+   "14",
+   "13",
+   "12",
+   "9",
+   "18"
+  ],
+  "answer": "a",
+  "answer_text": "14",
+  "working": "Middle 9: (9 - d) x 9 x (9 + d) = 504 gives d = 5"
+ },
+ {
+  "id": 313,
+  "topic": "Sequences and series",
+  "subtopic": "Sequences and series",
+  "question": "Three arithmetic means are inserted between 3 and 19. What is the middle one?",
+  "options": [
+   "11",
+   "15",
+   "13",
+   "9",
+   "7"
+  ],
+  "answer": "a",
+  "answer_text": "11",
+  "working": "3, 7, 11, 15, 19"
+ },
+ {
+  "id": 314,
+  "topic": "Sequences and series",
+  "subtopic": "Sequences and series",
+  "question": "a1 = 1, a2 = 3 and each later term is the sum of the two before it. What is a7?",
+  "options": [
+   "21",
+   "18",
+   "29",
+   "47",
+   "26"
+  ],
+  "answer": "c",
+  "answer_text": "29",
+  "working": "1, 3, 4, 7, 11, 18, 29"
+ },
+ {
+  "id": 315,
+  "topic": "Sequences and series",
+  "subtopic": "Sequences and series",
+  "question": "u1 = 3 and u(n+1) = 2u(n) - 1. What is u5?",
+  "options": [
+   "48",
+   "17",
+   "65",
+   "33",
+   "31"
+  ],
+  "answer": "d",
+  "answer_text": "33",
+  "working": "3, 5, 9, 17, 33"
+ },
+ {
+  "id": 316,
+  "topic": "Sequences and series",
+  "subtopic": "Sequences and series",
+  "question": "1/(1 x 2) + 1/(2 x 3) + ... + 1/(99 x 100) = ?",
+  "options": [
+   "1/100",
+   "100/101",
+   "1",
+   "98/99",
+   "99/100"
+  ],
+  "answer": "e",
+  "answer_text": "99/100",
+  "working": "Each term is 1/k - 1/(k + 1)"
+ },
+ {
+  "id": 317,
+  "topic": "Binomial expansion",
+  "subtopic": "Binomial expansion",
+  "question": "What is the coefficient of x^3 in (1 + 2x)^5?",
+  "options": [
+   "10",
+   "40",
+   "80",
+   "32",
+   "160"
+  ],
+  "answer": "c",
+  "answer_text": "80",
+  "working": "C(5, 3) x 2^3"
+ },
+ {
+  "id": 318,
+  "topic": "Binomial expansion",
+  "subtopic": "Binomial expansion",
+  "question": "What is the term independent of x in (x + 1/x)^6?",
+  "options": [
+   "20",
+   "6",
+   "15",
+   "30",
+   "1"
+  ],
+  "answer": "a",
+  "answer_text": "20",
+  "working": "The middle term, C(6, 3)"
+ },
+ {
+  "id": 319,
+  "topic": "Binomial expansion",
+  "subtopic": "Binomial expansion",
+  "question": "What is the term independent of x in (2x^2 - 1/x)^6?",
+  "options": [
+   "60",
+   "15",
+   "240",
+   "-160",
+   "-60"
+  ],
+  "answer": "a",
+  "answer_text": "60",
+  "working": "Power 12 - 3r = 0 gives r = 4: C(6, 4) x 2^2 x (-1)^4"
+ },
+ {
+  "id": 320,
+  "topic": "Binomial expansion",
+  "subtopic": "Binomial expansion",
+  "question": "What is the sum of the coefficients in the expansion of (3x - 2)^7?",
+  "options": [
+   "3^7",
+   "0",
+   "-1",
+   "5^7",
+   "1"
+  ],
+  "answer": "e",
+  "answer_text": "1",
+  "working": "Put x = 1"
+ },
+ {
+  "id": 321,
+  "topic": "Binomial expansion",
+  "subtopic": "Binomial expansion",
+  "question": "What is the coefficient of the middle term of (a + b)^8?",
+  "options": [
+   "35",
+   "70",
+   "28",
+   "56",
+   "8"
+  ],
+  "answer": "b",
+  "answer_text": "70",
+  "working": "The 5th term: C(8, 4)"
+ },
+ {
+  "id": 322,
+  "topic": "Binomial expansion",
+  "subtopic": "Binomial expansion",
+  "question": "Using the first three terms of a binomial expansion, (1.02)^10 is approximately:",
+  "options": [
+   "1.2",
+   "1.218",
+   "1.020",
+   "1.18",
+   "1.22"
+  ],
+  "answer": "b",
+  "answer_text": "1.218",
+  "working": "1 + 10(0.02) + 45(0.02)^2"
+ },
+ {
+  "id": 323,
+  "topic": "Binomial expansion",
+  "subtopic": "Binomial expansion",
+  "question": "In the expansion of (1 + x)^-1 for |x| < 1, what is the coefficient of x^3?",
+  "options": [
+   "1",
+   "3",
+   "0",
+   "-3",
+   "-1"
+  ],
+  "answer": "e",
+  "answer_text": "-1",
+  "working": "1 - x + x^2 - x^3 + ..."
+ },
+ {
+  "id": 324,
+  "topic": "Binomial expansion",
+  "subtopic": "Binomial expansion",
+  "question": "What is the coefficient of x^2 in the expansion of √(1 + 4x)?",
+  "options": [
+   "-2",
+   "4",
+   "-1/8",
+   "2",
+   "-4"
+  ],
+  "answer": "a",
+  "answer_text": "-2",
+  "working": "(½)(-½)/2 x 16"
+ },
+ {
+  "id": 325,
+  "topic": "Binomial expansion",
+  "subtopic": "Binomial expansion",
+  "question": "How many distinct terms are in the expansion of (a + b + c)^4?",
+  "options": [
+   "81",
+   "12",
+   "5",
+   "10",
+   "15"
+  ],
+  "answer": "e",
+  "answer_text": "15",
+  "working": "C(4 + 2, 2)"
+ },
+ {
+  "id": 326,
+  "topic": "Binomial expansion",
+  "subtopic": "Binomial expansion",
+  "question": "In (1 + ax)^n, the coefficients of x and x^2 are 8 and 24. What is n?",
+  "options": [
+   "4",
+   "6",
+   "8",
+   "2",
+   "3"
+  ],
+  "answer": "a",
+  "answer_text": "4",
+  "working": "na = 8 and n(n - 1)a^2/2 = 24 give n = 4, a = 2"
+ },
+ {
+  "id": 327,
+  "topic": "Sets and logic",
+  "subtopic": "Sets",
+  "question": "Of 100 students, 45 study Physics, 50 Chemistry and 40 Biology; 15 study Physics and Chemistry, 20 Chemistry and Biology, 10 Physics and Biology, and 5 all three. How many study none of them?",
+  "options": [
+   "10",
+   "5",
+   "0",
+   "25",
+   "15"
+  ],
+  "answer": "b",
+  "answer_text": "5",
+  "working": "45 + 50 + 40 - 15 - 20 - 10 + 5 = 95"
+ },
+ {
+  "id": 328,
+  "topic": "Sets and logic",
+  "subtopic": "Sets",
+  "question": "In a survey, 70% of people like tea and 80% like coffee. What is the smallest possible percentage who like both?",
+  "options": [
+   "20%",
+   "30%",
+   "70%",
+   "50%",
+   "56%"
+  ],
+  "answer": "d",
+  "answer_text": "50%",
+  "working": "70 + 80 - 100"
+ },
+ {
+  "id": 329,
+  "topic": "Sets and logic",
+  "subtopic": "Sets",
+  "question": "n(A) = 12, n(B) = 9 and n(A ∪ B) = 17. What is n(A ∩ B)?",
+  "options": [
+   "5",
+   "4",
+   "3",
+   "21",
+   "8"
+  ],
+  "answer": "b",
+  "answer_text": "4",
+  "working": "12 + 9 - 17"
+ },
+ {
+  "id": 330,
+  "topic": "Sets and logic",
+  "subtopic": "Sets",
+  "question": "How many elements does the power set of {a, b, c, d} have?",
+  "options": [
+   "24",
+   "15",
+   "16",
+   "8",
+   "4"
+  ],
+  "answer": "c",
+  "answer_text": "16",
+  "working": "2^4"
+ },
+ {
+  "id": 331,
+  "topic": "Sets and logic",
+  "subtopic": "Sets",
+  "question": "A = {x : x is a prime number less than 20}. What is n(A)?",
+  "options": [
+   "8",
+   "7",
+   "19",
+   "9",
+   "10"
+  ],
+  "answer": "a",
+  "answer_text": "8",
+  "working": "2, 3, 5, 7, 11, 13, 17, 19"
+ },
+ {
+  "id": 332,
+  "topic": "Sets and logic",
+  "subtopic": "Sets",
+  "question": "U = {1, 2, ..., 10}, A = even numbers in U and B = multiples of 3 in U. How many elements are in A' ∩ B?",
+  "options": [
+   "5",
+   "2",
+   "4",
+   "1",
+   "3"
+  ],
+  "answer": "b",
+  "answer_text": "2",
+  "working": "Odd multiples of 3: 3 and 9"
+ },
+ {
+  "id": 333,
+  "topic": "Sets and logic",
+  "subtopic": "Sets",
+  "question": "What is the contrapositive of 'If it rains, the ground is wet'?",
+  "options": [
+   "If it does not rain, the ground is not wet",
+   "It rains and the ground is not wet",
+   "If the ground is wet, it rained",
+   "The ground is wet only if it does not rain",
+   "If the ground is not wet, it did not rain"
+  ],
+  "answer": "e",
+  "answer_text": "If the ground is not wet, it did not rain",
+  "working": "Contrapositive of P → Q is not Q → not P"
+ },
+ {
+  "id": 334,
+  "topic": "Sets and logic",
+  "subtopic": "Sets",
+  "question": "By De Morgan's law, (A ∪ B)' = ?",
+  "options": [
+   "A' ∩ B'",
+   "A' ∩ B",
+   "A ∩ B",
+   "A' ∪ B'",
+   "A ∪ B'"
+  ],
+  "answer": "a",
+  "answer_text": "A' ∩ B'",
+  "working": "Not in A or B means not in A and not in B"
+ },
+ {
+  "id": 335,
+  "topic": "Sets and logic",
+  "subtopic": "Sets",
+  "question": "If n(A) = 3 and n(B) = 4, how many elements are in A x B?",
+  "options": [
+   "7",
+   "64",
+   "12",
+   "81",
+   "1"
+  ],
+  "answer": "c",
+  "answer_text": "12",
+  "working": "Ordered pairs: 3 x 4"
+ },
+ {
+  "id": 336,
+  "topic": "Sets and logic",
+  "subtopic": "Sets",
+  "question": "n(U) = 50, n(A) = 30 and n(B) = 35. What is the largest possible value of n(A ∩ B)?",
+  "options": [
+   "65",
+   "5",
+   "15",
+   "30",
+   "35"
+  ],
+  "answer": "d",
+  "answer_text": "30",
+  "working": "A could lie entirely inside B"
+ },
+ {
+  "id": 337,
+  "topic": "Counting and probability",
+  "subtopic": "Permutations and combinations",
+  "question": "How many 4-digit even numbers can be formed from 0, 1, 2, 3, 4, 5 with no digit repeated?",
+  "options": [
+   "156",
+   "120",
+   "144",
+   "180",
+   "300"
+  ],
+  "answer": "a",
+  "answer_text": "156",
+  "working": "Ending in 0: 5 x 4 x 3 = 60; ending in 2 or 4: 2 x 4 x 4 x 3 = 96"
+ },
+ {
+  "id": 338,
+  "topic": "Counting and probability",
+  "subtopic": "Permutations and combinations",
+  "question": "A committee of 5 is chosen from 6 men and 4 women. In how many ways can it include at least 2 women?",
+  "options": [
+   "192",
+   "246",
+   "120",
+   "186",
+   "66"
+  ],
+  "answer": "d",
+  "answer_text": "186",
+  "working": "252 total - 6 (no women) - 60 (one woman)"
+ },
+ {
+  "id": 339,
+  "topic": "Counting and probability",
+  "subtopic": "Permutations and combinations",
+  "question": "In how many ways can the letters of MATHEMATICS be arranged?",
+  "options": [
+   "4,989,600",
+   "39,916,800",
+   "9,979,200",
+   "2,494,800",
+   "19,958,400"
+  ],
+  "answer": "a",
+  "answer_text": "4,989,600",
+  "working": "11! / (2! x 2! x 2!) for M, A, T"
+ },
+ {
+  "id": 340,
+  "topic": "Counting and probability",
+  "subtopic": "Permutations and combinations",
+  "question": "In how many ways can 6 people sit around a round table?",
+  "options": [
+   "120",
+   "360",
+   "24",
+   "60",
+   "720"
+  ],
+  "answer": "a",
+  "answer_text": "120",
+  "working": "(6 - 1)!"
+ },
+ {
+  "id": 341,
+  "topic": "Counting and probability",
+  "subtopic": "Permutations and combinations",
+  "question": "In how many ways can 8 people sit in a row if A and B must not sit together?",
+  "options": [
+   "35,280",
+   "40,320",
+   "10,080",
+   "20,160",
+   "30,240"
+  ],
+  "answer": "e",
+  "answer_text": "30,240",
+  "working": "8! - 2 x 7!"
+ },
+ {
+  "id": 342,
+  "topic": "Counting and probability",
+  "subtopic": "Permutations and combinations",
+  "question": "In how many ways can the letters of LETTER be arranged so that the two E's are together?",
+  "options": [
+   "180",
+   "120",
+   "360",
+   "60",
+   "30"
+  ],
+  "answer": "d",
+  "answer_text": "60",
+  "working": "Treat EE as one block: 5!/2! (for the two T's)"
+ },
+ {
+  "id": 343,
+  "topic": "Counting and probability",
+  "subtopic": "Permutations and combinations",
+  "question": "In how many ways can 3 books be chosen from 8 if one particular book must be included?",
+  "options": [
+   "7",
+   "28",
+   "21",
+   "35",
+   "56"
+  ],
+  "answer": "c",
+  "answer_text": "21",
+  "working": "Choose the other 2 from 7"
+ },
+ {
+  "id": 344,
+  "topic": "Counting and probability",
+  "subtopic": "Permutations and combinations",
+  "question": "How many solutions in non-negative integers does a + b + c = 10 have?",
+  "options": [
+   "55",
+   "45",
+   "66",
+   "120",
+   "36"
+  ],
+  "answer": "c",
+  "answer_text": "66",
+  "working": "Stars and bars: C(12, 2)"
+ },
+ {
+  "id": 345,
+  "topic": "Counting and probability",
+  "subtopic": "Permutations and combinations",
+  "question": "How many paths are there from (0, 0) to (4, 3) moving only one unit right or up at each step?",
+  "options": [
+   "7",
+   "70",
+   "35",
+   "21",
+   "12"
+  ],
+  "answer": "c",
+  "answer_text": "35",
+  "working": "Choose which 3 of the 7 steps go up"
+ },
+ {
+  "id": 346,
+  "topic": "Counting and probability",
+  "subtopic": "Permutations and combinations",
+  "question": "In how many ways can 4 boys and 3 girls stand in a row so that no two girls are next to each other?",
+  "options": [
+   "2880",
+   "1440",
+   "144",
+   "720",
+   "5040"
+  ],
+  "answer": "b",
+  "answer_text": "1440",
+  "working": "Arrange boys 4!, choose 3 of the 5 gaps, arrange girls 3!"
+ },
+ {
+  "id": 347,
+  "topic": "Counting and probability",
+  "subtopic": "Permutations and combinations",
+  "question": "In how many ways can 6 people be split into 3 pairs?",
+  "options": [
+   "45",
+   "90",
+   "20",
+   "15",
+   "30"
+  ],
+  "answer": "d",
+  "answer_text": "15",
+  "working": "5 x 3 x 1"
+ },
+ {
+  "id": 348,
+  "topic": "Counting and probability",
+  "subtopic": "Permutations and combinations",
+  "question": "How many different necklaces can be made from 7 different beads?",
+  "options": [
+   "720",
+   "360",
+   "120",
+   "2520",
+   "5040"
+  ],
+  "answer": "b",
+  "answer_text": "360",
+  "working": "Circular arrangements (7 - 1)!, halved because a necklace can be flipped"
+ },
+ {
+  "id": 349,
+  "topic": "Counting and probability",
+  "subtopic": "Permutations and combinations",
+  "question": "How many rectangles of any size are there on an 8 x 8 chessboard?",
+  "options": [
+   "784",
+   "64",
+   "204",
+   "1024",
+   "1296"
+  ],
+  "answer": "e",
+  "answer_text": "1296",
+  "working": "Choose 2 of 9 horizontal and 2 of 9 vertical lines"
+ },
+ {
+  "id": 350,
+  "topic": "Counting and probability",
+  "subtopic": "Permutations and combinations",
+  "question": "A password is 2 letters (A to Z) followed by 3 digits, with repetition allowed. How many passwords are possible?",
+  "options": [
+   "468,000",
+   "17,576,000",
+   "67,600",
+   "676,000",
+   "650,000"
+  ],
+  "answer": "d",
+  "answer_text": "676,000",
+  "working": "26^2 x 10^3"
+ },
+ {
+  "id": 351,
+  "topic": "Counting and probability",
+  "subtopic": "Permutations and combinations",
+  "question": "In how many ways can 3 men and 2 women be chosen from 5 men and 4 women?",
+  "options": [
+   "60",
+   "10",
+   "40",
+   "126",
+   "20"
+  ],
+  "answer": "a",
+  "answer_text": "60",
+  "working": "C(5, 3) x C(4, 2)"
+ },
+ {
+  "id": 352,
+  "topic": "Counting and probability",
+  "subtopic": "Probability",
+  "question": "Two cards are drawn from a 52-card deck without replacement. What is the probability that both are aces?",
+  "options": [
+   "1/221",
+   "1/13",
+   "1/169",
+   "1/663",
+   "2/221"
+  ],
+  "answer": "a",
+  "answer_text": "1/221",
+  "working": "4/52 x 3/51"
+ },
+ {
+  "id": 353,
+  "topic": "Counting and probability",
+  "subtopic": "Probability",
+  "question": "A die is rolled twice. What is the probability that the second roll is higher than the first?",
+  "options": [
+   "11/36",
+   "1/2",
+   "5/12",
+   "7/12",
+   "1/6"
+  ],
+  "answer": "c",
+  "answer_text": "5/12",
+  "working": "(36 - 6 ties)/2 = 15 outcomes"
+ },
+ {
+  "id": 354,
+  "topic": "Counting and probability",
+  "subtopic": "Probability",
+  "question": "Bag A has 3 red and 2 blue balls; bag B has 1 red and 4 blue. A bag is chosen at random and one ball drawn. What is the probability it is red?",
+  "options": [
+   "3/10",
+   "1/2",
+   "4/5",
+   "2/5",
+   "3/25"
+  ],
+  "answer": "d",
+  "answer_text": "2/5",
+  "working": "1/2 x 3/5 + 1/2 x 1/5"
+ },
+ {
+  "id": 355,
+  "topic": "Counting and probability",
+  "subtopic": "Probability",
+  "question": "What is the probability that a randomly chosen leap year has 53 Sundays?",
+  "options": [
+   "2/7",
+   "1/7",
+   "1/2",
+   "3/7",
+   "53/366"
+  ],
+  "answer": "a",
+  "answer_text": "2/7",
+  "working": "366 = 52 weeks + 2 days; 2 of 7 day-pairs include Sunday"
+ },
+ {
+  "id": 356,
+  "topic": "Counting and probability",
+  "subtopic": "Probability",
+  "question": "Three dice are rolled. What is the probability that all three show the same number?",
+  "options": [
+   "1/18",
+   "1/216",
+   "1/36",
+   "3/216",
+   "1/6"
+  ],
+  "answer": "c",
+  "answer_text": "1/36",
+  "working": "6 favourable out of 216"
+ },
+ {
+  "id": 357,
+  "topic": "Counting and probability",
+  "subtopic": "Probability",
+  "question": "A die is rolled 4 times. What is the probability of at least one six?",
+  "options": [
+   "625/1296",
+   "1/1296",
+   "4/6",
+   "2/3",
+   "671/1296"
+  ],
+  "answer": "e",
+  "answer_text": "671/1296",
+  "working": "1 - (5/6)^4"
+ },
+ {
+  "id": 358,
+  "topic": "Counting and probability",
+  "subtopic": "Probability",
+  "question": "Two coins are tossed. Given that at least one is heads, what is the probability that both are heads?",
+  "options": [
+   "2/3",
+   "3/4",
+   "1/2",
+   "1/4",
+   "1/3"
+  ],
+  "answer": "e",
+  "answer_text": "1/3",
+  "working": "HH out of HH, HT, TH"
+ },
+ {
+  "id": 359,
+  "topic": "Counting and probability",
+  "subtopic": "Probability",
+  "question": "A and B are independent with P(A) = 0.5 and P(B) = 0.4. What is P(A ∪ B)?",
+  "options": [
+   "0.2",
+   "0.8",
+   "0.7",
+   "0.9",
+   "0.5"
+  ],
+  "answer": "c",
+  "answer_text": "0.7",
+  "working": "0.5 + 0.4 - 0.2"
+ },
+ {
+  "id": 360,
+  "topic": "Counting and probability",
+  "subtopic": "Probability",
+  "question": "A and B are mutually exclusive with P(A) = 0.3 and P(B) = 0.45. What is the probability that neither happens?",
+  "options": [
+   "0.25",
+   "0.55",
+   "0.385",
+   "0.75",
+   "0.135"
+  ],
+  "answer": "a",
+  "answer_text": "0.25",
+  "working": "1 - (0.3 + 0.45)"
+ },
+ {
+  "id": 361,
+  "topic": "Counting and probability",
+  "subtopic": "Probability",
+  "question": "A game costs Tk 2 to play. You roll a die and win Tk 10 if it shows a six. What is your expected gain per game?",
+  "options": [
+   "-Tk 2",
+   "Tk 4/3",
+   "Tk 1/3",
+   "-Tk 1/3",
+   "Tk 0"
+  ],
+  "answer": "d",
+  "answer_text": "-Tk 1/3",
+  "working": "10/6 - 2"
+ },
+ {
+  "id": 362,
+  "topic": "Counting and probability",
+  "subtopic": "Probability",
+  "question": "Two children are chosen at random from 4 boys and 3 girls. What is the probability of one boy and one girl?",
+  "options": [
+   "1/2",
+   "2/7",
+   "3/7",
+   "4/7",
+   "12/49"
+  ],
+  "answer": "d",
+  "answer_text": "4/7",
+  "working": "(4 x 3)/C(7, 2) = 12/21"
+ },
+ {
+  "id": 363,
+  "topic": "Counting and probability",
+  "subtopic": "Probability",
+  "question": "Machine A makes 60% of a factory's items, 2% of them defective; machine B makes 40%, 5% defective. A randomly chosen item is defective. What is the probability it came from B?",
+  "options": [
+   "1/2",
+   "1/20",
+   "2/5",
+   "5/8",
+   "3/8"
+  ],
+  "answer": "d",
+  "answer_text": "5/8",
+  "working": "0.02/(0.012 + 0.02)"
+ },
+ {
+  "id": 364,
+  "topic": "Counting and probability",
+  "subtopic": "Probability",
+  "question": "A point is chosen at random inside a square of side 2. What is the probability that it is within 1 unit of the centre?",
+  "options": [
+   "3/4",
+   "1/4",
+   "π/2",
+   "π/4",
+   "1/π"
+  ],
+  "answer": "d",
+  "answer_text": "π/4",
+  "working": "Circle area π over square area 4"
+ },
+ {
+  "id": 365,
+  "topic": "Counting and probability",
+  "subtopic": "Probability",
+  "question": "Three people are chosen at random. What is the probability that they were all born in different months (assume all months equally likely)?",
+  "options": [
+   "55/72",
+   "1/1728",
+   "17/72",
+   "11/12",
+   "1/12"
+  ],
+  "answer": "a",
+  "answer_text": "55/72",
+  "working": "12 x 11 x 10 / 12^3"
+ },
+ {
+  "id": 366,
+  "topic": "Counting and probability",
+  "subtopic": "Probability",
+  "question": "A fair coin is tossed 5 times. What is the probability of exactly 2 heads?",
+  "options": [
+   "2/5",
+   "3/8",
+   "5/16",
+   "1/32",
+   "1/16"
+  ],
+  "answer": "c",
+  "answer_text": "5/16",
+  "working": "C(5, 2)/32"
+ },
+ {
+  "id": 367,
+  "topic": "Counting and probability",
+  "subtopic": "Probability",
+  "question": "The odds in favour of an event are 3 : 5. What is its probability?",
+  "options": [
+   "1/3",
+   "3/8",
+   "3/5",
+   "5/8",
+   "2/5"
+  ],
+  "answer": "b",
+  "answer_text": "3/8",
+  "working": "3 out of 3 + 5"
+ },
+ {
+  "id": 368,
+  "topic": "Statistics",
+  "subtopic": "Statistics",
+  "question": "What is the median of 7, 2, 9, 4, 11, 6?",
+  "options": [
+   "5.5",
+   "6",
+   "7",
+   "6.5",
+   "8"
+  ],
+  "answer": "d",
+  "answer_text": "6.5",
+  "working": "Sorted: 2, 4, 6, 7, 9, 11; average the middle two"
+ },
+ {
+  "id": 369,
+  "topic": "Statistics",
+  "subtopic": "Statistics",
+  "question": "For the data 3, 5, 5, 7, 8, 8, 8, 10, what is mean minus mode?",
+  "options": [
+   "-2",
+   "1.25",
+   "-1.25",
+   "2",
+   "0"
+  ],
+  "answer": "c",
+  "answer_text": "-1.25",
+  "working": "Mean 54/8 = 6.75, mode 8"
+ },
+ {
+  "id": 370,
+  "topic": "Statistics",
+  "subtopic": "Statistics",
+  "question": "What is the interquartile range of 1, 3, 5, 7, 9, 11, 13, 15?",
+  "options": [
+   "14",
+   "6",
+   "7",
+   "10",
+   "8"
+  ],
+  "answer": "e",
+  "answer_text": "8",
+  "working": "Lower half median 4, upper half median 12"
+ },
+ {
+  "id": 371,
+  "topic": "Statistics",
+  "subtopic": "Statistics",
+  "question": "What is the variance of 2, 4, 6, 8 (treating them as the whole population)?",
+  "options": [
+   "2.5",
+   "5",
+   "20",
+   "√5",
+   "6.67"
+  ],
+  "answer": "b",
+  "answer_text": "5",
+  "working": "Mean 5; (9 + 1 + 1 + 9)/4"
+ },
+ {
+  "id": 372,
+  "topic": "Statistics",
+  "subtopic": "Statistics",
+  "question": "Every value in a data set is multiplied by 3 and then increased by 2. What happens to the standard deviation?",
+  "options": [
+   "It is increased by 2",
+   "It does not change",
+   "It is multiplied by 9",
+   "It is multiplied by 3",
+   "It is multiplied by 3 and increased by 2"
+  ],
+  "answer": "d",
+  "answer_text": "It is multiplied by 3",
+  "working": "Adding a constant does not change spread"
+ },
+ {
+  "id": 373,
+  "topic": "Statistics",
+  "subtopic": "Statistics",
+  "question": "Classes 0-10, 10-20 and 20-30 have frequencies 5, 8 and 7. What is the estimated mean?",
+  "options": [
+   "16",
+   "15",
+   "320",
+   "14",
+   "17"
+  ],
+  "answer": "a",
+  "answer_text": "16",
+  "working": "(5 x 5 + 15 x 8 + 25 x 7)/20"
+ },
+ {
+  "id": 374,
+  "topic": "Statistics",
+  "subtopic": "Statistics",
+  "question": "The mean of 5 numbers is 12. One number is changed from 8 to 18. What is the new mean?",
+  "options": [
+   "13",
+   "14",
+   "22",
+   "12",
+   "15"
+  ],
+  "answer": "b",
+  "answer_text": "14",
+  "working": "Total rises by 10"
+ },
+ {
+  "id": 375,
+  "topic": "Statistics",
+  "subtopic": "Statistics",
+  "question": "The values 1, 2, 3 and 4 occur 3, 5, 6 and 2 times. What is the median?",
+  "options": [
+   "2.75",
+   "3",
+   "2",
+   "2.5",
+   "3.5"
+  ],
+  "answer": "d",
+  "answer_text": "2.5",
+  "working": "16 values; the 8th is 2 and the 9th is 3"
+ },
+ {
+  "id": 376,
+  "topic": "Statistics",
+  "subtopic": "Statistics",
+  "question": "In a pie chart, a sector has angle 72°. What percentage of the total does it represent?",
+  "options": [
+   "36%",
+   "7.2%",
+   "72%",
+   "25%",
+   "20%"
+  ],
+  "answer": "e",
+  "answer_text": "20%",
+  "working": "72/360"
+ },
+ {
+  "id": 377,
+  "topic": "Statistics",
+  "subtopic": "Statistics",
+  "question": "The mean of the first n natural numbers is 15. What is n?",
+  "options": [
+   "30",
+   "31",
+   "14",
+   "29",
+   "15"
+  ],
+  "answer": "d",
+  "answer_text": "29",
+  "working": "(n + 1)/2 = 15"
+ },
+ {
+  "id": 378,
+  "topic": "Statistics",
+  "subtopic": "Statistics",
+  "question": "Five values have mean 10 and standard deviation 2. What is the sum of their squares?",
+  "options": [
+   "500",
+   "520",
+   "104",
+   "20",
+   "540"
+  ],
+  "answer": "b",
+  "answer_text": "520",
+  "working": "Σx² = n(σ² + mean²) = 5(4 + 100)"
+ },
+ {
+  "id": 379,
+  "topic": "Statistics",
+  "subtopic": "Statistics",
+  "question": "In a class of 40, a student is 10th from the top with no ties. What percentage of the class scored below them?",
+  "options": [
+   "90%",
+   "10%",
+   "70%",
+   "75%",
+   "25%"
+  ],
+  "answer": "d",
+  "answer_text": "75%",
+  "working": "30 of 40 are below"
+ },
+ {
+  "id": 380,
+  "topic": "Triangles and polygons",
+  "subtopic": "Plane geometry",
+  "question": "In triangle ABC, AB = AC and angle A = 40°. The bisector of angle B meets AC at D. What is angle BDC?",
+  "options": [
+   "75°",
+   "35°",
+   "105°",
+   "70°",
+   "85°"
+  ],
+  "answer": "a",
+  "answer_text": "75°",
+  "working": "B = C = 70°, DBC = 35°; 180 - 35 - 70"
+ },
+ {
+  "id": 381,
+  "topic": "Triangles and polygons",
+  "subtopic": "Plane geometry",
+  "question": "A triangle has sides 7, 24 and 25. What is the radius of its inscribed circle?",
+  "options": [
+   "6",
+   "12.5",
+   "4",
+   "3",
+   "2"
+  ],
+  "answer": "d",
+  "answer_text": "3",
+  "working": "Right triangle: r = (7 + 24 - 25)/2"
+ },
+ {
+  "id": 382,
+  "topic": "Triangles and polygons",
+  "subtopic": "Plane geometry",
+  "question": "What is the area of a regular hexagon with side 4 cm?",
+  "options": [
+   "12√3 cm²",
+   "16√3 cm²",
+   "96 cm²",
+   "24√3 cm²",
+   "48√3 cm²"
+  ],
+  "answer": "d",
+  "answer_text": "24√3 cm²",
+  "working": "6 equilateral triangles of area 4√3"
+ },
+ {
+  "id": 383,
+  "topic": "Triangles and polygons",
+  "subtopic": "Polygons",
+  "question": "The interior angles of a polygon add up to 1440°. How many sides does it have?",
+  "options": [
+   "12",
+   "16",
+   "10",
+   "8",
+   "9"
+  ],
+  "answer": "c",
+  "answer_text": "10",
+  "working": "(n - 2) x 180 = 1440"
+ },
+ {
+  "id": 384,
+  "topic": "Triangles and polygons",
+  "subtopic": "Polygons",
+  "question": "Each interior angle of a regular polygon is 140°. How many diagonals does it have?",
+  "options": [
+   "54",
+   "9",
+   "27",
+   "18",
+   "36"
+  ],
+  "answer": "c",
+  "answer_text": "27",
+  "working": "Exterior angle 40°, so 9 sides; 9 x 6 / 2"
+ },
+ {
+  "id": 385,
+  "topic": "Triangles and polygons",
+  "subtopic": "Polygons",
+  "question": "In a regular pentagon ABCDE, what is angle CAD?",
+  "options": [
+   "54°",
+   "30°",
+   "72°",
+   "36°",
+   "108°"
+  ],
+  "answer": "d",
+  "answer_text": "36°",
+  "working": "Each angle is 108°; triangles ABC and AED are isosceles with base angles 36°, so 108 - 36 - 36"
+ },
+ {
+  "id": 386,
+  "topic": "Triangles and polygons",
+  "subtopic": "Polygons",
+  "question": "The exterior angle of a regular polygon is one-fifth of its interior angle. How many sides does it have?",
+  "options": [
+   "10",
+   "6",
+   "12",
+   "8",
+   "15"
+  ],
+  "answer": "c",
+  "answer_text": "12",
+  "working": "e + 5e = 180, so e = 30°"
+ },
+ {
+  "id": 387,
+  "topic": "Triangles and polygons",
+  "subtopic": "Polygons",
+  "question": "Each interior angle of a regular 12-sided polygon is 15° more than each interior angle of regular polygon B. How many sides does B have?",
+  "options": [
+   "10",
+   "7",
+   "6",
+   "9",
+   "8"
+  ],
+  "answer": "e",
+  "answer_text": "8",
+  "working": "150 - 15 = 135°, exterior 45°"
+ },
+ {
+  "id": 388,
+  "topic": "Triangles and polygons",
+  "subtopic": "Polygons",
+  "question": "A polygon has 35 diagonals. How many sides does it have?",
+  "options": [
+   "9",
+   "7",
+   "10",
+   "12",
+   "14"
+  ],
+  "answer": "c",
+  "answer_text": "10",
+  "working": "n(n - 3)/2 = 35"
+ },
+ {
+  "id": 389,
+  "topic": "Triangles and polygons",
+  "subtopic": "Triangles",
+  "question": "A right triangle has legs 15 and 20. How long is the altitude to the hypotenuse?",
+  "options": [
+   "10",
+   "25",
+   "17.5",
+   "12.5",
+   "12"
+  ],
+  "answer": "e",
+  "answer_text": "12",
+  "working": "Area 150 = (1/2) x 25 x h"
+ },
+ {
+  "id": 390,
+  "topic": "Triangles and polygons",
+  "subtopic": "Triangles",
+  "question": "In triangle ABC, AB = 6, AC = 9 and BC = 10. The bisector of angle A meets BC at D. What is BD?",
+  "options": [
+   "4",
+   "6",
+   "3.6",
+   "4.5",
+   "5"
+  ],
+  "answer": "a",
+  "answer_text": "4",
+  "working": "BD : DC = AB : AC = 2 : 3; 2/5 x 10"
+ },
+ {
+  "id": 391,
+  "topic": "Triangles and polygons",
+  "subtopic": "Triangles",
+  "question": "A right triangle has legs 6 and 8. How long is the median to the hypotenuse?",
+  "options": [
+   "10",
+   "7",
+   "4.8",
+   "5",
+   "6"
+  ],
+  "answer": "d",
+  "answer_text": "5",
+  "working": "The median to the hypotenuse is half the hypotenuse (4.8 is the altitude)"
+ },
+ {
+  "id": 392,
+  "topic": "Triangles and polygons",
+  "subtopic": "Triangles",
+  "question": "Two sides of a triangle are 5 cm and 9 cm. How many whole-number lengths are possible for the third side?",
+  "options": [
+   "10",
+   "9",
+   "14",
+   "8",
+   "13"
+  ],
+  "answer": "b",
+  "answer_text": "9",
+  "working": "4 < x < 14: 5 to 13"
+ },
+ {
+  "id": 393,
+  "topic": "Triangles and polygons",
+  "subtopic": "Triangles",
+  "question": "What is the area of a triangle with sides 13, 14 and 15?",
+  "options": [
+   "91",
+   "105",
+   "84",
+   "96",
+   "72"
+  ],
+  "answer": "c",
+  "answer_text": "84",
+  "working": "Heron: s = 21; √(21 x 8 x 7 x 6)"
+ },
+ {
+  "id": 394,
+  "topic": "Triangles and polygons",
+  "subtopic": "Triangles",
+  "question": "In triangle ABC, DE is parallel to BC, with D on AB and E on AC. If AD = 3, DB = 2 and DE = 6, what is BC?",
+  "options": [
+   "10",
+   "4",
+   "12",
+   "9",
+   "8"
+  ],
+  "answer": "a",
+  "answer_text": "10",
+  "working": "AB/AD = 5/3"
+ },
+ {
+  "id": 395,
+  "topic": "Triangles and polygons",
+  "subtopic": "Triangles",
+  "question": "In triangle ABC, DE is parallel to BC and AD : DB = 2 : 3. What is the ratio of the area of triangle ADE to the area of trapezium DECB?",
+  "options": [
+   "4 : 21",
+   "2 : 3",
+   "4 : 9",
+   "4 : 25",
+   "2 : 5"
+  ],
+  "answer": "a",
+  "answer_text": "4 : 21",
+  "working": "ADE : ABC = (2/5)^2 = 4 : 25"
+ },
+ {
+  "id": 396,
+  "topic": "Triangles and polygons",
+  "subtopic": "Triangles",
+  "question": "Which set of side lengths forms a right-angled triangle?",
+  "options": [
+   "6, 8, 11",
+   "7, 24, 26",
+   "5, 12, 14",
+   "8, 15, 17",
+   "9, 12, 16"
+  ],
+  "answer": "d",
+  "answer_text": "8, 15, 17",
+  "working": "64 + 225 = 289"
+ },
+ {
+  "id": 397,
+  "topic": "Triangles and polygons",
+  "subtopic": "Triangles",
+  "question": "Two sides of a triangle are 8 and 10, and the angle between them is 30°. What is its area?",
+  "options": [
+   "80",
+   "40",
+   "20√3",
+   "10",
+   "20"
+  ],
+  "answer": "e",
+  "answer_text": "20",
+  "working": "½ x 8 x 10 x sin 30°"
+ },
+ {
+  "id": 398,
+  "topic": "Triangles and polygons",
+  "subtopic": "Triangles",
+  "question": "An equilateral triangle has height 6√3. What is its perimeter?",
+  "options": [
+   "36",
+   "27",
+   "24√3",
+   "12√3",
+   "18"
+  ],
+  "answer": "a",
+  "answer_text": "36",
+  "working": "Height = (√3/2) x side, so side = 12"
+ },
+ {
+  "id": 399,
+  "topic": "Triangles and polygons",
+  "subtopic": "Triangles",
+  "question": "What is the area of an isosceles triangle with sides 10, 10 and 12?",
+  "options": [
+   "40",
+   "60",
+   "96",
+   "48",
+   "24"
+  ],
+  "answer": "d",
+  "answer_text": "48",
+  "working": "Height √(100 - 36) = 8"
+ },
+ {
+  "id": 400,
+  "topic": "Triangles and polygons",
+  "subtopic": "Triangles",
+  "question": "A right triangle has legs 5 and 12. What is the radius of its circumscribed circle?",
+  "options": [
+   "8.5",
+   "6",
+   "5",
+   "13",
+   "6.5"
+  ],
+  "answer": "e",
+  "answer_text": "6.5",
+  "working": "The hypotenuse is a diameter"
+ },
+ {
+  "id": 401,
+  "topic": "Triangles and polygons",
+  "subtopic": "Triangles",
+  "question": "The median AD of triangle ABC is 12 cm long. G is the centroid. What is AG?",
+  "options": [
+   "4 cm",
+   "12 cm",
+   "9 cm",
+   "6 cm",
+   "8 cm"
+  ],
+  "answer": "e",
+  "answer_text": "8 cm",
+  "working": "The centroid divides a median 2 : 1"
+ },
+ {
+  "id": 402,
+  "topic": "Triangles and polygons",
+  "subtopic": "Triangles",
+  "question": "The bisectors of angles B and C of triangle ABC meet at I. If angle A = 70°, what is angle BIC?",
+  "options": [
+   "135°",
+   "55°",
+   "125°",
+   "110°",
+   "145°"
+  ],
+  "answer": "c",
+  "answer_text": "125°",
+  "working": "90 + A/2"
+ },
+ {
+  "id": 403,
+  "topic": "Triangles and polygons",
+  "subtopic": "Triangles",
+  "question": "The angles of a triangle are in arithmetic progression and the smallest is 30°. What is the ratio of the longest side to the shortest?",
+  "options": [
+   "√3 : 1",
+   "3 : 1",
+   "2 : 1",
+   "3 : 2",
+   "√2 : 1"
+  ],
+  "answer": "c",
+  "answer_text": "2 : 1",
+  "working": "Angles 30, 60, 90: sides 1 : √3 : 2"
+ },
+ {
+  "id": 404,
+  "topic": "Triangles and polygons",
+  "subtopic": "Triangles",
+  "question": "A 30-60-90 triangle has hypotenuse 10. What is its area?",
+  "options": [
+   "25√3",
+   "50√3",
+   "25√3/2",
+   "25",
+   "50"
+  ],
+  "answer": "c",
+  "answer_text": "25√3/2",
+  "working": "Legs 5 and 5√3"
+ },
+ {
+  "id": 405,
+  "topic": "Triangles and polygons",
+  "subtopic": "Triangles",
+  "question": "What is the length of the diagonal of a 3 x 4 x 12 cuboid?",
+  "options": [
+   "13",
+   "12",
+   "15",
+   "19",
+   "5"
+  ],
+  "answer": "a",
+  "answer_text": "13",
+  "working": "√(9 + 16 + 144)"
+ },
+ {
+  "id": 406,
+  "topic": "Triangles and polygons",
+  "subtopic": "Triangles",
+  "question": "In triangle ABC, AB = AC and the exterior angle at C is 110°. What is angle A?",
+  "options": [
+   "55°",
+   "20°",
+   "40°",
+   "110°",
+   "70°"
+  ],
+  "answer": "c",
+  "answer_text": "40°",
+  "working": "C = 70° = B"
+ },
+ {
+  "id": 407,
+  "topic": "Triangles and polygons",
+  "subtopic": "Triangles",
+  "question": "A 10 m ladder leans against a wall with its foot 6 m from the wall. If the foot slides 2 m further out, how far does the top slide down?",
+  "options": [
+   "4 m",
+   "3 m",
+   "8 m",
+   "2 m",
+   "1 m"
+  ],
+  "answer": "d",
+  "answer_text": "2 m",
+  "working": "Top moves from 8 m to 6 m"
+ },
+ {
+  "id": 408,
+  "topic": "Triangles and polygons",
+  "subtopic": "Triangles",
+  "question": "A 1.5 m tall person casts a 2 m shadow. At the same time a tree casts a 12 m shadow. How tall is the tree?",
+  "options": [
+   "10.5 m",
+   "6 m",
+   "9 m",
+   "8 m",
+   "16 m"
+  ],
+  "answer": "c",
+  "answer_text": "9 m",
+  "working": "Similar triangles: 1.5/2 = h/12"
+ },
+ {
+  "id": 409,
+  "topic": "Circles and angles",
+  "subtopic": "Circle theorems and angles",
+  "question": "AB is a diameter of a circle and C is a point on the circle. If angle CAB = 35°, what is angle CBA?",
+  "options": [
+   "45°",
+   "65°",
+   "90°",
+   "55°",
+   "35°"
+  ],
+  "answer": "d",
+  "answer_text": "55°",
+  "working": "The angle in a semicircle is 90°"
+ },
+ {
+  "id": 410,
+  "topic": "Circles and angles",
+  "subtopic": "Circle theorems and angles",
+  "question": "In a cyclic quadrilateral ABCD, angle A = 3x and angle C = x + 40. What is angle A?",
+  "options": [
+   "105°",
+   "35°",
+   "70°",
+   "140°",
+   "75°"
+  ],
+  "answer": "a",
+  "answer_text": "105°",
+  "working": "Opposite angles add to 180: 4x + 40 = 180"
+ },
+ {
+  "id": 411,
+  "topic": "Circles and angles",
+  "subtopic": "Circle theorems and angles",
+  "question": "A, B, C and D lie on a circle, with C and D on the same side of chord AB. If angle ACB = 40° and angle DAB = 70°, what is angle ABD?",
+  "options": [
+   "50°",
+   "110°",
+   "40°",
+   "70°",
+   "30°"
+  ],
+  "answer": "d",
+  "answer_text": "70°",
+  "working": "Angle ADB = angle ACB = 40° (same segment); 180 - 40 - 70"
+ },
+ {
+  "id": 412,
+  "topic": "Circles and angles",
+  "subtopic": "Circle theorems and angles",
+  "question": "A tangent at A makes an angle of 65° with the chord AB. What is the angle subtended by AB at a point C on the circle in the opposite (alternate) segment?",
+  "options": [
+   "65°",
+   "130°",
+   "115°",
+   "25°",
+   "32.5°"
+  ],
+  "answer": "a",
+  "answer_text": "65°",
+  "working": "Alternate segment theorem"
+ },
+ {
+  "id": 413,
+  "topic": "Circles and angles",
+  "subtopic": "Circle theorems and angles",
+  "question": "Tangents from an external point P to a circle of radius 5 cm are each 12 cm long. How far is P from the centre?",
+  "options": [
+   "√119 cm",
+   "17 cm",
+   "7 cm",
+   "13 cm",
+   "12 cm"
+  ],
+  "answer": "d",
+  "answer_text": "13 cm",
+  "working": "Radius is perpendicular to the tangent: 5-12-13"
+ },
+ {
+  "id": 414,
+  "topic": "Circles and angles",
+  "subtopic": "Circle theorems and angles",
+  "question": "Chords AB and CD of a circle meet at P inside it. If AP = 4, PB = 6 and CP = 3, what is PD?",
+  "options": [
+   "4.5",
+   "8",
+   "6",
+   "2",
+   "7"
+  ],
+  "answer": "b",
+  "answer_text": "8",
+  "working": "AP x PB = CP x PD"
+ },
+ {
+  "id": 415,
+  "topic": "Circles and angles",
+  "subtopic": "Circle theorems and angles",
+  "question": "From an external point P, a tangent PT = 6 is drawn, and a secant through P meets the circle at A and B with PA = 4. What is PB?",
+  "options": [
+   "8",
+   "1.5",
+   "9",
+   "10",
+   "5"
+  ],
+  "answer": "c",
+  "answer_text": "9",
+  "working": "PT^2 = PA x PB"
+ },
+ {
+  "id": 416,
+  "topic": "Circles and angles",
+  "subtopic": "Circle theorems and angles",
+  "question": "Arc AB subtends angle AOB = 3y + 10 at the centre O and angle ACB = y + 15 at the circumference. What is angle AOB?",
+  "options": [
+   "140°",
+   "70°",
+   "50°",
+   "20°",
+   "35°"
+  ],
+  "answer": "b",
+  "answer_text": "70°",
+  "working": "3y + 10 = 2(y + 15) gives y = 20"
+ },
+ {
+  "id": 417,
+  "topic": "Circles and angles",
+  "subtopic": "Circle theorems and angles",
+  "question": "What is the sum of the angles at the five points of a five-pointed star (pentagram)?",
+  "options": [
+   "360°",
+   "540°",
+   "180°",
+   "720°",
+   "108°"
+  ],
+  "answer": "c",
+  "answer_text": "180°",
+  "working": "Each point of a regular star is 36°; 5 x 36"
+ },
+ {
+  "id": 418,
+  "topic": "Circles and angles",
+  "subtopic": "Circle theorems and angles",
+  "question": "O is the centre of a circle and AB a chord with angle OAB = 25°. What angle does AB subtend at a point C on the major arc?",
+  "options": [
+   "115°",
+   "65°",
+   "130°",
+   "50°",
+   "25°"
+  ],
+  "answer": "b",
+  "answer_text": "65°",
+  "working": "Angle AOB = 180 - 50 = 130°; half of it"
+ },
+ {
+  "id": 419,
+  "topic": "Circles and angles",
+  "subtopic": "Circle theorems and angles",
+  "question": "In a regular hexagon ABCDEF, what is angle ACE?",
+  "options": [
+   "120°",
+   "90°",
+   "45°",
+   "60°",
+   "30°"
+  ],
+  "answer": "d",
+  "answer_text": "60°",
+  "working": "Triangle ACE is equilateral"
+ },
+ {
+  "id": 420,
+  "topic": "Circles and angles",
+  "subtopic": "Plane geometry",
+  "question": "A chord 16 cm long is 6 cm from the centre of a circle. What is the radius?",
+  "options": [
+   "8 cm",
+   "9 cm",
+   "10 cm",
+   "12 cm",
+   "14 cm"
+  ],
+  "answer": "c",
+  "answer_text": "10 cm",
+  "working": "Half-chord 8 and distance 6: 6-8-10 triangle"
+ },
+ {
+  "id": 421,
+  "topic": "Circles and angles",
+  "subtopic": "Plane geometry",
+  "question": "Tangents from an external point P touch a circle with centre O at A and B. If angle APB = 50°, what is angle AOB?",
+  "options": [
+   "50°",
+   "130°",
+   "100°",
+   "65°",
+   "115°"
+  ],
+  "answer": "b",
+  "answer_text": "130°",
+  "working": "OAPB has two right angles: 360 - 180 - 50"
+ },
+ {
+  "id": 422,
+  "topic": "Mensuration",
+  "subtopic": "Mensuration",
+  "question": "A cone has radius 6 and slant height 10. What is its volume?",
+  "options": [
+   "96π",
+   "48π",
+   "120π",
+   "60π",
+   "288π"
+  ],
+  "answer": "a",
+  "answer_text": "96π",
+  "working": "Height 8; (1/3)π x 36 x 8"
+ },
+ {
+  "id": 423,
+  "topic": "Mensuration",
+  "subtopic": "Mensuration",
+  "question": "A sphere of radius 6 cm is melted and recast into a cylinder of radius 4 cm. How tall is the cylinder?",
+  "options": [
+   "12 cm",
+   "18 cm",
+   "13.5 cm",
+   "24 cm",
+   "9 cm"
+  ],
+  "answer": "b",
+  "answer_text": "18 cm",
+  "working": "(4/3)π x 216 = π x 16 x h"
+ },
+ {
+  "id": 424,
+  "topic": "Mensuration",
+  "subtopic": "Mensuration",
+  "question": "A 6 cm x 4 cm x 3 cm cuboid is painted on all faces and cut into 1 cm cubes. How many cubes have exactly two painted faces?",
+  "options": [
+   "32",
+   "28",
+   "36",
+   "24",
+   "16"
+  ],
+  "answer": "b",
+  "answer_text": "28",
+  "working": "Edge cubes minus corners: 4(6 - 2) + 4(4 - 2) + 4(3 - 2)"
+ },
+ {
+  "id": 425,
+  "topic": "Mensuration",
+  "subtopic": "Mensuration",
+  "question": "A square is inscribed in a circle of radius 5. What is the area of the square?",
+  "options": [
+   "100",
+   "50",
+   "75",
+   "25",
+   "40"
+  ],
+  "answer": "b",
+  "answer_text": "50",
+  "working": "Diagonal 10; area = d^2 / 2"
+ },
+ {
+  "id": 426,
+  "topic": "Mensuration",
+  "subtopic": "Mensuration",
+  "question": "What is the length of an arc of a circle of radius 14 cm subtending 45° at the centre? (π = 22/7)",
+  "options": [
+   "11 cm",
+   "44 cm",
+   "22 cm",
+   "5.5 cm",
+   "77 cm"
+  ],
+  "answer": "a",
+  "answer_text": "11 cm",
+  "working": "45/360 x 2 x 22/7 x 14"
+ },
+ {
+  "id": 427,
+  "topic": "Mensuration",
+  "subtopic": "Mensuration",
+  "question": "What is the area of a sector of radius 6 with angle 120°?",
+  "options": [
+   "4π",
+   "12π",
+   "6π",
+   "24π",
+   "36π"
+  ],
+  "answer": "b",
+  "answer_text": "12π",
+  "working": "1/3 of 36π"
+ },
+ {
+  "id": 428,
+  "topic": "Mensuration",
+  "subtopic": "Mensuration",
+  "question": "A frustum has end radii 3 and 6 and height 4. What is its volume?",
+  "options": [
+   "108π",
+   "84π",
+   "168π",
+   "45π",
+   "63π"
+  ],
+  "answer": "b",
+  "answer_text": "84π",
+  "working": "(πh/3)(r^2 + rR + R^2) = (4π/3)(9 + 18 + 36)"
+ },
+ {
+  "id": 429,
+  "topic": "Mensuration",
+  "subtopic": "Mensuration",
+  "question": "What is the surface area of a sphere of radius 3?",
+  "options": [
+   "27π",
+   "12π",
+   "36π",
+   "108π",
+   "9π"
+  ],
+  "answer": "c",
+  "answer_text": "36π",
+  "working": "4πr^2"
+ },
+ {
+  "id": 430,
+  "topic": "Mensuration",
+  "subtopic": "Mensuration",
+  "question": "What is the total surface area of a closed cylinder of radius 7 cm and height 10 cm? (π = 22/7)",
+  "options": [
+   "594 cm²",
+   "1540 cm²",
+   "440 cm²",
+   "748 cm²",
+   "1078 cm²"
+  ],
+  "answer": "d",
+  "answer_text": "748 cm²",
+  "working": "2πr(h + r) = 2 x 22/7 x 7 x 17"
+ },
+ {
+  "id": 431,
+  "topic": "Mensuration",
+  "subtopic": "Mensuration",
+  "question": "What is the curved surface area of a cone with radius 5 and height 12?",
+  "options": [
+   "25π",
+   "65π",
+   "100π",
+   "60π",
+   "90π"
+  ],
+  "answer": "b",
+  "answer_text": "65π",
+  "working": "Slant height 13; πrl"
+ },
+ {
+  "id": 432,
+  "topic": "Mensuration",
+  "subtopic": "Mensuration",
+  "question": "Water flows at 5 m/s through a pipe of radius 2 cm into a 4 m x 3 m tank. How much does the water level rise in 10 minutes?",
+  "options": [
+   "0.1π m",
+   "π m",
+   "0.2π m",
+   "0.01π m",
+   "0.05π m"
+  ],
+  "answer": "a",
+  "answer_text": "0.1π m",
+  "working": "Volume = π(0.02)^2 x 5 x 600 = 1.2π m³; divide by 12 m²"
+ },
+ {
+  "id": 433,
+  "topic": "Mensuration",
+  "subtopic": "Mensuration",
+  "question": "The diagonals of a rhombus are 10 and 24. What is its perimeter?",
+  "options": [
+   "48",
+   "52",
+   "68",
+   "120",
+   "34"
+  ],
+  "answer": "b",
+  "answer_text": "52",
+  "working": "Side √(25 + 144) = 13"
+ },
+ {
+  "id": 434,
+  "topic": "Mensuration",
+  "subtopic": "Mensuration",
+  "question": "A trapezium has parallel sides 8 and 14 and height 5. What is its area?",
+  "options": [
+   "70",
+   "40",
+   "55",
+   "60",
+   "110"
+  ],
+  "answer": "c",
+  "answer_text": "55",
+  "working": "½(8 + 14) x 5"
+ },
+ {
+  "id": 435,
+  "topic": "Mensuration",
+  "subtopic": "Mensuration",
+  "question": "What is the area of the ring between two concentric circles of radii 10 and 6?",
+  "options": [
+   "64π",
+   "4π",
+   "16π",
+   "136π",
+   "32π"
+  ],
+  "answer": "a",
+  "answer_text": "64π",
+  "working": "100π - 36π"
+ },
+ {
+  "id": 436,
+  "topic": "Mensuration",
+  "subtopic": "Mensuration",
+  "question": "The sides of a cuboid are in the ratio 1 : 2 : 3 and its total surface area is 352. What is its volume?",
+  "options": [
+   "192",
+   "352",
+   "288",
+   "768",
+   "384"
+  ],
+  "answer": "e",
+  "answer_text": "384",
+  "working": "2(2 + 6 + 3)k^2 = 352 gives k = 4"
+ },
+ {
+  "id": 437,
+  "topic": "Mensuration",
+  "subtopic": "Mensuration",
+  "question": "A cube's diagonal is 6√3. What is its volume?",
+  "options": [
+   "108",
+   "72",
+   "324",
+   "36",
+   "216"
+  ],
+  "answer": "e",
+  "answer_text": "216",
+  "working": "Diagonal = side x √3, so side 6"
+ },
+ {
+  "id": 438,
+  "topic": "Mensuration",
+  "subtopic": "Mensuration",
+  "question": "A wheel has radius 35 cm. How many revolutions does it make in covering 1.1 km? (π = 22/7)",
+  "options": [
+   "50",
+   "1000",
+   "500",
+   "250",
+   "5000"
+  ],
+  "answer": "c",
+  "answer_text": "500",
+  "working": "Circumference 220 cm; 110000/220"
+ },
+ {
+  "id": 439,
+  "topic": "Mensuration",
+  "subtopic": "Mensuration",
+  "question": "A prism is 10 long and its cross-section is a right triangle with sides 3, 4 and 5. What is its volume?",
+  "options": [
+   "60",
+   "30",
+   "72",
+   "120",
+   "600"
+  ],
+  "answer": "a",
+  "answer_text": "60",
+  "working": "Cross-section area 6 x 10"
+ },
+ {
+  "id": 440,
+  "topic": "Mensuration",
+  "subtopic": "Mensuration",
+  "question": "What is the area of the circle inscribed in an equilateral triangle of side 6?",
+  "options": [
+   "3π",
+   "9π",
+   "12π",
+   "6π",
+   "√3π"
+  ],
+  "answer": "a",
+  "answer_text": "3π",
+  "working": "Inradius = side/(2√3) = √3"
+ },
+ {
+  "id": 441,
+  "topic": "Mensuration",
+  "subtopic": "Mensuration",
+  "question": "The minute hand of a clock is 7 cm long. How far does its tip move in 20 minutes? (π = 22/7)",
+  "options": [
+   "22 cm",
+   "29 1/3 cm",
+   "7 1/3 cm",
+   "44 cm",
+   "14 2/3 cm"
+  ],
+  "answer": "e",
+  "answer_text": "14 2/3 cm",
+  "working": "1/3 of 2 x 22/7 x 7"
+ },
+ {
+  "id": 442,
+  "topic": "Coordinate geometry and vectors",
+  "subtopic": "Coordinate geometry",
+  "question": "Which line passes through (1, 2) and is perpendicular to 2x - 3y + 5 = 0?",
+  "options": [
+   "2x + 3y = 8",
+   "2x - 3y = -4",
+   "3x - 2y = -1",
+   "3x + 2y = 5",
+   "3x + 2y = 7"
+  ],
+  "answer": "e",
+  "answer_text": "3x + 2y = 7",
+  "working": "Perpendicular slope -3/2"
+ },
+ {
+  "id": 443,
+  "topic": "Coordinate geometry and vectors",
+  "subtopic": "Coordinate geometry",
+  "question": "What is the distance between the parallel lines 3x + 4y = 10 and 3x + 4y = 25?",
+  "options": [
+   "1",
+   "7",
+   "15",
+   "5",
+   "3"
+  ],
+  "answer": "e",
+  "answer_text": "3",
+  "working": "|25 - 10| / √(3^2 + 4^2)"
+ },
+ {
+  "id": 444,
+  "topic": "Coordinate geometry and vectors",
+  "subtopic": "Coordinate geometry",
+  "question": "What is the midpoint of (-3, 7) and (5, -1)?",
+  "options": [
+   "(1, 3)",
+   "(4, 4)",
+   "(2, 6)",
+   "(-4, 4)",
+   "(1, 4)"
+  ],
+  "answer": "a",
+  "answer_text": "(1, 3)",
+  "working": "Average the coordinates"
+ },
+ {
+  "id": 445,
+  "topic": "Coordinate geometry and vectors",
+  "subtopic": "Coordinate geometry",
+  "question": "Which point divides the segment from (2, 3) to (8, 12) internally in the ratio 1 : 2?",
+  "options": [
+   "(3, 4.5)",
+   "(4, 7)",
+   "(4, 6)",
+   "(5, 7.5)",
+   "(6, 9)"
+  ],
+  "answer": "c",
+  "answer_text": "(4, 6)",
+  "working": "One third of the way: (2 + 6/3, 3 + 9/3)"
+ },
+ {
+  "id": 446,
+  "topic": "Coordinate geometry and vectors",
+  "subtopic": "Coordinate geometry",
+  "question": "What is the equation of the circle with centre (2, -3) and radius 5?",
+  "options": [
+   "x^2 + y^2 + 4x - 6y - 12 = 0",
+   "x^2 + y^2 - 2x + 3y - 25 = 0",
+   "x^2 + y^2 - 4x + 6y - 38 = 0",
+   "x^2 + y^2 - 4x + 6y + 12 = 0",
+   "x^2 + y^2 - 4x + 6y - 12 = 0"
+  ],
+  "answer": "e",
+  "answer_text": "x^2 + y^2 - 4x + 6y - 12 = 0",
+  "working": "(x - 2)^2 + (y + 3)^2 = 25"
+ },
+ {
+  "id": 447,
+  "topic": "Coordinate geometry and vectors",
+  "subtopic": "Coordinate geometry",
+  "question": "What is the radius of the circle x^2 + y^2 - 6x + 8y = 0?",
+  "options": [
+   "√7",
+   "25",
+   "7",
+   "5",
+   "10"
+  ],
+  "answer": "d",
+  "answer_text": "5",
+  "working": "(x - 3)^2 + (y + 4)^2 = 25"
+ },
+ {
+  "id": 448,
+  "topic": "Coordinate geometry and vectors",
+  "subtopic": "Coordinate geometry",
+  "question": "What is the perpendicular bisector of the segment joining A(1, 2) and B(5, 6)?",
+  "options": [
+   "x + y = 7",
+   "y = x + 1",
+   "x - y = -1",
+   "x + y = 4",
+   "x + y = 10"
+  ],
+  "answer": "a",
+  "answer_text": "x + y = 7",
+  "working": "Midpoint (3, 4), slope of AB is 1, so the bisector has slope -1"
+ },
+ {
+  "id": 449,
+  "topic": "Coordinate geometry and vectors",
+  "subtopic": "Coordinate geometry",
+  "question": "Which point on the y-axis is equidistant from (2, 3) and (-4, 1)?",
+  "options": [
+   "(0, 2)",
+   "(0, -1)",
+   "(0, -2)",
+   "(0, 3)",
+   "(0, 1)"
+  ],
+  "answer": "b",
+  "answer_text": "(0, -1)",
+  "working": "4 + (k - 3)^2 = 16 + (k - 1)^2 gives k = -1"
+ },
+ {
+  "id": 450,
+  "topic": "Coordinate geometry and vectors",
+  "subtopic": "Coordinate geometry",
+  "question": "For what value of k are the points (1, 2), (3, 6) and (k, 10) collinear?",
+  "options": [
+   "4",
+   "7",
+   "6",
+   "5",
+   "10"
+  ],
+  "answer": "d",
+  "answer_text": "5",
+  "working": "Slope 2 throughout: 10 - 2 = 2(k - 1)"
+ },
+ {
+  "id": 451,
+  "topic": "Coordinate geometry and vectors",
+  "subtopic": "Coordinate geometry",
+  "question": "What is the tangent to the circle x^2 + y^2 = 25 at the point (3, 4)?",
+  "options": [
+   "4x - 3y = 0",
+   "4x + 3y = 25",
+   "3x + 4y = 5",
+   "3x + 4y = 25",
+   "3x - 4y = 25"
+  ],
+  "answer": "d",
+  "answer_text": "3x + 4y = 25",
+  "working": "Tangent at (x1, y1) is x x1 + y y1 = r^2"
+ },
+ {
+  "id": 452,
+  "topic": "Coordinate geometry and vectors",
+  "subtopic": "Coordinate geometry",
+  "question": "What is the acute angle between the lines y = x and y = √3 x?",
+  "options": [
+   "75°",
+   "45°",
+   "15°",
+   "30°",
+   "60°"
+  ],
+  "answer": "c",
+  "answer_text": "15°",
+  "working": "The lines make 45° and 60° with the x-axis"
+ },
+ {
+  "id": 453,
+  "topic": "Coordinate geometry and vectors",
+  "subtopic": "Coordinate geometry",
+  "question": "What is the area of the quadrilateral with vertices (0, 0), (4, 0), (5, 3) and (1, 3)?",
+  "options": [
+   "9",
+   "12",
+   "15",
+   "10",
+   "16"
+  ],
+  "answer": "b",
+  "answer_text": "12",
+  "working": "A parallelogram with base 4 and height 3"
+ },
+ {
+  "id": 454,
+  "topic": "Coordinate geometry and vectors",
+  "subtopic": "Coordinate geometry",
+  "question": "What is the image of (3, -5) after reflection in the line y = x?",
+  "options": [
+   "(-3, 5)",
+   "(3, 5)",
+   "(-5, 3)",
+   "(5, -3)",
+   "(-3, -5)"
+  ],
+  "answer": "c",
+  "answer_text": "(-5, 3)",
+  "working": "Swap the coordinates"
+ },
+ {
+  "id": 455,
+  "topic": "Coordinate geometry and vectors",
+  "subtopic": "Coordinate geometry",
+  "question": "What is the area of the triangle that the line 3x - 4y = 24 makes with the coordinate axes?",
+  "options": [
+   "14",
+   "18",
+   "48",
+   "12",
+   "24"
+  ],
+  "answer": "e",
+  "answer_text": "24",
+  "working": "Intercepts (8, 0) and (0, -6); ½ x 8 x 6"
+ },
+ {
+  "id": 456,
+  "topic": "Coordinate geometry and vectors",
+  "subtopic": "Vectors",
+  "question": "What is the magnitude of the vector (3, -4)?",
+  "options": [
+   "7",
+   "25",
+   "1",
+   "5",
+   "√7"
+  ],
+  "answer": "d",
+  "answer_text": "5",
+  "working": "√(9 + 16)"
+ },
+ {
+  "id": 457,
+  "topic": "Coordinate geometry and vectors",
+  "subtopic": "Vectors",
+  "question": "If a = (2, 1) and b = (-1, 3), what is 3a - 2b?",
+  "options": [
+   "(4, 9)",
+   "(4, -3)",
+   "(6, -3)",
+   "(8, -3)",
+   "(8, 3)"
+  ],
+  "answer": "d",
+  "answer_text": "(8, -3)",
+  "working": "(6 + 2, 3 - 6)"
+ },
+ {
+  "id": 458,
+  "topic": "Coordinate geometry and vectors",
+  "subtopic": "Vectors",
+  "question": "What is the unit vector in the direction of (6, 8)?",
+  "options": [
+   "(3, 4)",
+   "(6/14, 8/14)",
+   "(0.8, 0.6)",
+   "(1, 1)",
+   "(0.6, 0.8)"
+  ],
+  "answer": "e",
+  "answer_text": "(0.6, 0.8)",
+  "working": "Divide by the magnitude 10"
+ },
+ {
+  "id": 459,
+  "topic": "Coordinate geometry and vectors",
+  "subtopic": "Vectors",
+  "question": "What is the dot product of (1, 2, 3) and (4, -5, 6)?",
+  "options": [
+   "0",
+   "28",
+   "12",
+   "32",
+   "-12"
+  ],
+  "answer": "c",
+  "answer_text": "12",
+  "working": "4 - 10 + 18"
+ },
+ {
+  "id": 460,
+  "topic": "Coordinate geometry and vectors",
+  "subtopic": "Vectors",
+  "question": "What is the angle between the vectors (1, 0) and (1, 1)?",
+  "options": [
+   "45°",
+   "30°",
+   "60°",
+   "0°",
+   "90°"
+  ],
+  "answer": "a",
+  "answer_text": "45°",
+  "working": "cos θ = 1/√2"
+ },
+ {
+  "id": 461,
+  "topic": "Coordinate geometry and vectors",
+  "subtopic": "Vectors",
+  "question": "For what value of k are (2, k) and (3, -6) perpendicular?",
+  "options": [
+   "-1",
+   "-4",
+   "1",
+   "4",
+   "9"
+  ],
+  "answer": "c",
+  "answer_text": "1",
+  "working": "6 - 6k = 0"
+ },
+ {
+  "id": 462,
+  "topic": "Coordinate geometry and vectors",
+  "subtopic": "Vectors",
+  "question": "For what value of k are (2, k) and (3, -6) parallel?",
+  "options": [
+   "4",
+   "-1",
+   "1",
+   "-9",
+   "-4"
+  ],
+  "answer": "e",
+  "answer_text": "-4",
+  "working": "2/3 = k/(-6)"
+ },
+ {
+  "id": 463,
+  "topic": "Coordinate geometry and vectors",
+  "subtopic": "Vectors",
+  "question": "A is (1, 2) and B is (4, 6). What is the position vector of the midpoint of AB?",
+  "options": [
+   "(5, 8)",
+   "(2, 3)",
+   "(1.5, 2)",
+   "(3, 4)",
+   "(2.5, 4)"
+  ],
+  "answer": "e",
+  "answer_text": "(2.5, 4)",
+  "working": "Average of the position vectors"
+ },
+ {
+  "id": 464,
+  "topic": "Coordinate geometry and vectors",
+  "subtopic": "Vectors",
+  "question": "OA = a and OB = b. If M is the midpoint of AB, what is OM?",
+  "options": [
+   "b - a",
+   "½(b - a)",
+   "a + b",
+   "½(a + b)",
+   "½(a - b)"
+  ],
+  "answer": "d",
+  "answer_text": "½(a + b)",
+  "working": "a + ½(b - a)"
+ },
+ {
+  "id": 465,
+  "topic": "Coordinate geometry and vectors",
+  "subtopic": "Vectors",
+  "question": "OA = a and OB = b. P lies on AB with AP : PB = 1 : 3. What is OP?",
+  "options": [
+   "(a + 3b)/3",
+   "(3a + b)/4",
+   "(a + b)/4",
+   "(a + 3b)/4",
+   "(3a + b)/3"
+  ],
+  "answer": "b",
+  "answer_text": "(3a + b)/4",
+  "working": "a + ¼(b - a)"
+ },
+ {
+  "id": 466,
+  "topic": "Coordinate geometry and vectors",
+  "subtopic": "Vectors",
+  "question": "What is the magnitude of the vector (2, -1, 2)?",
+  "options": [
+   "√3",
+   "5",
+   "3",
+   "9",
+   "1"
+  ],
+  "answer": "c",
+  "answer_text": "3",
+  "working": "√(4 + 1 + 4)"
+ },
+ {
+  "id": 467,
+  "topic": "Coordinate geometry and vectors",
+  "subtopic": "Vectors",
+  "question": "What is the area of the triangle with vertices at the origin and at the tips of a = (3, 0) and b = (1, 4)?",
+  "options": [
+   "7",
+   "12",
+   "3",
+   "10",
+   "6"
+  ],
+  "answer": "e",
+  "answer_text": "6",
+  "working": "½ |3 x 4 - 0 x 1|"
+ },
+ {
+  "id": 468,
+  "topic": "Trigonometry",
+  "subtopic": "Trigonometry",
+  "question": "If sin θ + cos θ = √2, then tan θ + cot θ = ?",
+  "options": [
+   "1/2",
+   "√2",
+   "4",
+   "1",
+   "2"
+  ],
+  "answer": "e",
+  "answer_text": "2",
+  "working": "Squaring: 2 sin θ cos θ = 1; tan θ + cot θ = 1/(sin θ cos θ)"
+ },
+ {
+  "id": 469,
+  "topic": "Trigonometry",
+  "subtopic": "Trigonometry",
+  "question": "A 20 m pole casts a shadow 20√3 m long. What is the angle of elevation of the sun?",
+  "options": [
+   "45°",
+   "30°",
+   "75°",
+   "15°",
+   "60°"
+  ],
+  "answer": "b",
+  "answer_text": "30°",
+  "working": "tan = 20 / (20√3) = 1/√3"
+ },
+ {
+  "id": 470,
+  "topic": "Trigonometry",
+  "subtopic": "Trigonometry",
+  "question": "In triangle ABC, a = 10, A = 30° and B = 45°. What is b?",
+  "options": [
+   "10√2",
+   "5",
+   "10√3",
+   "20",
+   "5√2"
+  ],
+  "answer": "a",
+  "answer_text": "10√2",
+  "working": "Sine rule: b = 10 sin 45° / sin 30°"
+ },
+ {
+  "id": 471,
+  "topic": "Trigonometry",
+  "subtopic": "Trigonometry",
+  "question": "A triangle has sides 5, 7 and 8. What is the angle opposite the side of length 7?",
+  "options": [
+   "30°",
+   "60°",
+   "90°",
+   "120°",
+   "45°"
+  ],
+  "answer": "b",
+  "answer_text": "60°",
+  "working": "cos = (25 + 64 - 49)/80 = 1/2"
+ },
+ {
+  "id": 472,
+  "topic": "Trigonometry",
+  "subtopic": "Trigonometry",
+  "question": "In triangle ABC, b = 3, c = 5 and A = 120°. What is a?",
+  "options": [
+   "7",
+   "4",
+   "√19",
+   "√34",
+   "8"
+  ],
+  "answer": "a",
+  "answer_text": "7",
+  "working": "a^2 = 9 + 25 - 30 cos 120° = 49"
+ },
+ {
+  "id": 473,
+  "topic": "Trigonometry",
+  "subtopic": "Trigonometry",
+  "question": "A ship sails 8 km due north and then 6 km due east. What is its bearing from its starting point, to the nearest degree?",
+  "options": [
+   "037°",
+   "053°",
+   "143°",
+   "323°",
+   "127°"
+  ],
+  "answer": "a",
+  "answer_text": "037°",
+  "working": "tan θ = 6/8"
+ },
+ {
+  "id": 474,
+  "topic": "Trigonometry",
+  "subtopic": "Trigonometry",
+  "question": "The bearing of A from B is 070°. What is the bearing of B from A?",
+  "options": [
+   "250°",
+   "160°",
+   "290°",
+   "070°",
+   "110°"
+  ],
+  "answer": "a",
+  "answer_text": "250°",
+  "working": "Add 180°"
+ },
+ {
+  "id": 475,
+  "topic": "Trigonometry",
+  "subtopic": "Trigonometry",
+  "question": "sin 60° cos 30° - sin 30° cos 60° = ?",
+  "options": [
+   "0",
+   "1/2",
+   "√3/2",
+   "1",
+   "1/4"
+  ],
+  "answer": "b",
+  "answer_text": "1/2",
+  "working": "3/4 - 1/4 (it is sin 30°)"
+ },
+ {
+  "id": 476,
+  "topic": "Trigonometry",
+  "subtopic": "Trigonometry",
+  "question": "What is 135° in radians?",
+  "options": [
+   "5π/6",
+   "π/4",
+   "2π/3",
+   "3π/4",
+   "3π/5"
+  ],
+  "answer": "d",
+  "answer_text": "3π/4",
+  "working": "135/180 x π"
+ },
+ {
+  "id": 477,
+  "topic": "Trigonometry",
+  "subtopic": "Trigonometry",
+  "question": "What is the sum of the solutions of sin x = 1/2 for 0° ≤ x ≤ 360°?",
+  "options": [
+   "150°",
+   "210°",
+   "30°",
+   "180°",
+   "360°"
+  ],
+  "answer": "d",
+  "answer_text": "180°",
+  "working": "x = 30° or 150°"
+ },
+ {
+  "id": 478,
+  "topic": "Trigonometry",
+  "subtopic": "Trigonometry",
+  "question": "How many solutions does 2cos^2 x - cos x - 1 = 0 have for 0° ≤ x < 360°?",
+  "options": [
+   "6",
+   "2",
+   "1",
+   "4",
+   "3"
+  ],
+  "answer": "e",
+  "answer_text": "3",
+  "working": "cos x = 1 or -1/2: x = 0°, 120°, 240°"
+ },
+ {
+  "id": 479,
+  "topic": "Trigonometry",
+  "subtopic": "Trigonometry",
+  "question": "(sin θ + cos θ)^2 + (sin θ - cos θ)^2 = ?",
+  "options": [
+   "2 sin 2θ",
+   "1",
+   "4",
+   "2",
+   "0"
+  ],
+  "answer": "d",
+  "answer_text": "2",
+  "working": "The cross terms cancel; 2(sin^2 + cos^2)"
+ },
+ {
+  "id": 480,
+  "topic": "Trigonometry",
+  "subtopic": "Trigonometry",
+  "question": "If tan θ = 5/12 and θ is in the third quadrant, what is cos θ?",
+  "options": [
+   "-13/12",
+   "-5/13",
+   "5/13",
+   "12/13",
+   "-12/13"
+  ],
+  "answer": "e",
+  "answer_text": "-12/13",
+  "working": "5-12-13 triangle; cosine is negative in the third quadrant"
+ },
+ {
+  "id": 481,
+  "topic": "Trigonometry",
+  "subtopic": "Trigonometry",
+  "question": "From the top of a 50 m cliff, a boat is seen at an angle of depression of 30°. How far is the boat from the foot of the cliff?",
+  "options": [
+   "50 m",
+   "50√3 m",
+   "25√3 m",
+   "100 m",
+   "50/√3 m"
+  ],
+  "answer": "b",
+  "answer_text": "50√3 m",
+  "working": "50 / tan 30°"
+ },
+ {
+  "id": 482,
+  "topic": "Trigonometry",
+  "subtopic": "Trigonometry",
+  "question": "The angles of elevation of the top of a tower from two points on level ground, 20 m apart on the same side of it, are 45° and 60°. How tall is the tower?",
+  "options": [
+   "10(3 + √3) m",
+   "10(√3 + 1) m",
+   "30 m",
+   "20(√3 - 1) m",
+   "20√3 m"
+  ],
+  "answer": "a",
+  "answer_text": "10(3 + √3) m",
+  "working": "h = d√3 = d + 20, so d = 10(√3 + 1)"
+ },
+ {
+  "id": 483,
+  "topic": "Trigonometry",
+  "subtopic": "Trigonometry",
+  "question": "What is the period of y = sin 3x?",
+  "options": [
+   "π/3",
+   "6π",
+   "2π/3",
+   "2π",
+   "3π"
+  ],
+  "answer": "c",
+  "answer_text": "2π/3",
+  "working": "2π/3"
+ },
+ {
+  "id": 484,
+  "topic": "Trigonometry",
+  "subtopic": "Trigonometry",
+  "question": "What is the maximum value of 3 sin x + 4 cos x?",
+  "options": [
+   "4",
+   "7",
+   "5",
+   "1",
+   "25"
+  ],
+  "answer": "c",
+  "answer_text": "5",
+  "working": "R = √(3^2 + 4^2)"
+ },
+ {
+  "id": 485,
+  "topic": "Trigonometry",
+  "subtopic": "Trigonometry",
+  "question": "sin^2 30° + cos^2 60° + tan^2 45° = ?",
+  "options": [
+   "2",
+   "1/2",
+   "1",
+   "5/4",
+   "3/2"
+  ],
+  "answer": "e",
+  "answer_text": "3/2",
+  "working": "1/4 + 1/4 + 1"
+ },
+ {
+  "id": 486,
+  "topic": "Trigonometry",
+  "subtopic": "Trigonometry",
+  "question": "If sec θ - tan θ = 1/3, then sec θ + tan θ = ?",
+  "options": [
+   "2",
+   "1/3",
+   "1",
+   "3",
+   "9"
+  ],
+  "answer": "d",
+  "answer_text": "3",
+  "working": "(sec - tan)(sec + tan) = sec^2 - tan^2 = 1"
+ },
+ {
+  "id": 487,
+  "topic": "Trigonometry",
+  "subtopic": "Trigonometry",
+  "question": "What is the exact value of sin 75°?",
+  "options": [
+   "(√6 + √2)/4",
+   "(√6 - √2)/4",
+   "(√3 + 1)/2",
+   "(√2 + 1)/4",
+   "√3/2 + 1/2"
+  ],
+  "answer": "a",
+  "answer_text": "(√6 + √2)/4",
+  "working": "sin(45° + 30°)"
+ },
+ {
+  "id": 488,
+  "topic": "Trigonometry",
+  "subtopic": "Trigonometry",
+  "question": "If sin A = 3/5 and A is acute, what is sin 2A?",
+  "options": [
+   "24/25",
+   "3/10",
+   "6/5",
+   "7/25",
+   "12/25"
+  ],
+  "answer": "a",
+  "answer_text": "24/25",
+  "working": "2 x 3/5 x 4/5"
+ },
+ {
+  "id": 489,
+  "topic": "Trigonometry",
+  "subtopic": "Trigonometry",
+  "question": "cos^2 15° - sin^2 15° = ?",
+  "options": [
+   "1/2",
+   "0",
+   "1",
+   "√3/2",
+   "√2/2"
+  ],
+  "answer": "d",
+  "answer_text": "√3/2",
+  "working": "cos 30°"
+ },
+ {
+  "id": 490,
+  "topic": "Trigonometry",
+  "subtopic": "Trigonometry",
+  "question": "If tan A = 1/2 and tan B = 1/3, with A and B acute, what is A + B?",
+  "options": [
+   "50°",
+   "60°",
+   "45°",
+   "90°",
+   "30°"
+  ],
+  "answer": "c",
+  "answer_text": "45°",
+  "working": "tan(A + B) = (5/6)/(1 - 1/6) = 1"
+ },
+ {
+  "id": 491,
+  "topic": "Trigonometry",
+  "subtopic": "Trigonometry",
+  "question": "(1 - cos 2θ)/sin 2θ = ?",
+  "options": [
+   "cos θ",
+   "sin θ",
+   "tan θ",
+   "2 tan θ",
+   "cot θ"
+  ],
+  "answer": "c",
+  "answer_text": "tan θ",
+  "working": "2 sin^2 θ / (2 sin θ cos θ)"
+ },
+ {
+  "id": 492,
+  "topic": "Trigonometry",
+  "subtopic": "Trigonometry",
+  "question": "If cosec θ = 2 and θ is obtuse, what is cot θ?",
+  "options": [
+   "-1/√3",
+   "1/√3",
+   "-√3",
+   "√3",
+   "-2"
+  ],
+  "answer": "c",
+  "answer_text": "-√3",
+  "working": "θ = 150°"
+ },
+ {
+  "id": 493,
+  "topic": "Trigonometry",
+  "subtopic": "Trigonometry",
+  "question": "What is the exact value of tan 15°?",
+  "options": [
+   "2 - √3",
+   "2 + √3",
+   "(√3 - 1)/2",
+   "1/√3",
+   "√3 - 1"
+  ],
+  "answer": "a",
+  "answer_text": "2 - √3",
+  "working": "tan(45° - 30°)"
+ },
+ {
+  "id": 494,
+  "topic": "Trigonometry",
+  "subtopic": "Trigonometry",
+  "question": "sin^-1(1/2) + cos^-1(1/2) = ?",
+  "options": [
+   "π/2",
+   "π",
+   "2π/3",
+   "π/6",
+   "π/3"
+  ],
+  "answer": "a",
+  "answer_text": "π/2",
+  "working": "π/6 + π/3"
+ },
+ {
+  "id": 495,
+  "topic": "Applied differentiation",
+  "subtopic": "Applied differentiation",
+  "question": "What is the local maximum value of y = x^3 - 6x^2 + 9x + 1?",
+  "options": [
+   "9",
+   "4",
+   "1",
+   "3",
+   "5"
+  ],
+  "answer": "e",
+  "answer_text": "5",
+  "working": "y' = 3(x - 1)(x - 3); maximum at x = 1"
+ },
+ {
+  "id": 496,
+  "topic": "Applied differentiation",
+  "subtopic": "Applied differentiation",
+  "question": "What is the tangent to y = x^2 at the point (3, 9)?",
+  "options": [
+   "y = 3x",
+   "y = 6x - 9",
+   "y = 6x + 9",
+   "y = 9x - 18",
+   "y = 2x + 3"
+  ],
+  "answer": "b",
+  "answer_text": "y = 6x - 9",
+  "working": "Gradient 6; 9 = 18 + c"
+ },
+ {
+  "id": 497,
+  "topic": "Applied differentiation",
+  "subtopic": "Applied differentiation",
+  "question": "What is the normal to y = x^2 at the point (1, 1)?",
+  "options": [
+   "y = 2x - 1",
+   "y = -x + 2",
+   "y = -2x + 3",
+   "y = x/2 + 1/2",
+   "y = -x/2 + 3/2"
+  ],
+  "answer": "e",
+  "answer_text": "y = -x/2 + 3/2",
+  "working": "Tangent gradient 2, normal gradient -1/2"
+ },
+ {
+  "id": 498,
+  "topic": "Applied differentiation",
+  "subtopic": "Applied differentiation",
+  "question": "What is the largest area of a rectangle with perimeter 40?",
+  "options": [
+   "96",
+   "100",
+   "400",
+   "80",
+   "200"
+  ],
+  "answer": "b",
+  "answer_text": "100",
+  "working": "A = x(20 - x) is largest at x = 10"
+ },
+ {
+  "id": 499,
+  "topic": "Applied differentiation",
+  "subtopic": "Applied differentiation",
+  "question": "Equal squares of side x are cut from the corners of a 12 cm square card, and the sides folded up to make an open box. What value of x gives the largest volume?",
+  "options": [
+   "1 cm",
+   "2 cm",
+   "6 cm",
+   "3 cm",
+   "4 cm"
+  ],
+  "answer": "b",
+  "answer_text": "2 cm",
+  "working": "V = x(12 - 2x)^2; V' = (12 - 2x)(12 - 6x) = 0"
+ },
+ {
+  "id": 500,
+  "topic": "Applied differentiation",
+  "subtopic": "Applied differentiation",
+  "question": "The radius of a circle increases at 2 cm/s. How fast is its area increasing when r = 5 cm?",
+  "options": [
+   "25π cm²/s",
+   "100π cm²/s",
+   "10π cm²/s",
+   "20π cm²/s",
+   "4π cm²/s"
+  ],
+  "answer": "d",
+  "answer_text": "20π cm²/s",
+  "working": "dA/dt = 2πr x dr/dt"
+ }
+]

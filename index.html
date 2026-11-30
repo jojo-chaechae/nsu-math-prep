@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>NSU Math Prep</title>
+  <meta name="description" content="Unlimited practice MCQs for the math section of the NSU undergraduate admission test, generated from 99 question patterns across 25 topics.">
+  <link rel="stylesheet" href="css/style.css">
+  <script>try { const t = JSON.parse(localStorage.getItem("nmp:theme")); if (t) document.documentElement.dataset.theme = t; } catch {}</script>
+  <script type="module" src="js/app.js"></script>
+</head>
+<body>
+  <header class="top">
+    <div class="wrap top-row">
+      <a class="brand" href="./">NSU Math Prep</a>
+      <nav class="tabs" aria-label="Mode">
+        <a href="#practice" data-view="practice">Practice</a>
+        <a href="#test" data-view="test">Test</a>
+        <a href="#progress" data-view="progress">Progress</a>
+      </nav>
+      <button id="theme" class="icon-btn" type="button" aria-label="Toggle dark mode" title="Toggle dark mode">
+        <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>
+      </button>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section id="filters" class="filters" aria-label="Question filters">
+      <label class="field">
+        <span>Questions from</span>
+        <select id="source">
+          <option value="gen">Generator (unlimited)</option>
+          <option value="bank">Fixed bank (500)</option>
+          <option value="mixed">Both</option>
+        </select>
+      </label>
+      <details id="topic-picker" class="picker">
+        <summary><span>Topics</span> <strong id="topic-count"></strong></summary>
+        <div class="picker-body">
+          <div class="picker-actions">
+            <button type="button" class="link" data-topics="all">Select all</button>
+            <button type="button" class="link" data-topics="none">Clear</button>
+          </div>
+          <div id="topic-list" class="topic-list"></div>
+        </div>
+      </details>
+      <label class="check" title="Picks topics you get wrong more often">
+        <input type="checkbox" id="weak"> Focus on weak topics
+      </label>
+    </section>
+
+    <section id="view" aria-live="polite"></section>
+  </main>
+
+  <footer class="wrap foot">
+    <p>99 question patterns across 25 topics, plus a fixed bank of 500 checked questions. Progress is stored only in this browser. <a href="https://github.com/jojo-chaechae/nsu-math-prep">Source on GitHub</a>.</p>
+  </footer>
+</body>
+</html>

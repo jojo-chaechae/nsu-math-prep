@@ -1,0 +1,382 @@
+import { generators, topics } from "./gen/index.js";
+import { makeRng, mcq } from "./engine.js";
+
+const $ = (s, el = document) => el.querySelector(s);
+const view = $("#view");
+const LETTERS = "ABCDE";
+
+/* ---------- storage (wrapped: private windows can throw) ---------- */
+const store = {
+  get(k, d) { try { const v = localStorage.getItem("nmp:" + k); return v == null ? d : JSON.parse(v); } catch { return d; } },
+  set(k, v) { try { localStorage.setItem("nmp:" + k, JSON.stringify(v)); } catch {} },
+};
+
+const settings = { topics: topics.slice(), source: "gen", weak: false, testN: 25, testPer: 90, ...store.get("settings", {}) };
+settings.topics = settings.topics.filter((t) => topics.includes(t));
+if (!settings.topics.length) settings.topics = topics.slice();
+const saveSettings = () => store.set("settings", settings);
+
+const stats = { topics: {}, tests: [], ...store.get("stats", {}) };
+const saveStats = () => store.set("stats", stats);
+function record(topic, ok, secs) {
+  const s = (stats.topics[topic] ||= { seen: 0, correct: 0, secs: 0 });
+  s.seen++; if (ok) s.correct++; s.secs += Math.min(secs, 600);
+  saveStats();
+}
+
+/* ---------- formatting ---------- */
+const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[c]);
+function fmt(s) {
+  return esc(s)
+    .replace(/\^\(([^()]*)\)/g, "<sup>$1</sup>")
+    .replace(/\^(-?\d+(?:\.\d+)?|-?[a-zA-Zα-ω])/g, "<sup>$1</sup>")
+    .replace(/(?<=[\d)>]) x (?=[\d(√-])/g, " × ");
+}
+const clock = (secs) => { secs = Math.max(0, Math.round(secs)); return `${Math.floor(secs / 60)}:${String(secs % 60).padStart(2, "0")}`; };
+const pct = (a, b) => (b ? Math.round((100 * a) / b) : 0);
+
+function toast(msg) {
+  document.querySelectorAll(".toast").forEach((t) => t.remove());
+  const t = document.createElement("div");
+  t.className = "toast"; t.textContent = msg; t.setAttribute("role", "status");
+  document.body.append(t); setTimeout(() => t.remove(), 1600);
+}
+async function copy(text, msg) {
+  try { await navigator.clipboard.writeText(text); toast(msg); } catch { prompt("Copy this link:", text); }
+}
+
+/* ---------- questions ---------- */
+const byId = new Map(generators.map((g) => [g.id, g]));
+let bank = null;
+async function loadBank() {
+  if (!bank) bank = await fetch("data/bank.json").then((r) => r.json());
+  return bank;
+}
+const randSeed = () => { try { return crypto.getRandomValues(new Uint32Array(1))[0] % 2147483646 + 1; } catch { return Math.floor(Math.random() * 2147483646) + 1; } };
+
+function fromGen(id, seed) {
+  const g = byId.get(id);
+  const m = mcq(makeRng(seed ^ 0x5bd1e995), g.gen(makeRng(seed)));
+  return { key: `${id}.${seed}`, gid: id, topic: g.topic, pattern: g.name, q: m.q, options: m.options, answer: m.answer, w: m.w };
+}
+function fromBank(b) {
+  return { key: `bank.${b.id}`, gid: `bank.${b.id}`, topic: b.topic, pattern: `Bank #${b.id}, ${b.subtopic}`, q: b.question, options: b.options, answer: "abcde".indexOf(b.answer), w: b.working };
+}
+async function fromKey(key) {
+  const i = key.lastIndexOf("."), id = key.slice(0, i), n = Number(key.slice(i + 1));
+  if (id === "bank") { const b = (await loadBank()).find((x) => x.id === n); return b && fromBank(b); }
+  return byId.has(id) && Number.isInteger(n) && n > 0 ? fromGen(id, n) : null;
+}
+
+function weightedPick(rng, arr, w) {
+  const ws = arr.map(w), tot = ws.reduce((a, b) => a + b, 0);
+  let x = rng.next() * tot;
+  for (let i = 0; i < arr.length; i++) { x -= ws[i]; if (x < 0) return arr[i]; }
+  return arr[arr.length - 1];
+}
+function weakWeight(t) {
+  const s = stats.topics[t];
+  if (!s || s.seen < 3) return 1.5;
+  return 0.4 + 3 * (1 - s.correct / s.seen);
+}
+
+// Draw one question. `avoid` holds recent pattern / bank ids so repeats are rare.
+async function draw(rng, { topicsIn, source, weak, avoid }) {
+  for (let tries = 0; ; tries++) {
+    const t = weak ? weightedPick(rng, topicsIn, weakWeight) : rng.pick(topicsIn);
+    const src = source === "mixed" ? (rng.chance(0.5) ? "gen" : "bank") : source;
+    let q;
+    if (src === "bank") {
+      const pool = (await loadBank()).filter((b) => b.topic === t);
+      if (pool.length) q = fromBank(rng.pick(pool));
+    }
+    if (!q) q = fromGen(rng.pick(generators.filter((g) => g.topic === t)).id, rng.int(1, 2147483646));
+    if (!avoid.has(q.gid) || tries > 12) return q;
+  }
+}
+
+/* ---------- topic mask for share links ---------- */
+const encTopics = (ts) => (ts.length === topics.length ? "" : topics.reduce((m, t, i) => (ts.includes(t) ? m + 2 ** i : m), 0).toString(36));
+const decTopics = (s) => { const m = parseInt(s, 36); const ts = topics.filter((_, i) => Math.floor(m / 2 ** i) % 2 === 1); return ts.length ? ts : topics.slice(); };
+const baseUrl = () => location.origin + location.pathname;
+
+/* ---------- filters ---------- */
+function renderFilters() {
+  $("#source").value = settings.source;
+  $("#weak").checked = settings.weak;
+  $("#topic-list").innerHTML = topics.map((t) => `<label><input type="checkbox" value="${esc(t)}" ${settings.topics.includes(t) ? "checked" : ""}> ${esc(t)}</label>`).join("");
+  updateTopicCount();
+}
+function updateTopicCount() {
+  $("#topic-count").textContent = settings.topics.length === topics.length ? `all ${topics.length}` : `${settings.topics.length} of ${topics.length}`;
+}
+$("#source").addEventListener("change", (e) => { settings.source = e.target.value; saveSettings(); onFiltersChanged(); });
+$("#weak").addEventListener("change", (e) => { settings.weak = e.target.checked; saveSettings(); });
+$("#topic-list").addEventListener("change", () => {
+  const picked = [...document.querySelectorAll("#topic-list input:checked")].map((i) => i.value);
+  settings.topics = picked.length ? picked : settings.topics;
+  if (!picked.length) { toast("Keep at least one topic"); renderFilters(); return; }
+  saveSettings(); updateTopicCount(); onFiltersChanged();
+});
+$("#topic-picker").addEventListener("click", (e) => {
+  const b = e.target.closest("[data-topics]"); if (!b) return;
+  settings.topics = b.dataset.topics === "all" ? topics.slice() : [topics[0]];
+  saveSettings(); renderFilters(); onFiltersChanged();
+});
+function onFiltersChanged() {
+  if (route === "practice" && P.q && P.chosen == null) nextPractice();
+}
+
+/* ---------- practice ---------- */
+const P = { q: null, chosen: null, start: 0, secs: 0, recent: [], session: { n: 0, correct: 0, secs: 0 }, timer: 0 };
+
+async function nextPractice(forced) {
+  const q = forced || (await draw(makeRng(randSeed()), { topicsIn: settings.topics, source: settings.source, weak: settings.weak, avoid: new Set(P.recent) }));
+  if (!forced && location.search.includes("q=")) history.replaceState(null, "", baseUrl() + location.hash);
+  P.recent = [q.gid, ...P.recent].slice(0, 8);
+  Object.assign(P, { q, chosen: null, start: performance.now(), secs: 0 });
+  renderPractice();
+}
+function answerPractice(i) {
+  if (P.chosen != null || !P.q) return;
+  P.chosen = i;
+  P.secs = (performance.now() - P.start) / 1000;
+  const ok = i === P.q.answer;
+  P.session.n++; if (ok) P.session.correct++; P.session.secs += P.secs;
+  record(P.q.topic, ok, P.secs);
+  renderPractice();
+  $("#next")?.focus({ preventScroll: true });
+}
+function optionClass(q, i, chosen, reveal) {
+  if (!reveal) return chosen === i ? "picked" : "";
+  if (i === q.answer) return "right";
+  if (i === chosen) return "wrong";
+  return "faded";
+}
+function questionCard(q, chosen, reveal, extra = "") {
+  return `<article class="card">
+    <p class="tag">${esc(q.topic)} <span>· ${fmt(q.pattern)}</span></p>
+    <p class="q">${fmt(q.q)}</p>
+    <ol class="opts">${q.options.map((o, i) => `<li><button type="button" class="opt ${optionClass(q, i, chosen, reveal)}" data-i="${i}" ${reveal && extra !== "review" ? "disabled" : ""}><kbd>${LETTERS[i]}</kbd><span>${fmt(o)}</span></button></li>`).join("")}</ol>
+    ${reveal ? `<div class="working"><p class="verdict ${chosen === q.answer ? "good" : "bad"}">${chosen === q.answer ? "Correct" : chosen == null ? `Not answered. Answer: ${LETTERS[q.answer]}` : `Answer: ${LETTERS[q.answer]}`}</p><p class="how">${fmt(q.w)}</p></div>` : ""}
+    ${extra && extra !== "review" ? extra : ""}
+  </article>`;
+}
+function renderPractice() {
+  clearInterval(P.timer);
+  if (!P.q) { view.innerHTML = `<p class="empty">Loading question...</p>`; return; }
+  const done = P.chosen != null, s = P.session;
+  view.innerHTML = `
+    <div class="bar">
+      <span class="tnum">${s.n ? `${s.correct} of ${s.n} correct this session, ${clock(s.secs / s.n)} average` : "Answer with 1 to 5 or A to E"}</span>
+      <span class="tnum" id="clock">${clock(done ? P.secs : 0)}</span>
+    </div>
+    ${questionCard(P.q, P.chosen, done, `<div class="actions">
+      ${done ? `<button type="button" class="btn primary" id="next">Next question</button>` : `<button type="button" class="btn" id="next">Skip</button>`}
+      <button type="button" class="btn quiet" id="share">Copy link to this question</button>
+      <span class="hint">${done ? "Enter for next" : ""}</span>
+    </div>`)}`;
+  if (!done) P.timer = setInterval(() => { const c = $("#clock"); if (c) c.textContent = clock((performance.now() - P.start) / 1000); }, 1000);
+}
+view.addEventListener("click", (e) => {
+  if (route !== "practice") return;
+  const opt = e.target.closest(".opt"); if (opt) return answerPractice(Number(opt.dataset.i));
+  if (e.target.closest("#next")) return nextPractice();
+  if (e.target.closest("#share")) return copy(`${baseUrl()}?q=${P.q.key}`, "Link copied");
+});
+
+/* ---------- test ---------- */
+const T = { phase: "setup", seed: 0, n: 25, per: 90, topicsIn: null, source: "gen", qs: [], ans: [], cur: 0, endsAt: 0, usedSecs: 0, timer: 0, shared: false };
+
+async function buildTest() {
+  view.innerHTML = `<p class="empty">Building test...</p>`;
+  const rng = makeRng(T.seed), avoid = new Set(), qs = [];
+  for (let i = 0; i < T.n; i++) { const q = await draw(rng, { topicsIn: T.topicsIn, source: T.source, weak: false, avoid }); avoid.add(q.gid); qs.push(q); }
+  Object.assign(T, { qs, ans: Array(T.n).fill(null), cur: 0, phase: "run", endsAt: Date.now() + T.n * T.per * 1000 });
+  renderTest(); tick();
+}
+function tick() {
+  clearInterval(T.timer);
+  T.timer = setInterval(() => {
+    const left = (T.endsAt - Date.now()) / 1000, el = $("#timer");
+    if (el) { el.textContent = clock(left); el.classList.toggle("low", left < 60); }
+    if (left <= 0) finishTest();
+  }, 500);
+}
+function finishTest() {
+  clearInterval(T.timer);
+  if (T.phase !== "run") return;
+  T.usedSecs = Math.min(T.n * T.per, T.n * T.per - (T.endsAt - Date.now()) / 1000);
+  T.phase = "result"; T.cur = 0;
+  const score = T.qs.filter((q, i) => T.ans[i] === q.answer).length;
+  T.qs.forEach((q, i) => { if (T.ans[i] != null) record(q.topic, T.ans[i] === q.answer, T.usedSecs / T.n); });
+  stats.tests = [{ at: Date.now(), n: T.n, score, secs: Math.round(T.usedSecs) }, ...stats.tests].slice(0, 30);
+  saveStats();
+  renderTest(); window.scrollTo(0, 0);
+}
+function testLink() {
+  const p = new URLSearchParams({ test: T.seed, n: T.n, per: T.per });
+  if (T.source !== "gen") p.set("src", T.source);
+  const tm = encTopics(T.topicsIn); if (tm) p.set("t", tm);
+  return `${baseUrl()}?${p}`;
+}
+function seg(name, values, cur, unit = "") {
+  return `<div class="seg" role="radiogroup">${values.map((v) => `<label><input type="radio" name="${name}" value="${v}" ${v === cur ? "checked" : ""}><span>${v}${unit}</span></label>`).join("")}</div>`;
+}
+function renderTest() {
+  setFiltersVisible(T.phase === "setup" && !T.shared);
+  if (T.phase === "setup") {
+    const n = T.shared ? T.n : settings.testN, per = T.shared ? T.per : settings.testPer;
+    view.innerHTML = `<div class="setup">
+      <h1>${T.shared ? "Shared test" : "Timed test"}</h1>
+      <p class="lede">${T.shared ? `Someone sent you this test. Everyone who opens the link gets the same ${n} questions in the same order.` : "Questions are drawn from the topics and source chosen above. Answers are hidden until you submit, and the test submits itself when time runs out."}</p>
+      ${T.shared ? `<p class="lede tnum">${n} questions, ${clock(n * per)} total (${per} s per question).</p>` : `<div class="rows">
+        <div class="row"><span>Questions</span>${seg("n", [10, 25, 50], n)}</div>
+        <div class="row"><span>Time per question</span>${seg("per", [60, 90, 120], per, " s")}</div>
+      </div>`}
+      <div class="actions"><button type="button" class="btn primary" id="start">Start test</button>${T.shared ? `<button type="button" class="btn quiet" id="own">Make my own test instead</button>` : ""}</div>
+    </div>`;
+    return;
+  }
+  const q = T.qs[T.cur], res = T.phase === "result";
+  const palette = `<div class="palette">${T.qs.map((x, i) => {
+    const c = res ? (T.ans[i] === x.answer ? "right" : "wrong") : T.ans[i] != null ? "done" : "";
+    return `<button type="button" class="${c} ${i === T.cur ? "cur" : ""}" data-go="${i}" aria-label="Question ${i + 1}">${i + 1}</button>`;
+  }).join("")}</div>`;
+  if (res) {
+    const score = T.qs.filter((x, i) => T.ans[i] === x.answer).length;
+    const by = {};
+    T.qs.forEach((x, i) => { const b = (by[x.topic] ||= { n: 0, c: 0 }); b.n++; if (T.ans[i] === x.answer) b.c++; });
+    const rows = Object.entries(by).sort((a, b) => a[1].c / a[1].n - b[1].c / b[1].n);
+    view.innerHTML = `<div class="result">
+      <h1>Result</h1>
+      <div class="score"><strong>${score} / ${T.n}</strong><span>${pct(score, T.n)}%, ${clock(T.usedSecs)} used of ${clock(T.n * T.per)}, ${T.ans.filter((a) => a == null).length} unanswered</span></div>
+      <div class="actions" style="margin-top:0"><button type="button" class="btn primary" id="again">New test</button><button type="button" class="btn quiet" id="link">Copy link to this test</button></div>
+      <div class="section"><h2>By topic</h2><table><thead><tr><th>Topic</th><th class="num">Score</th></tr></thead><tbody>
+        ${rows.map(([t, b]) => `<tr><td>${esc(t)}</td><td class="num">${b.c} / ${b.n}</td></tr>`).join("")}
+      </tbody></table></div>
+      <div class="section"><h2>Review</h2>${palette}<div class="review" id="review">${questionCard(q, T.ans[T.cur], true, "review")}
+        <div class="actions" style="margin-top:0"><button type="button" class="btn" id="prev" ${T.cur ? "" : "disabled"}>Previous</button><button type="button" class="btn" id="fwd" ${T.cur < T.n - 1 ? "" : "disabled"}>Next</button></div></div></div>
+    </div>`;
+    return;
+  }
+  view.innerHTML = `
+    <div class="bar"><span class="tnum">Question ${T.cur + 1} of ${T.n}, ${T.ans.filter((a) => a != null).length} answered</span><span class="timer tnum" id="timer">${clock((T.endsAt - Date.now()) / 1000)}</span></div>
+    ${questionCard(q, T.ans[T.cur], false, `<div class="actions">
+      <button type="button" class="btn" id="prev" ${T.cur ? "" : "disabled"}>Previous</button>
+      ${T.cur < T.n - 1 ? `<button type="button" class="btn primary" id="fwd">Next</button>` : `<button type="button" class="btn primary" id="submit">Submit test</button>`}
+      ${T.cur < T.n - 1 ? `<button type="button" class="btn quiet" id="submit">Submit now</button>` : ""}
+    </div>`)}
+    ${palette}`;
+}
+function goTest(i) { if (i < 0 || i >= T.n) return; T.cur = i; renderTest(); }
+view.addEventListener("click", (e) => {
+  if (route !== "test") return;
+  const t = e.target;
+  if (T.phase === "setup") {
+    if (t.closest("#start")) {
+      if (!T.shared) Object.assign(T, { seed: randSeed(), n: settings.testN, per: settings.testPer, topicsIn: settings.topics.slice(), source: settings.source });
+      return buildTest();
+    }
+    if (t.closest("#own")) { T.shared = false; history.replaceState(null, "", baseUrl() + "#test"); return renderTest(); }
+    return;
+  }
+  const go = t.closest("[data-go]"); if (go) return goTest(Number(go.dataset.go));
+  if (t.closest("#prev")) return goTest(T.cur - 1);
+  if (t.closest("#fwd")) return goTest(T.cur + 1);
+  if (T.phase === "run") {
+    const opt = t.closest(".opt");
+    if (opt) { const i = Number(opt.dataset.i); T.ans[T.cur] = T.ans[T.cur] === i ? null : i; return renderTest(); }
+    if (t.closest("#submit")) {
+      const left = T.ans.filter((a) => a == null).length;
+      if (!left || confirm(`${left} question${left === 1 ? " is" : "s are"} unanswered. Submit anyway?`)) finishTest();
+    }
+  } else {
+    if (t.closest("#again")) { T.phase = "setup"; T.shared = false; history.replaceState(null, "", baseUrl() + "#test"); return renderTest(); }
+    if (t.closest("#link")) return copy(testLink(), "Test link copied");
+  }
+});
+view.addEventListener("change", (e) => {
+  if (route === "test" && T.phase === "setup" && e.target.name) {
+    if (e.target.name === "n") settings.testN = Number(e.target.value);
+    if (e.target.name === "per") settings.testPer = Number(e.target.value);
+    saveSettings();
+  }
+});
+addEventListener("beforeunload", (e) => { if (T.phase === "run") e.preventDefault(); });
+
+/* ---------- progress ---------- */
+function renderProgress() {
+  const rows = topics.map((t) => [t, stats.topics[t]]).filter(([, s]) => s && s.seen);
+  rows.sort((a, b) => a[1].correct / a[1].seen - b[1].correct / b[1].seen);
+  const tot = rows.reduce((a, [, s]) => ({ seen: a.seen + s.seen, correct: a.correct + s.correct }), { seen: 0, correct: 0 });
+  view.innerHTML = `<div class="progress">
+    <h1>Progress</h1>
+    <p class="lede">${tot.seen ? `${tot.correct} of ${tot.seen} correct overall (${pct(tot.correct, tot.seen)}%). Weakest topics first; turn on "Focus on weak topics" in Practice to see more of them.` : "Nothing answered yet. Results from Practice and Test show up here."}</p>
+    ${rows.length ? `<table><thead><tr><th>Topic</th><th class="num">Answered</th><th class="num">Accuracy</th><th class="num hide-sm">Avg time</th></tr></thead><tbody>
+      ${rows.map(([t, s]) => `<tr><td>${esc(t)}</td><td class="num">${s.seen}</td><td class="num"><span class="meter" aria-hidden="true"><i style="width:${pct(s.correct, s.seen)}%"></i></span>${pct(s.correct, s.seen)}%</td><td class="num hide-sm">${clock(s.secs / s.seen)}</td></tr>`).join("")}
+    </tbody></table>` : ""}
+    ${stats.tests.length ? `<div class="section"><h2>Recent tests</h2><table><thead><tr><th>Date</th><th class="num">Score</th><th class="num">Time</th></tr></thead><tbody>
+      ${stats.tests.map((x) => `<tr><td>${new Date(x.at).toLocaleString(undefined, { dateStyle: "medium", timeStyle: "short" })}</td><td class="num">${x.score} / ${x.n} (${pct(x.score, x.n)}%)</td><td class="num">${clock(x.secs)}</td></tr>`).join("")}
+    </tbody></table></div>` : ""}
+    ${tot.seen || stats.tests.length ? `<div class="actions section"><button type="button" class="btn quiet" id="reset">Reset progress</button></div>` : ""}
+  </div>`;
+}
+view.addEventListener("click", (e) => {
+  if (route === "progress" && e.target.closest("#reset") && confirm("Clear all progress stored in this browser?")) {
+    stats.topics = {}; stats.tests = []; saveStats(); renderProgress();
+  }
+});
+
+/* ---------- keyboard ---------- */
+addEventListener("keydown", (e) => {
+  if (e.ctrlKey || e.metaKey || e.altKey || /INPUT|SELECT|TEXTAREA/.test(document.activeElement?.tagName)) return;
+  const k = e.key.toLowerCase();
+  const idx = "12345".indexOf(k) >= 0 ? "12345".indexOf(k) : "abcde".indexOf(k);
+  if (route === "practice") {
+    if (idx >= 0 && k.length === 1) { answerPractice(idx); e.preventDefault(); }
+    else if ((k === "enter" || k === "n") && P.chosen != null) { if (document.activeElement?.id !== "next") nextPractice(); }
+  } else if (route === "test" && T.phase !== "setup") {
+    if (T.phase === "run" && idx >= 0 && k.length === 1) { T.ans[T.cur] = idx; renderTest(); }
+    else if (k === "arrowright") goTest(T.cur + 1);
+    else if (k === "arrowleft") goTest(T.cur - 1);
+  }
+});
+
+/* ---------- routing ---------- */
+let route = "practice";
+function setFiltersVisible(v) { $("#filters").hidden = !v; }
+function show(r) {
+  route = ["practice", "test", "progress"].includes(r) ? r : "practice";
+  document.querySelectorAll(".tabs a").forEach((a) => { if (a.dataset.view === route) a.setAttribute("aria-current", "page"); else a.removeAttribute("aria-current"); });
+  clearInterval(P.timer);
+  if (route === "practice") { setFiltersVisible(true); P.q ? renderPractice() : nextPractice(); }
+  else if (route === "test") { renderTest(); if (T.phase === "run") tick(); }
+  else { setFiltersVisible(false); renderProgress(); }
+}
+addEventListener("hashchange", () => show(location.hash.slice(1)));
+
+$("#theme").addEventListener("click", () => {
+  const root = document.documentElement;
+  const dark = root.dataset.theme ? root.dataset.theme === "dark" : matchMedia("(prefers-color-scheme: dark)").matches;
+  root.dataset.theme = dark ? "light" : "dark";
+  store.set("theme", root.dataset.theme);
+});
+
+async function boot() {
+  renderFilters();
+  const p = new URLSearchParams(location.search);
+  if (p.has("test")) {
+    const n = Number(p.get("n")), per = Number(p.get("per")), seed = Number(p.get("test"));
+    if (seed > 0 && n > 0 && n <= 100 && per > 0) {
+      Object.assign(T, { shared: true, seed, n, per, source: ["gen", "bank", "mixed"].includes(p.get("src")) ? p.get("src") : "gen", topicsIn: p.get("t") ? decTopics(p.get("t")) : topics.slice() });
+      return show("test");
+    }
+  }
+  if (p.has("q")) {
+    const q = await fromKey(p.get("q")).catch(() => null);
+    if (q) { await nextPractice(q); return show("practice"); }
+  }
+  show(location.hash.slice(1));
+}
+boot();
