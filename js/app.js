@@ -328,6 +328,76 @@ view.addEventListener("click", (e) => {
   }
 });
 
+/* ---------- guide ---------- */
+const GUIDE_TOPICS = {
+  "Number system and number theory": "divisibility, primes, remainders, HCF and LCM, digit problems",
+  "Clocks and calendar": "angles between hands, gaining and losing time, day-of-week arithmetic",
+  "Percentages, profit and interest": "percentage change, successive discounts, profit and loss, simple and compound interest",
+  "Ratio, proportion and mixtures": "proportions, partnership shares, alligation and mixing",
+  "Averages and ages": "mean, weighted averages, present and past ages",
+  "Time and work": "work rates, pipes and cisterns, combined effort",
+  "Speed, distance and motion": "relative speed, trains, boats and streams, average speed",
+  "Indices, surds and identities": "laws of exponents, simplifying radicals, rationalising denominators",
+  "Algebraic manipulation and polynomials": "polynomials, remainder and factor theorems, identities",
+  "Equations and word problems": "linear and simultaneous equations, word problems",
+  "Quadratics": "roots, sums and products of roots, the discriminant",
+  "Inequalities and absolute value": "linear and quadratic inequalities, modulus",
+  "Functions and graphs": "domain and range, composition, inverse functions, graphs",
+  "Exponents and logarithms": "log laws, changing base, solving log equations",
+  "Sequences and series": "arithmetic and geometric progressions, sums and terms",
+  "Binomial expansion": "general term, coefficients, middle term",
+  "Sets and logic": "union, intersection, Venn diagrams, inclusion-exclusion",
+  "Counting and probability": "permutations, combinations, basic probability",
+  "Statistics": "mean, median, mode, variance and standard deviation",
+  "Triangles and polygons": "angles, area, similarity, Pythagoras",
+  "Circles and angles": "chords, tangents, arcs and inscribed angles",
+  "Mensuration": "surface area and volume of solids",
+  "Coordinate geometry and vectors": "distance, slope, lines, vector operations",
+  "Trigonometry": "ratios, identities, heights and distances",
+  "Applied differentiation": "derivatives, maxima and minima, rates of change",
+};
+function renderGuide() {
+  const topicRows = Object.entries(GUIDE_TOPICS).filter(([t]) => topics.includes(t));
+  const listed = new Set(topicRows.map(([t]) => t));
+  const rest = topics.filter((t) => !listed.has(t));
+  view.innerHTML = `<div class="guide">
+    <h1>Guide</h1>
+    <p class="lede">NSU Math Prep is a free practice tool for the mathematics portion of the North South University undergraduate admission test. Every question is multiple-choice with five options (A to E), and every answer includes a short worked solution.</p>
+
+    <div class="section"><h2>How to use it</h2>
+      <ul class="guide-list">
+        <li><strong>Practice</strong> is for learning. Pick a topic or two, answer a question, and read the working straight away. Press 1 to 5 (or A to E) to answer, then Enter to move on. The timer shows how long you are taking, but nothing rushes you.</li>
+        <li><strong>Test</strong> is for exam simulation. Choose 10, 25 or 50 questions at 60, 90 or 120 seconds each. Answers stay hidden until you submit, the test submits itself when time runs out, and you get a score, a per-topic breakdown, and a full review with solutions.</li>
+        <li><strong>Progress</strong> tracks your accuracy and average time per topic. Turn on "Focus on weak topics" in Practice to see more questions from the topics you miss most.</li>
+      </ul>
+    </div>
+
+    <div class="section"><h2>Where the questions come from</h2>
+      <p class="guide-p">There are two sources, chosen with <em>Questions from</em> at the top of the page:</p>
+      <ul class="guide-list">
+        <li><strong>Generator</strong> builds a fresh question from one of 99 patterns each time. The numbers are randomised so you never run out, and the wrong options are answers produced by common mistakes, so careless errors are visible in the choices.</li>
+        <li><strong>Fixed bank</strong> holds 500 hand-checked questions. It is smaller and repeats on longer sessions, but the wording is fixed and closer to a real paper.</li>
+        <li><strong>Both</strong> draws evenly from the two.</li>
+      </ul>
+    </div>
+
+    <div class="section"><h2>Share links and scoring</h2>
+      <ul class="guide-list">
+        <li>Every generated question and every test is tied to a seed, so <em>Copy link to this question</em> and <em>Copy link to this test</em> give someone else exactly the same questions. Share links carry the topics and source that were selected when the test was made.</li>
+        <li>The real exam scores only correct answers, so an unanswered question and a wrong answer cost the same. In a timed test, guess if you have narrowed the options down and move on rather than leaving blanks.</li>
+        <li>Nothing is uploaded. Settings and progress live in this browser's storage; clearing site data or using another browser starts fresh.</li>
+      </ul>
+    </div>
+
+    <div class="section"><h2>Topics covered</h2>
+      <p class="guide-p">99 patterns across ${topics.length} topics. The filter in Practice lets you pick any subset.</p>
+      <table><thead><tr><th>Topic</th><th class="hide-sm">What it covers</th></tr></thead><tbody>
+        ${topicRows.concat(rest.map((t) => [t, ""])).map(([t, d]) => `<tr><td>${esc(t)}</td><td class="hide-sm">${esc(d)}</td></tr>`).join("")}
+      </tbody></table>
+    </div>
+  </div>`;
+}
+
 /* ---------- keyboard ---------- */
 addEventListener("keydown", (e) => {
   if (e.ctrlKey || e.metaKey || e.altKey || /INPUT|SELECT|TEXTAREA/.test(document.activeElement?.tagName)) return;
@@ -347,11 +417,12 @@ addEventListener("keydown", (e) => {
 let route = "practice";
 function setFiltersVisible(v) { $("#filters").hidden = !v; }
 function show(r) {
-  route = ["practice", "test", "progress"].includes(r) ? r : "practice";
+  route = ["practice", "test", "progress", "guide"].includes(r) ? r : "practice";
   document.querySelectorAll(".tabs a").forEach((a) => { if (a.dataset.view === route) a.setAttribute("aria-current", "page"); else a.removeAttribute("aria-current"); });
   clearInterval(P.timer);
   if (route === "practice") { setFiltersVisible(true); P.q ? renderPractice() : nextPractice(); }
   else if (route === "test") { renderTest(); if (T.phase === "run") tick(); }
+  else if (route === "guide") { setFiltersVisible(false); renderGuide(); }
   else { setFiltersVisible(false); renderProgress(); }
 }
 addEventListener("hashchange", () => show(location.hash.slice(1)));
