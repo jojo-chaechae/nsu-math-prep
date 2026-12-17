@@ -34,6 +34,7 @@ function fmt(s) {
 }
 const clock = (secs) => { secs = Math.max(0, Math.round(secs)); return `${Math.floor(secs / 60)}:${String(secs % 60).padStart(2, "0")}`; };
 const pct = (a, b) => (b ? Math.round((100 * a) / b) : 0);
+const loadingCard = (label) => `<div class="card" aria-busy="true"><p class="skl-label">${label}</p><div class="skl skl-tag"></div><div class="skl skl-q"></div><div class="skl skl-q short"></div>${'<div class="skl skl-opt"></div>'.repeat(5)}</div>`;
 
 function toast(msg) {
   document.querySelectorAll(".toast").forEach((t) => t.remove());
@@ -118,6 +119,17 @@ $("#topic-list").addEventListener("change", () => {
   if (!picked.length) { toast("Keep at least one topic"); renderFilters(); return; }
   saveSettings(); updateTopicCount(); onFiltersChanged();
 });
+$("#topic-search")?.addEventListener("input", (e) => {
+  const needle = e.target.value.trim().toLowerCase();
+  let shown = 0;
+  document.querySelectorAll("#topic-list label").forEach((label) => {
+    const match = !needle || label.textContent.toLowerCase().includes(needle);
+    label.hidden = !match;
+    if (match) shown++;
+  });
+  const none = $("#topic-none");
+  if (none) none.hidden = shown > 0;
+});
 $("#topic-picker").addEventListener("click", (e) => {
   const b = e.target.closest("[data-topics]"); if (!b) return;
   settings.topics = b.dataset.topics === "all" ? topics.slice() : [topics[0]];
@@ -164,7 +176,7 @@ function questionCard(q, chosen, reveal, extra = "") {
 }
 function renderPractice() {
   clearInterval(P.timer);
-  if (!P.q) { view.innerHTML = `<p class="empty">Loading question...</p>`; return; }
+  if (!P.q) { view.innerHTML = loadingCard("Preparing your next question…"); return; }
   const done = P.chosen != null, s = P.session;
   view.innerHTML = `
     <div class="bar">
@@ -189,7 +201,7 @@ view.addEventListener("click", (e) => {
 const T = { phase: "setup", seed: 0, n: 25, per: 90, topicsIn: null, source: "gen", qs: [], ans: [], cur: 0, endsAt: 0, usedSecs: 0, timer: 0, shared: false };
 
 async function buildTest() {
-  view.innerHTML = `<p class="empty">Building test...</p>`;
+  view.innerHTML = loadingCard("Building your test…");
   const rng = makeRng(T.seed), avoid = new Set(), qs = [];
   for (let i = 0; i < T.n; i++) { const q = await draw(rng, { topicsIn: T.topicsIn, source: T.source, weak: false, avoid }); avoid.add(q.gid); qs.push(q); }
   Object.assign(T, { qs, ans: Array(T.n).fill(null), cur: 0, phase: "run", endsAt: Date.now() + T.n * T.per * 1000 });
@@ -248,9 +260,14 @@ function renderTest() {
     const by = {};
     T.qs.forEach((x, i) => { const b = (by[x.topic] ||= { n: 0, c: 0 }); b.n++; if (T.ans[i] === x.answer) b.c++; });
     const rows = Object.entries(by).sort((a, b) => a[1].c / a[1].n - b[1].c / b[1].n);
+    const pctScore = pct(score, T.n);
+    const note = pctScore >= 80 ? "Strong work. Skim the review below for anything still shaky, then try a harder mix."
+      : pctScore >= 50 ? "Solid progress. The topics table shows where the marks went — focus practice there next."
+      : "A tough paper. Pick your weakest topic above, drill it in Practice, and retake when it clicks.";
     view.innerHTML = `<div class="result">
       <h1>Result</h1>
-      <div class="score"><strong>${score} / ${T.n}</strong><span>${pct(score, T.n)}%, ${clock(T.usedSecs)} used of ${clock(T.n * T.per)}, ${T.ans.filter((a) => a == null).length} unanswered</span></div>
+      <div class="score"><strong>${score} / ${T.n}</strong><span>${pctScore}%, ${clock(T.usedSecs)} used of ${clock(T.n * T.per)}, ${T.ans.filter((a) => a == null).length} unanswered</span></div>
+      <p class="result-note">${note}</p>
       <div class="actions" style="margin-top:0"><button type="button" class="btn primary" id="again">New test</button><button type="button" class="btn quiet" id="link">Copy link to this test</button></div>
       <div class="section"><h2>By topic</h2><table><thead><tr><th>Topic</th><th class="num">Score</th></tr></thead><tbody>
         ${rows.map(([t, b]) => `<tr><td>${esc(t)}</td><td class="num">${b.c} / ${b.n}</td></tr>`).join("")}
@@ -312,10 +329,10 @@ function renderProgress() {
   const tot = rows.reduce((a, [, s]) => ({ seen: a.seen + s.seen, correct: a.correct + s.correct }), { seen: 0, correct: 0 });
   view.innerHTML = `<div class="progress">
     <h1>Progress</h1>
-    <p class="lede">${tot.seen ? `${tot.correct} of ${tot.seen} correct overall (${pct(tot.correct, tot.seen)}%). Weakest topics first; turn on "Focus on weak topics" in Practice to see more of them.` : "Nothing answered yet. Results from Practice and Test show up here."}</p>
+    <p class="lede">${tot.seen ? `${tot.correct} of ${tot.seen} correct overall (${pct(tot.correct, tot.seen)}%). Weakest topics first; turn on "Focus on weak topics" in Practice to see more of them.` : "Nothing answered yet. Results from Practice and Test show up here — weakest topics first, so you know what to work on."}</p>
     ${rows.length ? `<table><thead><tr><th>Topic</th><th class="num">Answered</th><th class="num">Accuracy</th><th class="num hide-sm">Avg time</th></tr></thead><tbody>
-      ${rows.map(([t, s]) => `<tr><td>${esc(t)}</td><td class="num">${s.seen}</td><td class="num"><span class="meter" aria-hidden="true"><i style="width:${pct(s.correct, s.seen)}%"></i></span>${pct(s.correct, s.seen)}%</td><td class="num hide-sm">${clock(s.secs / s.seen)}</td></tr>`).join("")}
-    </tbody></table>` : ""}
+      ${rows.map(([t, s]) => { const p = pct(s.correct, s.seen); return `<tr><td>${esc(t)}</td><td class="num">${s.seen}</td><td class="num"><span class="meter" aria-hidden="true"><i class="${p < 50 ? "low" : p < 75 ? "mid" : ""}" style="width:${p}%"></i></span>${p}%</td><td class="num hide-sm">${clock(s.secs / s.seen)}</td></tr>`; }).join("")}
+    </tbody></table>` : `<div class="empty-state"><p class="lede" style="margin:0">Start with a few practice questions — it takes a minute, and your weak spots will appear here automatically.</p><div class="actions"><a class="btn primary" href="#practice">Start practice</a><a class="btn" href="#test">Take a timed test</a></div></div>`}
     ${stats.tests.length ? `<div class="section"><h2>Recent tests</h2><table><thead><tr><th>Date</th><th class="num">Score</th><th class="num">Time</th></tr></thead><tbody>
       ${stats.tests.map((x) => `<tr><td>${new Date(x.at).toLocaleString(undefined, { dateStyle: "medium", timeStyle: "short" })}</td><td class="num">${x.score} / ${x.n} (${pct(x.score, x.n)}%)</td><td class="num">${clock(x.secs)}</td></tr>`).join("")}
     </tbody></table></div>` : ""}

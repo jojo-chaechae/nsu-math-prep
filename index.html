@@ -5,6 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>NSU Math Prep</title>
   <meta name="description" content="Unlimited practice MCQs for the math section of the NSU undergraduate admission test, generated from 99 question patterns across 25 topics.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230b6b5f'/%3E%3Ctext x='32' y='45' font-size='38' text-anchor='middle' fill='white' font-family='Georgia,serif'%3E%CE%A3%3C/text%3E%3C/svg%3E">
   <link rel="stylesheet" href="css/style.css">
   <script>try { const t = JSON.parse(localStorage.getItem("nmp:theme")); if (t) document.documentElement.dataset.theme = t; } catch {}</script>
   <script type="module" src="js/app.js"></script>
@@ -12,7 +13,7 @@
 <body>
   <header class="top">
     <div class="wrap top-row">
-      <a class="brand" href="./">NSU Math Prep</a>
+      <a class="brand" href="./"><span class="brand-mark" aria-hidden="true">Σ</span>NSU Math Prep</a>
       <nav class="tabs" aria-label="Mode">
         <a href="#practice" data-view="practice">Practice</a>
         <a href="#test" data-view="test">Test</a>
@@ -39,14 +40,16 @@
         <summary><span>Topics</span> <strong id="topic-count"></strong></summary>
         <div class="picker-body">
           <div class="picker-actions">
+            <input id="topic-search" class="topic-search" type="search" placeholder="Search topics" aria-label="Search topics" autocomplete="off">
             <button type="button" class="link" data-topics="all">Select all</button>
             <button type="button" class="link" data-topics="none">Clear</button>
           </div>
           <div id="topic-list" class="topic-list"></div>
+          <p id="topic-none" class="topic-none" hidden>No topics match your search.</p>
         </div>
       </details>
       <label class="check" title="Picks topics you get wrong more often">
-        <input type="checkbox" id="weak"> Focus on weak topics
+        <input type="checkbox" id="weak"> <span>Focus on weak topics <span class="field-hint">— more of what you miss</span></span>
       </label>
     </section>
 
