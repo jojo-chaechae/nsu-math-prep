@@ -12,6 +12,7 @@ Live site: https://jojo-chaechae.github.io/nsu-math-prep/
 - Timed tests of 10, 25 or 50 questions at 60, 90 or 120 seconds each, with a per-topic breakdown and full review afterwards.
 - Share links. A question or a whole test is fixed by a seed, so a copied link gives someone else exactly the same questions.
 - Topic filter, and a "focus on weak topics" option that weights practice towards the topics you miss most.
+- Question bank browser: search all 500 fixed-bank questions by wording or bank number, filter by topic/subtopic, open one to reveal the worked answer, or send it into Practice.
 - Progress per topic (accuracy and average time) stored in your browser's localStorage. Nothing is sent anywhere.
 
 ## Topics

@@ -150,7 +150,7 @@ select:hover { background-color: var(--hover); }
 
 /* Test / result / progress / guide */
 .setup { background: var(--surface); border: 1px solid var(--line); border-radius: var(--r-card); padding: var(--s6); box-shadow: var(--shadow); }
-.setup h1, .result h1, .progress h1, .guide h1 { font-family: var(--font-q); font-size: var(--t-lg); font-weight: 600; letter-spacing: -0.02em; line-height: 1.2; margin: 0 0 var(--s3); text-wrap: balance; }
+.setup h1, .result h1, .progress h1, .guide h1, .bank h1 { font-family: var(--font-q); font-size: var(--t-lg); font-weight: 600; letter-spacing: -0.02em; line-height: 1.2; margin: 0 0 var(--s3); text-wrap: balance; }
 .lede { margin: 0 0 var(--s5); color: var(--muted); font-size: 1.0625rem; line-height: 1.65; max-width: 62ch; text-wrap: pretty; }
 .progress .lede a, .guide .lede a { font-weight: 600; }
 .seg { display: inline-flex; padding: 3px; gap: 2px; border: 1px solid var(--line); border-radius: var(--r-in); background: var(--surface-2); box-shadow: var(--shadow-sm); }
@@ -209,6 +209,34 @@ td.num, th.num { text-align: right; white-space: nowrap; }
 .guide-list li::marker { color: var(--muted); }
 .guide-list strong { color: var(--ink); }
 .guide .section td:first-child { font-weight: 600; }
+
+/* Question bank */
+.bank-controls { display: grid; gap: var(--s3); padding: var(--s4); background: var(--surface); border: 1px solid var(--line); border-radius: var(--r-card); box-shadow: var(--shadow-sm); margin-bottom: var(--s4); }
+.bank-controls .rowline { display: flex; flex-wrap: wrap; gap: var(--s3) var(--s4); align-items: end; }
+.bank-controls .field { flex-direction: column; align-items: stretch; gap: var(--s1); flex: 1 1 170px; min-width: 0; }
+.bank-controls select { width: 100%; max-width: 100%; min-width: 0; }
+.bank-controls > * { min-width: 0; }
+.bank-search { flex: 1 1 240px; width: 100%; min-width: 0; }
+.bank-count { color: var(--muted); font-size: var(--t-sm); margin: 0 0 var(--s3); }
+.bank-list { display: grid; gap: var(--s2); }
+.bank-row { display: block; width: 100%; text-align: left; padding: var(--s3) var(--s4); background: var(--surface); border: 1.5px solid var(--line); border-radius: var(--r-in); cursor: pointer; transition: background-color 150ms, border-color 150ms, transform 120ms; }
+.bank-row:hover { background: var(--hover); border-color: color-mix(in srgb, var(--accent) 45%, var(--line)); transform: translateX(2px); }
+.bank-row.sel { border-color: var(--accent); background: var(--accent-soft); }
+.bank-meta { display: flex; align-items: center; flex-wrap: wrap; gap: var(--s2); margin-bottom: var(--s1); font-size: 0.78rem; font-weight: 700; color: var(--muted); }
+.bank-id { padding: 1px var(--s2); border-radius: 999px; background: var(--hover); border: 1px solid var(--line); color: var(--ink); font-variant-numeric: tabular-nums; }
+.bank-ans { padding: 1px var(--s2); border-radius: 999px; background: var(--good-soft); color: var(--good); }
+.bank-q { display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; font-family: var(--font-q); font-size: 1.05rem; line-height: 1.45; color: var(--ink); }
+.bank-sub { margin-top: var(--s1); font-size: var(--t-sm); color: var(--muted); }
+.bank-row mark, .bank-q mark { background: var(--accent-soft); color: inherit; padding: 0 2px; border-radius: 3px; }
+.pager { display: flex; align-items: center; justify-content: center; flex-wrap: wrap; gap: var(--s1); margin-top: var(--s4); }
+.pager .btn { min-height: 38px; min-width: 38px; padding: 7px var(--s3); }
+.pager .dots { color: var(--muted); padding: 0 var(--s1); }
+.pager-info { color: var(--muted); font-size: var(--t-sm); margin: 0 var(--s2); font-variant-numeric: tabular-nums; }
+#bank-detail { margin-top: var(--s5); scroll-margin-top: 84px; }
+.bank-count { scroll-margin-top: 84px; }
+#bank-detail:empty { display: none; }
+.bank-back { margin-bottom: var(--s3); }
+.bank-error { padding: var(--s6); background: var(--surface); border: 1px solid var(--line); border-radius: var(--r-card); box-shadow: var(--shadow-sm); }
 
 .foot { margin-top: var(--s7); padding-top: var(--s5); padding-bottom: var(--s6); border-top: 1px solid var(--line); font-size: var(--t-sm); color: var(--muted); }
 .foot p { max-width: 65ch; margin: 0; }

@@ -345,6 +345,151 @@ view.addEventListener("click", (e) => {
   }
 });
 
+/* ---------- question bank browser ---------- */
+const B = { data: null, error: false, q: "", topic: "all", subtopic: "all", sort: "id", showAns: false, page: 1, per: 20, selected: null, chosen: null, revealed: false, pendingId: null };
+const bankMatches = () => {
+  const needle = B.q.trim().toLowerCase();
+  const exactId = /^#(\d+)$/.exec(needle);
+  let rows = (B.data || []).filter((b) =>
+    (B.topic === "all" || b.topic === B.topic) &&
+    (B.subtopic === "all" || b.subtopic === B.subtopic) &&
+    (exactId ? b.id === Number(exactId[1]) : !needle || `${b.id} #${b.id} ${b.topic} ${b.subtopic} ${b.question} ${b.options.join(" ")} ${b.working}`.toLowerCase().includes(needle)));
+  if (B.sort === "id-desc") rows.sort((a, b) => b.id - a.id);
+  else if (B.sort === "topic") rows.sort((a, b) => a.topic.localeCompare(b.topic) || a.id - b.id);
+  else rows.sort((a, b) => a.id - b.id);
+  return rows;
+};
+const hl = (text, needle) => {
+  const safe = esc(text);
+  const n = needle.trim();
+  if (n.length < 2) return safe;
+  const re = new RegExp(n.replace(/[.*+?^${}()|[\]\\]/g, "\\$&"), "gi");
+  return safe.replace(re, (m) => `<mark>${m}</mark>`);
+};
+const bankDetailHtml = () => {
+  const b = (B.data || []).find((x) => x.id === B.selected);
+  if (!b) return "";
+  const q = fromBank(b);
+  const actions = B.revealed
+    ? `<div class="actions"><a class="btn primary" href="#practice" id="bank-practice">Practice this question</a><button type="button" class="btn quiet" id="bank-copy">Copy link</button></div>`
+    : `<div class="actions"><button type="button" class="btn primary" id="bank-reveal">Show answer</button><a class="btn quiet" href="#practice" id="bank-practice">Practice this question</a><button type="button" class="btn quiet" id="bank-copy">Copy link</button></div>`;
+  return `<button type="button" class="btn quiet bank-back" id="bank-back">← All results</button>${questionCard(q, B.chosen, B.revealed, actions)}`;
+};
+function renderBankDetail(scroll = false) {
+  const el = $("#bank-detail");
+  if (!el) return;
+  el.innerHTML = bankDetailHtml();
+  if (scroll && B.selected != null) el.scrollIntoView({ block: "start", behavior: "instant" });
+}
+function pagerHtml(pages) {
+  if (pages <= 1) return "";
+  const nums = [...new Set([1, pages, B.page - 1, B.page, B.page + 1].filter((n) => n >= 1 && n <= pages))].sort((a, b) => a - b);
+  let last = 0, out = `<button type="button" class="btn" data-page="${B.page - 1}" ${B.page === 1 ? "disabled" : ""}>Previous</button>`;
+  for (const n of nums) {
+    if (n - last > 1) out += `<span class="dots">…</span>`;
+    out += n === B.page ? `<button type="button" class="btn primary" data-page="${n}" aria-current="page">${n}</button>` : `<button type="button" class="btn" data-page="${n}">${n}</button>`;
+    last = n;
+  }
+  out += `<button type="button" class="btn" data-page="${B.page + 1}" ${B.page === pages ? "disabled" : ""}>Next</button>`;
+  return out;
+}
+function renderBankResults() {
+  const list = $("#bank-list"), pager = $("#bank-pager"), count = $("#bank-count");
+  if (!list) return;
+  const rows = bankMatches();
+  const pages = Math.max(1, Math.ceil(rows.length / B.per));
+  B.page = Math.min(Math.max(1, B.page), pages);
+  const slice = rows.slice((B.page - 1) * B.per, B.page * B.per);
+  const filtered = B.q.trim() || B.topic !== "all" || B.subtopic !== "all";
+  if (count) count.textContent = `${rows.length} of ${B.data ? B.data.length : 0} questions${filtered ? " match" : ""}${pages > 1 ? ` · page ${B.page} of ${pages}` : ""}`;
+  list.innerHTML = slice.length ? slice.map((b) => {
+    const s = stats.topics[b.topic];
+    const acc = s && s.seen >= 3 ? ` · you score ${pct(s.correct, s.seen)}% on this topic` : "";
+    const ans = B.showAns ? `<span class="bank-ans">Answer ${LETTERS["abcde".indexOf(b.answer)]}</span>` : "";
+    return `<button type="button" class="bank-row ${b.id === B.selected ? "sel" : ""}" data-bank-id="${b.id}">
+      <span class="bank-meta"><span class="bank-id">#${b.id}</span><span>${esc(b.topic)}</span>${ans}</span>
+      <span class="bank-q">${hl(b.question, B.q)}</span>
+      <span class="bank-sub">${esc(b.subtopic)}${esc(acc)}</span>
+    </button>`;
+  }).join("") : `<div class="empty-state"><p class="lede" style="margin:0">No questions match that search.</p><div class="actions"><button type="button" class="btn" id="bank-clear">Clear search and filters</button></div></div>`;
+  if (pager) pager.innerHTML = pagerHtml(pages);
+}
+function subtopicOptions() {
+  const subs = [...new Set((B.data || []).filter((b) => B.topic === "all" || b.topic === B.topic).map((b) => b.subtopic))].sort();
+  if (B.subtopic !== "all" && !subs.includes(B.subtopic)) B.subtopic = "all";
+  return `<option value="all">All subtopics</option>` + subs.map((s) => `<option value="${esc(s)}" ${s === B.subtopic ? "selected" : ""}>${esc(s)}</option>`).join("");
+}
+async function renderBank() {
+  setFiltersVisible(false);
+  if (!B.data && !B.error) {
+    view.innerHTML = `<div class="bank"><h1>Question bank</h1>${loadingCard("Loading the 500 bank questions…")}</div>`;
+    try { B.data = await loadBank(); } catch { B.error = true; }
+  }
+  if (B.error || !B.data) {
+    view.innerHTML = `<div class="bank"><h1>Question bank</h1><div class="bank-error"><p class="lede" style="margin:0 0 var(--s4)">The bank could not be loaded. Check your connection and try again — generated questions in Practice are unaffected.</p><button type="button" class="btn primary" id="bank-retry">Try again</button></div></div>`;
+    return;
+  }
+  const deepLink = B.pendingId != null && B.data.some((b) => b.id === B.pendingId);
+  if (deepLink) { B.selected = B.pendingId; B.chosen = null; B.revealed = false; }
+  B.pendingId = null;
+  const counts = topics.map((t) => [t, B.data.filter((b) => b.topic === t).length]).filter(([, n]) => n);
+  view.innerHTML = `<div class="bank">
+    <h1>Question bank</h1>
+    <p class="lede">Browse all ${B.data.length} fixed-bank questions. Search by word or bank number (try <span class="tnum">#42</span>), narrow by topic, then open one to try it or reveal the worked answer. Opened questions can go straight into Practice.</p>
+    <div class="bank-controls">
+      <input id="bank-search" class="topic-search bank-search" type="search" value="${esc(B.q)}" placeholder="Search questions, topics, subtopics…" aria-label="Search questions" autocomplete="off">
+      <div class="rowline">
+        <label class="field"><span>Topic</span><select id="bank-topic" aria-label="Topic"><option value="all">All topics (${B.data.length})</option>${counts.map(([t, n]) => `<option value="${esc(t)}" ${t === B.topic ? "selected" : ""}>${esc(t)} (${n})</option>`).join("")}</select></label>
+        <label class="field"><span>Subtopic</span><select id="bank-subtopic" aria-label="Subtopic">${subtopicOptions()}</select></label>
+        <label class="field"><span>Sort</span><select id="bank-sort" aria-label="Sort"><option value="id" ${B.sort === "id" ? "selected" : ""}>Bank # ↑</option><option value="id-desc" ${B.sort === "id-desc" ? "selected" : ""}>Bank # ↓</option><option value="topic" ${B.sort === "topic" ? "selected" : ""}>Topic A–Z</option></select></label>
+        <label class="check"><input type="checkbox" id="bank-showans" ${B.showAns ? "checked" : ""}> Show answers in list</label>
+        <button type="button" class="link" id="bank-clear2">Reset</button>
+      </div>
+    </div>
+    <p class="bank-count tnum" id="bank-count" aria-live="polite"></p>
+    <div class="bank-list" id="bank-list"></div>
+    <nav class="pager" id="bank-pager" aria-label="Bank pages"></nav>
+    <div id="bank-detail"></div>
+  </div>`;
+  renderBankResults();
+  renderBankDetail(deepLink);
+}
+function resetBankFilters() { Object.assign(B, { q: "", topic: "all", subtopic: "all", page: 1 }); B.selected = null; B.chosen = null; B.revealed = false; renderBank(); $("#bank-search")?.focus({ preventScroll: true }); }
+view.addEventListener("input", (e) => {
+  if (route !== "bank" || e.target.id !== "bank-search") return;
+  B.q = e.target.value; B.page = 1; renderBankResults();
+});
+view.addEventListener("change", (e) => {
+  if (route !== "bank") return;
+  if (e.target.id === "bank-topic") { B.topic = e.target.value; B.subtopic = "all"; B.page = 1; const s = $("#bank-subtopic"); if (s) s.innerHTML = subtopicOptions(); renderBankResults(); }
+  else if (e.target.id === "bank-subtopic") { B.subtopic = e.target.value; B.page = 1; renderBankResults(); }
+  else if (e.target.id === "bank-sort") { B.sort = e.target.value; B.page = 1; renderBankResults(); }
+  else if (e.target.id === "bank-showans") { B.showAns = e.target.checked; renderBankResults(); }
+});
+view.addEventListener("click", async (e) => {
+  if (route !== "bank") return;
+  const t = e.target;
+  if (t.closest("#bank-retry")) { B.error = false; bank = null; return renderBank(); }
+  if (t.closest("#bank-clear") || t.closest("#bank-clear2")) return resetBankFilters();
+  const pg = t.closest("[data-page]");
+  if (pg && !pg.disabled) { B.page = Number(pg.dataset.page); renderBankResults(); $("#bank-count")?.scrollIntoView({ block: "start" }); return; }
+  if (t.closest("#bank-back")) { B.selected = null; B.chosen = null; B.revealed = false; history.replaceState(null, "", baseUrl() + "#bank"); renderBankResults(); renderBankDetail(); return; }
+  const row = t.closest("[data-bank-id]");
+  if (row) {
+    B.selected = Number(row.dataset.bankId); B.chosen = null; B.revealed = false;
+    history.replaceState(null, "", `${baseUrl()}#bank/${B.selected}`);
+    renderBankResults(); renderBankDetail(true);
+    return;
+  }
+  const b = (B.data || []).find((x) => x.id === B.selected);
+  if (!b) return;
+  const opt = t.closest(".opt");
+  if (opt && !B.revealed) { const i = Number(opt.dataset.i); B.chosen = B.chosen === i ? null : i; return renderBankDetail(); }
+  if (t.closest("#bank-reveal")) { B.revealed = true; return renderBankDetail(); }
+  if (t.closest("#bank-copy")) return copy(`${baseUrl()}?q=bank.${b.id}`, "Link copied");
+  if (t.closest("#bank-practice")) { await nextPractice(fromBank(b)); location.hash = "#practice"; return show("practice"); }
+});
+
 /* ---------- guide ---------- */
 const GUIDE_TOPICS = {
   "Number system and number theory": "divisibility, primes, remainders, HCF and LCM, digit problems",
@@ -385,6 +530,7 @@ function renderGuide() {
       <ul class="guide-list">
         <li><strong>Practice</strong> is for learning. Pick a topic or two, answer a question, and read the working straight away. Press 1 to 5 (or A to E) to answer, then Enter to move on. The timer shows how long you are taking, but nothing rushes you.</li>
         <li><strong>Test</strong> is for exam simulation. Choose 10, 25 or 50 questions at 60, 90 or 120 seconds each. Answers stay hidden until you submit, the test submits itself when time runs out, and you get a score, a per-topic breakdown, and a full review with solutions.</li>
+        <li><strong>Bank</strong> browses all 500 fixed-bank questions. Search by wording or bank number, narrow by topic or subtopic, open a question to try it and reveal the worked answer, or send it straight into Practice.</li>
         <li><strong>Progress</strong> tracks your accuracy and average time per topic. Turn on "Focus on weak topics" in Practice to see more questions from the topics you miss most.</li>
       </ul>
     </div>
@@ -427,6 +573,9 @@ addEventListener("keydown", (e) => {
     if (T.phase === "run" && idx >= 0 && k.length === 1) { T.ans[T.cur] = idx; renderTest(); }
     else if (k === "arrowright") goTest(T.cur + 1);
     else if (k === "arrowleft") goTest(T.cur - 1);
+  } else if (route === "bank" && B.selected != null && !B.revealed) {
+    if (idx >= 0 && k.length === 1) { B.chosen = B.chosen === idx ? null : idx; renderBankDetail(); e.preventDefault(); }
+    else if (k === "enter") { B.revealed = true; renderBankDetail(); e.preventDefault(); }
   }
 });
 
@@ -434,11 +583,14 @@ addEventListener("keydown", (e) => {
 let route = "practice";
 function setFiltersVisible(v) { $("#filters").hidden = !v; }
 function show(r) {
-  route = ["practice", "test", "progress", "guide"].includes(r) ? r : "practice";
+  const bankMatch = /^bank(?:\/(\d+))?$/.exec(r || "");
+  route = bankMatch ? "bank" : ["practice", "test", "progress", "guide"].includes(r) ? r : "practice";
+  if (bankMatch && bankMatch[1]) B.pendingId = Number(bankMatch[1]);
   document.querySelectorAll(".tabs a").forEach((a) => { if (a.dataset.view === route) a.setAttribute("aria-current", "page"); else a.removeAttribute("aria-current"); });
   clearInterval(P.timer);
   if (route === "practice") { setFiltersVisible(true); P.q ? renderPractice() : nextPractice(); }
   else if (route === "test") { renderTest(); if (T.phase === "run") tick(); }
+  else if (route === "bank") { renderBank(); }
   else if (route === "guide") { setFiltersVisible(false); renderGuide(); }
   else { setFiltersVisible(false); renderProgress(); }
 }
